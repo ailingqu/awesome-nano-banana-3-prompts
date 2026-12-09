@@ -15,7 +15,7 @@ slug = lambda c: re.sub(r'[^\w\- ]', '', c.lower()).replace(' ', '-')  # GitHub 
 T = {
     'en': {
         'title': '# 🍌 Awesome Nano Banana 3 Prompts',
-        'intro': ('A curated, continuously updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) '
+        'intro': ('A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) '
                   'cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.'),
         'lang': '**English** · [简体中文](README.zh-CN.md)',
         'stats': '**{n} prompts** · {c} categories · last update **{d}**',
@@ -47,7 +47,7 @@ T = {
     },
     'zh': {
         'title': '# 🍌 Nano Banana 3 提示词精选',
-        'intro': ('持续更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。'
+        'intro': ('每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。'
                   '每条都附**完整提示词、出图效果和原作者链接**。'),
         'lang': '[English](README.md) · **简体中文**',
         'stats': '共 **{n} 条提示词** · {c} 个分类 · 最近更新 **{d}**',
@@ -104,7 +104,7 @@ def build(lang):
     name = (lambda c: ZH[c]) if lang == 'zh' else (lambda c: c)
     last = max(i['added'] for i in items)
     out = [t['title'], '', t['lang'], '',
-           f'![Last update](https://img.shields.io/badge/updated-{last.replace("-", "--")}-brightgreen) '
+           '![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ' f'![Last update](https://img.shields.io/badge/last%20update-{last.replace("-", "--")}-blue) '
            f'![Prompts](https://img.shields.io/badge/prompts-{len(items)}-orange) '
            '[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)', '',
            t['intro'], '', t['stats'].format(n=len(items), c=len(cats), d=last), '',

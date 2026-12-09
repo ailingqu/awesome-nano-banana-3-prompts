@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文**
 
-![Last update](https://img.shields.io/badge/updated-2026--12--09-brightgreen) ![Prompts](https://img.shields.io/badge/prompts-23-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--09-blue) ![Prompts](https://img.shields.io/badge/prompts-23-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-持续更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
+每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
 共 **23 条提示词** · 8 个分类 · 最近更新 **2026-12-09**
 

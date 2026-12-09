@@ -2,9 +2,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Last update](https://img.shields.io/badge/updated-2026--12--09-brightgreen) ![Prompts](https://img.shields.io/badge/prompts-23-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--09-blue) ![Prompts](https://img.shields.io/badge/prompts-23-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-A curated, continuously updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
+A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
 **23 prompts** · 8 categories · last update **2026-12-09**
 
