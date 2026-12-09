@@ -1,0 +1,635 @@
+{
+  "items": [
+    {
+      "id": "nb3-0001",
+      "title": "QR-code subway ad at King's Cross",
+      "title_zh": "伦敦地铁站里的二维码广告",
+      "category": "Posters & Typography",
+      "prompt": "generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano Banana 3 on the London Underground at King's Cross. Use a photo of a bunch of 3 bananas in the ad. No embellishments, but make it a compelling ad.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0001-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130366047903740068",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 257,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "qr code",
+        "ad",
+        "photo"
+      ]
+    },
+    {
+      "id": "nb3-0002",
+      "title": "Self-recursive record-store photo",
+      "title_zh": "无限递归的唱片店抓拍",
+      "category": "Photography & Portraits",
+      "prompt": "make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo \"Recursive Records\", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded \"Nano\" tattoo visible on her forearm, she has large golden monstera leaf earrings",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0002-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130355228239122825",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 208,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "disposable camera",
+        "recursion"
+      ]
+    },
+    {
+      "id": "nb3-0003",
+      "title": "A page from an unusual photo book",
+      "title_zh": "小众摄影集里的一页",
+      "category": "Photography & Portraits",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0003-1.webp",
+        "images/nb3-0003-2.webp",
+        "images/nb3-0003-3.webp",
+        "images/nb3-0003-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130381776535347616",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 205,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "photo book",
+        "caption"
+      ]
+    },
+    {
+      "id": "nb3-0004",
+      "title": "Graffiti → depth map → landscape",
+      "title_zh": "涂鸦生成深度图再变成风景",
+      "category": "Illustration & 3D",
+      "prompt": "make a photo of the 3D floating graffiti \"fofr\", make a depth map of it, invert the depth map then use that as the basis of a vast landscape image",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0004-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130455749734363175",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 102,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "depth map",
+        "3d text",
+        "vision"
+      ]
+    },
+    {
+      "id": "nb3-0005",
+      "title": "Three bananas with biro handwriting",
+      "title_zh": "三根彩色香蕉上的圆珠笔字",
+      "category": "Posters & Typography",
+      "prompt": "a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words \"Nano Banana 3\" in biro",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0005-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130349299880153094",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 80,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "text rendering",
+        "photo"
+      ]
+    },
+    {
+      "id": "nb3-0006",
+      "title": "Show off realism, style switching and humour",
+      "title_zh": "一句话让模型秀写实、风格切换和幽默",
+      "category": "Illustration & 3D",
+      "prompt": "make a image so that world can see how good you are at realism , style switching, humour",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0006-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/chetaslua/status/2130344335061454889",
+        "author": {
+          "name": "Chetaslua",
+          "handle": "chetaslua",
+          "profile_url": "https://x.com/chetaslua"
+        }
+      },
+      "likes": 302,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "open-ended"
+      ]
+    },
+    {
+      "id": "nb3-0007",
+      "title": "Tiny city inside a pocket watch",
+      "title_zh": "怀表机芯里的微缩城市",
+      "category": "Photography & Portraits",
+      "prompt": "Extreme macro photograph, focus-stacked and razor-sharp, of the open movement of an antique gold pocket watch lying on a green leather watchmaker's bench. A tiny, busy city of 2-millimetre-tall people lives inside the movement.\n\nTHE WATCH: The enamel dial is half-visible at the left edge and shows exactly 10:08, with the thin blued-steel second hand pointing at 37. The brushed steel bridge plate is engraved in fine serif capitals: \"FAIT À LA MAIN · GENÈVE · Nº 0417\". Exactly 17 blood-red ruby jewels sit in gold settings, each with one pinpoint highlight. Every screw head is heat-blued, with a clean straight slot.\n\nTHE CITY: The round mainspring barrel is an amphitheatre with tiered seats packed with spectators. The balance wheel is a carousel with exactly 8 brass horses; only the carousel is motion-blurred. A woman in a yellow raincoat holding a red umbrella crosses a footbridge made from the coiled hairspring. A lamplighter on a ladder lights a gas lamp mounted on a blued screw head, and its glow reflects in the polished steel beside it. Workers in white overalls oil the escape wheel; each of its 15 hooked teeth is clearly separated. A hand-painted sign hanging on a gear spoke reads \"NO WINDING AFTER MIDNIGHT\".\n\nTHE HAND: Polished steel tweezers enter from the upper right, held by a watchmaker's fingertips, with visible fingerprint ridges and a small healed cut on the thumb. The tweezers grip one brass gear with exactly 12 teeth, and a worker hangs from that gear by one hand. The mirror-polished tip of the tweezers reflects the watchmaker's eye, tiny and curved.\n\nTHE OPTICS: One water droplet sits on a curved sapphire crystal at the lower left. Through it the whole city appears upside-down and shrunk, as real refraction would show it. A faint smudged fingerprint on the crystal catches the lamp light.\n\nSCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre ticks, numbered 0, 10, 20, 30, 40, showing that the whole city is under 4 cm wide. Warm 2700K lamp light comes from the left and cool blue window light from the right, so every polished surface carries one warm and one cool highlight. Dust motes float in the beam. Brass, blued steel, ruby and enamel. Hyper-detailed micro textures, 4:5.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0007-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/RezAIT00/status/2130350139990511650",
+        "author": {
+          "name": "Rez",
+          "handle": "RezAIT00",
+          "profile_url": "https://x.com/RezAIT00"
+        }
+      },
+      "likes": 162,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "macro",
+        "miniature",
+        "micro text"
+      ]
+    },
+    {
+      "id": "nb3-0008",
+      "title": "Observatory inside a crystal geode (8K)",
+      "title_zh": "晶洞里的天文台（8K）",
+      "category": "Illustration & 3D",
+      "prompt": "An 8K ultra-high-definition, cinematic environmental cross-section photograph capturing 'The Quantum Chrono-Cartographer's Observatory'—a multi-level workshop and astronomical laboratory built inside a colossal hollowed-out crystalline geode. 21mm wide-angle, f/8 deep depth of field. Foreground: dark-oak and brass workbench with hand-drawn celestial star charts labeled 'MULTIVERSE TRAJECTORY: SECTOR IX' and 'NON-EUCLIDEAN MERIDIANS', a blown-glass spherical flask on a brass gimbal trapping a swirling miniature spiral galaxy, an open astronomical folio, brass loupes, prism dispersing light, pocket chronometer, and a brass magnifying arm over a miniature glass orrery. Midground: colossal multi-story concentric brass orrery over a circular pit, spiral staircases, arched catwalks, carved amethyst cavern libraries, scholars, and clockwork automata. Background: a 100-foot clockwork mechanical iris opening into a ringed violet hyper-planet eclipsing a golden nebula, volumetric starlight meeting warm lantern glow.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0008-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Pipflare/status/2130362432241766447",
+        "author": {
+          "name": "Pipflare",
+          "handle": "Pipflare",
+          "profile_url": "https://x.com/Pipflare"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "8k",
+        "cross-section",
+        "dense detail"
+      ]
+    },
+    {
+      "id": "nb3-0009",
+      "title": "Kids' coloring page with a colored key",
+      "title_zh": "儿童涂色卡（附彩色参考小图）",
+      "category": "Illustration & 3D",
+      "prompt": "A black and white line drawing coloring illustration, suitable for direct printing on standard size (8.5x11 inch) paper, without paper borders. The overall illustration style is fresh and simple, using clear and smooth black outline lines, without shadows, grayscale, or color filling, with a pure white background for easy coloring.\n[At the same time, for the convenience of users who are not good at coloring, please generate a complete colored version in the lower right corner as a small image for reference]\nSuitable for: [6-9 year old children]\nScene description:\n[An Elephant is walking on the grass in the forest, with bright sunshine, blue sky and white clouds]",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0009-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/woleswoosh/status/2130367403951546706",
+        "author": {
+          "name": "FEY8ER",
+          "handle": "woleswoosh",
+          "profile_url": "https://x.com/woleswoosh"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "coloring page",
+        "printable"
+      ]
+    },
+    {
+      "id": "nb3-0010",
+      "title": "Mecha girl in a \"Nano Banana 3\" tee",
+      "title_zh": "穿“Nano Banana 3”T 恤的机甲少女",
+      "category": "Characters & Consistency",
+      "prompt": "Ultra-realistic cinematic photograph, 4:3 landscape aspect ratio, 8K resolution, true HDR, maximum detail, medium shot from waist up, subject slightly off-center to the left, face clearly visible and looking directly at the camera.\n\nFACE: A young East Asian woman with a soft oval face, smooth flawless pale skin with a subtle natural flush. Large, dark brown, almond-shaped eyes with a calm, slightly melancholic, piercing gaze and long lashes. Thin, softly arched dark eyebrows. Small straight nose. Full lips in a soft coral-red with a gentle natural sheen, mouth closed. A single short horizontal stripe of emerald-green face paint on her left cheek, just under the eye. Realistic skin pores, subtle sweat sheen, light wet glow on her skin.\n\nHAIR: Long, straight jet-black hair with a slightly wet, glossy look. Uneven, wispy bangs falling over her forehead and partly between her eyes, with thin wet strands framing and crossing her face. The rest is tied in a loose high ponytail flowing behind her.\n\nHELMET: A white armored mecha helmet with the visor raised up and pushed above her forehead so her whole face is uncovered. Angular horn-like crest, small glowing emerald-green sensor lens, and mechanical ear modules on both sides of her head.\n\nBODY: A neck and torso made of exposed robotic mechanisms — layered cables, brass and gold hydraulic pistons, chrome joints, carbon-fiber plates. Bulky white and silver armored shoulder pauldrons with circular emerald-green rings at the joints, and fine panel lines. Mechanical arms with white ceramic plating. Exposed midriff with a smooth human abdomen transitioning into mechanical hip armor.\n\nOUTFIT: A white fitted cropped t-shirt worn over the armor. Printed clearly on the chest: a minimalist banana logo icon in emerald green, with the text \"Nano Banana 3\" below it in a bold, clean, modern sans-serif font, dark charcoal, perfectly legible, correct spelling. Slight fabric wrinkles and a realistic cotton texture.\n\nPROPS: A katana sheathed across her back, the black-and-gold wrapped hilt rising over her right shoulder.\n\nCOLOR PALETTE: Dominant white, silver, and chrome, with emerald green (#50C878) as the only accent color across all LEDs, sensor lights, joint rings, armor trim lines, the cheek paint, and small decals. Gold and brass on the mechanical parts. No magenta, no blue, no red accents except the lips.\n\nENVIRONMENT: Dark, moody background — stormy grey-black sky, wet rocky terrain, water droplets and splashes frozen mid-air in the lower part of the frame, light mist. Strong depth of field, background softly blurred with bokeh.\n\nLIGHTING: Dramatic cinematic lighting, soft key light from the front-left lighting the face evenly, strong rim light outlining the hair and armor edges, catchlights in the eyes, subtle emerald-green glow reflecting from the LEDs onto the white armor and her cheek. High dynamic range, deep shadows with full detail, crisp specular highlights on the metal and wet skin.\n\nCAMERA: Shot on a full-frame cinema camera, 85mm f/1.8 lens, razor-sharp focus on the eyes and face, natural film grain, professional color grading, teal-green and neutral tones.\n\nQUALITY: Hyper-detailed, photorealistic, realistic skin pores and subsurface scattering, individual hair strands, micro-scratches and wear on the armor, sharp textures, 8K UHD, masterpiece.\n\nAVOID: cartoon, anime, illustration, plastic skin, doll face, visor covering the eyes, blurry text, misspelled text, extra fingers, distorted hands, watermark, low resolution, oversaturated.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0010-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/tirtaVEX/status/2130360895830380781",
+        "author": {
+          "name": "𝗧𝗶𝗿𝘁𝗮",
+          "handle": "tirtaVEX",
+          "profile_url": "https://x.com/tirtaVEX"
+        }
+      },
+      "likes": 5,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "character",
+        "hex color",
+        "mecha"
+      ]
+    },
+    {
+      "id": "nb3-0011",
+      "title": "Cyberpunk soldier and a flickering drone",
+      "title_zh": "赛博朋克士兵与重启的无人机",
+      "category": "Photography & Portraits",
+      "prompt": "Generate one photorealistic cinematic image in 9:16 portrait format.\n\nA lone cyberpunk soldier steps out of a dark maintenance tunnel onto an elevated walkway above a rain-soaked megacity in 2099. A damaged patrol drone floats beside his shoulder. As the soldier raises one hand to steady it, the drone flickers back to life, casting a small amber light across his face. Capture this exact moment.\n\nThe soldier wears matte graphite armor over a charcoal tactical coat, with worn ceramic plates, brushed titanium joints, and restrained cyan status lights. His collar is raised, his face is uncovered, and fine raindrops collect on his skin and armor. Give him a calm, focused expression that suggests experience and fatigue.\n\nIf a reference photo is attached, use it for the soldier’s face. Preserve the person’s recognizable facial proportions, eye color, hairstyle, and natural skin texture.\n\nFrame him from mid-thigh up in a slightly low-angle three-quarter view. Use a 50mm cinematic lens look, with sharp focus on the eyes and raised hand. Behind him, stacked city towers and distant transit lights recede into mist. Cool cyan light from the street outlines his silhouette, while the drone’s warm amber glow brings out the expression in his eyes.\n\nGrounded cyberpunk noir, deep charcoal shadows, wet surfaces with physically plausible reflections, subtle film grain, realistic anatomy, clean separation between the soldier and the city. Keep the face and drone clearly readable at phone-screen size. No readable text, logos, watermarks, borders, or UI overlays.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0011-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Noctis_Frame/status/2130395185347445129",
+        "author": {
+          "name": "Paweł Padykuła 🪄 Visuals 🎞️",
+          "handle": "Noctis_Frame",
+          "profile_url": "https://x.com/Noctis_Frame"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "cinematic",
+        "cyberpunk"
+      ]
+    },
+    {
+      "id": "nb3-0012",
+      "title": "Anime after-school scene at a convenience store",
+      "title_zh": "雨后便利店门口的日系动画场景",
+      "category": "Illustration & 3D",
+      "prompt": "日系动画电影风格：雨后的放学时分，一位短发少女站在便利店门口，穿着藏蓝色校服，肩背书包，一手收起透明雨伞，另一只手接过店员递来的热饮。一只橘猫蹲在她脚边，仰头望着杯口的热气。店内暖光透过玻璃洒在人行道上，水洼映出人物与招牌，远处天空泛着淡紫色晚霞。人物手部自然，雨伞结构准确，线条干净，色彩柔和，横向构图，充满温暖的日常感。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0012-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/cwww2332/status/2130448002989064531",
+        "author": {
+          "name": "皮蛋solo粥",
+          "handle": "cwww2332",
+          "profile_url": "https://x.com/cwww2332"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "anime",
+        "chinese prompt"
+      ]
+    },
+    {
+      "id": "nb3-0013",
+      "title": "Luxury walk-in closet at night",
+      "title_zh": "夜色里的奢华衣帽间",
+      "category": "Products & Brand",
+      "prompt": "TITLE\nLuxury Walk-In Closet\n\nCamera Angle/Distance:\nA sweeping wide-angle full-room perspective shot positioned in one corner of the expansive walk-in closet, looking diagonally outward across the entire interior. The framing captures the full architectural scale of the space at once—from the polished floor in the foreground and the towering coffered ceiling overhead to the central display island and the opposite perimeter walls stretching toward the far end of the room.\n\nEnvironment:\nAn opulent, uninhabited haute couture dressing salon finished in dark smoked walnut, fluted glass, and brushed champagne brass. Flanking both expansive side walls, floor-to-ceiling bespoke wardrobes showcase meticulously spaced evening gowns, structured silk coats, and tailored garments behind transparent glass doors. Backlit floating glass shelves display curated rows of sculptural heels and rare leather handbags. Dominating the center of the herringbone oak and Nero Marquina marble-inlaid floor sits a grand Calacatta Viola marble island topped with a bevelled glass vitrine revealing velvet-lined compartments of sparkling fine jewelry, accompanied by two low-profile cream bouclé ottomans resting on a plush silk area rug. Along the far wall, an arched gilded mirror hangs above a lacquered vanity console beside a tall floor-to-ceiling window framed by heavy charcoal silk drapery, offering a distant view of a dark, glittering nighttime city skyline. A dramatic multi-tiered crystal and brass chandelier descends from the recessed ceiling molding.\n\nLighting:\nDeep nighttime darkness fills the sky outside the far window, transforming the interior into an intimate, softly glowing jewel box. Warm recessed linear LED strips concealed within every wardrobe frame, beneath floating shoe shelves, and along the base of the marble island cast golden architectural highlights onto silks, metallic hardware, and polished stone. Soft perimeter cove lighting washes gently across the ornate ceiling, while the central crystal chandelier emits a warm ambient radiance that scatters delicate reflections across the glass vitrines and mirrors. Rich, velvety shadows settle into the edges of the room and beneath the furnishings, establishing high-contrast luxury and tranquil nocturnal depth.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0013-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DavidLi36143625/status/2130364982282043650",
+        "author": {
+          "name": "David Liang",
+          "handle": "DavidLi36143625",
+          "profile_url": "https://x.com/DavidLi36143625"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-08",
+      "added": "2026-12-09",
+      "tags": [
+        "interior",
+        "architecture"
+      ]
+    },
+    {
+      "id": "nb3-0015",
+      "title": "Recolor a sofa with an exact hex code",
+      "title_zh": "按色号给沙发换面料",
+      "category": "Layers & Object Editing",
+      "prompt": "Reupholster the cobalt sofa in this Milanese design gallery in warm terracotta bouclé (#C86D49) and swap the green marble plinth for honed travertine. Keep the amber Murano glass lamp, glass vessels, terrazzo floor, daylight, and camera angle identical.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0015-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#precise-edits",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "hex color",
+        "object edit"
+      ]
+    },
+    {
+      "id": "nb3-0016",
+      "title": "Ghost-mannequin apparel cutouts",
+      "title_zh": "街拍服装逐件抠成透明图",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Extract each apparel item from this candid street-style shot onto a transparent background, reconstructing hidden sections ghost-mannequin style with crisp edges and no cast shadow.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0016-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-cutouts",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "e-commerce",
+        "cutout"
+      ]
+    },
+    {
+      "id": "nb3-0017",
+      "title": "Die-cut sticker on a transparent background",
+      "title_zh": "透明背景的模切贴纸",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading \"99.99% UPTIME\" and \"GLOBAL CLOUD\", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0017-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#transparent-sticker",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "sticker",
+        "hex color"
+      ]
+    },
+    {
+      "id": "nb3-0018",
+      "title": "Split a poster into 4 editable layers",
+      "title_zh": "把海报拆成 4 个可编辑图层",
+      "category": "Layers & Object Editing",
+      "prompt": "Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1 clean inpainted warm plaster wall with the diagonal window shadow; Layer 2 transparent PNG of ONLY the giant bold \"MOTION\" headline with the hidden middle letters \"O\", \"T\", and \"I\" fully restored behind the shoe; Layer 3 transparent PNG of ONLY the floating sculptural running shoe; Layer 4 transparent PNG of the corner metadata text. Keep every layer at its exact original position and size.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0018-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#layer-decomposition",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "layers",
+        "poster"
+      ]
+    },
+    {
+      "id": "nb3-0019",
+      "title": "Depth layers for 2.5D parallax",
+      "title_zh": "拆出 2.5D 视差用的景深图层",
+      "category": "Layers & Object Editing",
+      "prompt": "Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0019-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#parallax-layers",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "layers",
+        "parallax",
+        "game art"
+      ]
+    },
+    {
+      "id": "nb3-0020",
+      "title": "Campaign ad with editable SVG text",
+      "title_zh": "带可编辑 SVG 文字的广告图",
+      "category": "Posters & Typography",
+      "prompt": "Turn this editorial portrait wearing over-ear headphones into a layered 16:9 campaign ad with editable vector text layers. Left side in warm white (#FAF5EE) Google Sans Display: \"In your own world.\"; smaller subline beneath: \"Noise-canceling headphones\". Keep the subject, burgundy knit polo, armchair, lamp, vinyl shelves, and warm wood lighting untouched. No other text.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0020-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#layered-svg",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "svg",
+        "ad",
+        "font"
+      ]
+    },
+    {
+      "id": "nb3-0021",
+      "title": "Wrap a label around a can in exact brand colors",
+      "title_zh": "按品牌色号把标签贴到易拉罐上",
+      "category": "Products & Brand",
+      "prompt": "Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0021-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#hex-packaging",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "packaging",
+        "hex color",
+        "multi-reference"
+      ]
+    },
+    {
+      "id": "nb3-0022",
+      "title": "Match a headline to a reference font",
+      "title_zh": "让标题匹配参考字体",
+      "category": "Posters & Typography",
+      "prompt": "Re-set only the headline words \"NEXT\" and \"RISE\" in image 1 to match the heavy slab-serif specimen in image 2, keeping height, color, milestones, and lighting identical.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0022-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#font-matching",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "font",
+        "multi-reference"
+      ]
+    },
+    {
+      "id": "nb3-0023",
+      "title": "Localize every label on a slide into Spanish",
+      "title_zh": "把幻灯片上所有文字翻成西班牙语",
+      "category": "Infographics & Knowledge",
+      "prompt": "Localize all English text on this Swiss-grid cloud platform slide into Spanish (\"PLATAFORMA CLOUD · 2026\", \"LANZA MÁS RÁPIDO. CERO CAÍDAS.\", \"12 ms red global · SLA 99.99%\", and the tiny printed \"RED GLOBAL\" label on the white anodized aluminum telemetry dial). Keep the drafting grid, vermilion rotary knob, and studio shadow identical.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0023-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#localization",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "localization",
+        "text"
+      ]
+    },
+    {
+      "id": "nb3-0024",
+      "title": "Web-grounded \"Bean to Bar\" process slide",
+      "title_zh": "联网查资料做“可可豆到巧克力”流程图",
+      "category": "Infographics & Knowledge",
+      "prompt": "Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled \"BEAN TO BAR\" with rounded photo cards and verified timings and temperatures beneath each stage.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0024-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic",
+        "author": {
+          "name": "Khulan Davaajav (Google)",
+          "handle": "khulandav",
+          "profile_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-09",
+      "tags": [
+        "infographic",
+        "web search"
+      ]
+    }
+  ]
+}
