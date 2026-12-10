@@ -630,6 +630,297 @@
         "infographic",
         "web search"
       ]
+    },
+    {
+      "id": "nb3-0025",
+      "title": "Transparent pixel sprite sheet with a time-synced spectrogram",
+      "title_zh": "透明底像素精灵帧 + 同步声谱图",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:\n\nTOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):\nA vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.\nArrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.\n\nFrame-by-frame motion:\n- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.\n- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.\n- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.\n- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.\n- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.\n- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.\n- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.\n- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.\n- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.\n\nBOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):\nThe bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.\n\nExact time-frequency acoustic content aligned to Frames 1 through 9:\n- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.\n- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:\n  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.\n  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.\n  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.\n- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.\n\nSTRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:\nNO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0025-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2130742061485711704",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 2749,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "sprite-sheet",
+        "pixel-art",
+        "transparent",
+        "spectrogram",
+        "game-asset"
+      ]
+    },
+    {
+      "id": "nb3-0026",
+      "title": "Premium fashion portrait in a light-blue embroidered outfit",
+      "title_zh": "浅蓝刺绣礼服时尚人像",
+      "category": "Photography & Portraits",
+      "prompt": "Create a highly realistic, premium fashion portrait of a beautiful young South Asian woman wearing an elegant light-blue embroidered traditional outfit with delicate silver floral details. Her dark brown hair is styled in a loose messy bun, with elegant earrings and natural makeup. She is seated gracefully, resting her cheek on one hand, with a gentle smile. Soft warm studio lighting, neutral background, shallow depth of field, realistic skin texture, luxury editorial photography, highly detailed, vertical 4:5 composition.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0026-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/KhanWasdn/status/2130537541254390147",
+        "author": {
+          "name": "Khan Was",
+          "handle": "KhanWasdn",
+          "profile_url": "https://x.com/KhanWasdn"
+        }
+      },
+      "likes": 250,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "portrait",
+        "fashion",
+        "editorial"
+      ]
+    },
+    {
+      "id": "nb3-0027",
+      "title": "Tailor fitting clothes on a miniature version of herself",
+      "title_zh": "给迷你版自己改衣服的裁缝",
+      "category": "Photography & Portraits",
+      "prompt": "Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using tiny tailoring tools in it ..\nShe sits at a fashion-style workbench, carefully aligning fabric seams with delicate hand movements.\nThe miniature figure wears an identical outfit with perfectly scaled stitching and realistic fabric drape.\nThe workspace includes miniature hangers, fabric swatches, pins, measuring tapes, and sewing tools.\nSoft studio lighting with gentle rim light highlights textile fibers, skin pores, and precision craftsmanship.\nShallow depth of field, cinematic editorial framing, ultra-photoreal textures, modern studio atmosphere, 8K realism.\nStyle: cinematic miniature fashion realism, professional photography, no cartoon, no CGI look. 1: 1.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0027-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/aniyaintel/status/2130526893984403503",
+        "author": {
+          "name": "Aniya",
+          "handle": "aniyaintel",
+          "profile_url": "https://x.com/aniyaintel"
+        }
+      },
+      "likes": 68,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "miniature",
+        "cinematic",
+        "surreal",
+        "photoreal"
+      ]
+    },
+    {
+      "id": "nb3-0028",
+      "title": "Three-panel Y2K editorial photo collage",
+      "title_zh": "三联 Y2K 风时尚写真拼图",
+      "category": "Characters & Consistency",
+      "prompt": "Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired editorial photo collage featuring an original, gorgeous adult woman with distinctive facial features, expressive eyes, naturally glossy lips, and long, voluminous, beautifully styled dark hair. Maintain exactly the same woman and facial identity across all three photographs.\n\nTOP PANEL — THE POWERFUL PORTRAIT\n\nA close-up editorial photograph with her head slightly tilted, chin gently raised, and eyes looking directly into the camera. One hand elegantly rests near her jaw while the other lightly touches her hair. Her expression is confident, mysterious, and effortlessly glamorous. A few loose strands frame her face. She wears subtle silver earrings and a delicate necklace.\n\nMIDDLE PANEL — THE FASHION EDITORIAL\n\nA striking three-quarter-length photograph. She stands beside a bedroom window, one hand resting casually in her jeans pocket and the other gently holding her hair. Her body is angled slightly away from the camera while she looks back over her shoulder with a confident smile. She wears a fitted black long-sleeve top with a modest neckline, high-waisted loose-fit blue denim jeans, a stylish black leather belt, and silver accessories. Strong, relaxed fashion-model posture.\n\nBOTTOM PANEL — THE PLAYFUL CANDID\n\nA spontaneous photograph captured from a slightly low camera angle. She sits sideways on a vintage chair, leaning one arm over its backrest while casually brushing her hair away from her face. She gives the camera a playful, self-assured smile. Her outfit features an elegant oversized charcoal-grey blazer over a fully covered fitted top, paired with dark denim trousers. The pose feels natural, fashionable, and effortlessly cool.\n\nFASHION & STYLING:\n\nSophisticated early-2000s street-style fashion, fully covered outfits, tasteful silhouettes, high-waisted jeans, fitted long-sleeve tops, oversized blazers, leather jackets, elegant accessories, silver jewelry, subtle makeup, glossy hair, and understated luxury.\n\nPHOTOGRAPHY & AESTHETIC:\n\nAuthentic early-2000s digital-camera photography, direct camera flash, natural skin texture, realistic pores, detailed individual hair strands, slightly warm color grading, subtle vintage digital grain, imperfect candid framing, natural shadows, and nostalgic Y2K celebrity photo-dump energy.\n\nIMPORTANT REQUIREMENTS:\n\n- All three panels must feature the exact same original adult woman.\n- Each panel must have a completely different pose, expression, and camera angle.\n- Bold and confident poses without revealing clothing.\n- No lingerie, no swimwear, no cleavage, no exposed midriff, no deep necklines, no sheer fabric, and no excessively short clothing.\n- Keep the styling elegant, fashionable, sophisticated, and tasteful.\n- No text, no watermark, no artificial beauty filters, no plastic-looking skin, no facial distortions, and no excessive blur.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0028-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/john_my07/status/2130530293945929729",
+        "author": {
+          "name": "Johnn",
+          "handle": "john_my07",
+          "profile_url": "https://x.com/john_my07"
+        }
+      },
+      "likes": 52,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "y2k",
+        "collage",
+        "consistency",
+        "flash-photo"
+      ]
+    },
+    {
+      "id": "nb3-0029",
+      "title": "Five-frame cinematic sunset portrait series",
+      "title_zh": "五帧电影感日落人像组图",
+      "category": "Characters & Consistency",
+      "prompt": "CINEMATIC SUNSET PORTRAIT PHOTO SERIES | 9:16 VERTICAL\n\nCreate a cinematic, photorealistic vertical editorial photography composition featuring the same young man across five seamlessly stacked horizontal frames. The entire composition captures a quiet, introspective moment in an open rural landscape during a beautiful pink and orange sunset.\n\nSubject & Appearance: A young man with medium-length, naturally messy brown hair, round black eyeglasses, a youthful face, and a thoughtful expression. He wears a burgundy oversized zip-up jacket with a light gray collar over a dark shirt. His hair moves gently in the evening breeze.\n\nFrame 1: Medium-wide side profile portrait of the young man standing in a vast field of dry grass. He turns his head slightly toward the camera, looking over his shoulder with a calm, contemplative expression. A soft pink sky stretches across the distant horizon.\n\nFrame 2: Medium shot of the young man gently running one hand through his messy hair, his head slightly tilted downward. Behind him, a glowing peach and coral sunset illuminates the open countryside, creating a warm and dreamy atmosphere.\n\nFrame 3: Side-profile medium close-up of the young man raising a thin grass stem between his fingers and observing it against the pastel sunset sky. His glasses catch subtle reflections of the fading light. The background is softly blurred.\n\nFrame 4: Medium-wide frontal portrait of the young man standing in a green rural field, looking thoughtfully toward the right side of the frame. A bare tree occupies the foreground on the right, with distant hills and a muted blue-pink evening sky behind him.\n\nFrame 5: Extreme close-up portrait focusing on the young man's eyes behind his round eyeglasses. His natural skin texture, subtle eye reflections, individual hair strands, and the delicate reflections on his lenses are captured in exceptional detail.\n\nPhotography & Color Grading: Shot on a professional full-frame camera using a 50mm lens for environmental portraits and an 85mm lens for close-ups. Natural ambient sunset lighting, soft cinematic shadows, shallow depth of field, subtle film grain, muted burgundy tones, pastel peach skies, cool blue shadows, realistic skin texture, and authentic analog film aesthetics.\n\nComposition: Exactly five horizontal cinematic frames stacked vertically, each occupying approximately 20% of the total vertical composition. Clean horizontal transitions, no borders, no text, no logos, no additional subjects.\n\nOverall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet coming-of-age film still captured during the last moments of daylight.\n\nUltra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0029-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/harboriis/status/2130532836033851774",
+        "author": {
+          "name": "Harboris",
+          "handle": "harboriis",
+          "profile_url": "https://x.com/harboriis"
+        }
+      },
+      "likes": 50,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "film-still",
+        "multi-frame",
+        "consistency",
+        "sunset"
+      ]
+    },
+    {
+      "id": "nb3-0030",
+      "title": "A page from an unusual risograph illustration book",
+      "title_zh": "冷门孔版印刷插画书内页",
+      "category": "Illustration & 3D",
+      "prompt": "Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0030-1.webp",
+        "images/nb3-0030-2.webp",
+        "images/nb3-0030-3.webp",
+        "images/nb3-0030-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/offxaii/status/2130545211311030473",
+        "author": {
+          "name": "Neeraj Kumar",
+          "handle": "offxaii",
+          "profile_url": "https://x.com/offxaii"
+        }
+      },
+      "likes": 7,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "risograph",
+        "book",
+        "illustration",
+        "short-prompt"
+      ]
+    },
+    {
+      "id": "nb3-0031",
+      "title": "Variable-based fashion shot in a brutalist interior",
+      "title_zh": "变量式提示词：粗野主义室内西装大片",
+      "category": "Photography & Portraits",
+      "prompt": "[VARIABLES]\nSUBJECT_A = \"30多岁女性，黑色短发，穿米色廓形西装，丝绸质感\"\nLOCATION_B = \" brutalist 建筑室内，混凝土墙，几何硬阴影\"\nLIGHTING_C = \"高对比轮廓光，左侧冷蓝补光，右侧暖色主光\"\nCAM_SETTINGS = \"85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外\"\n[EXECUTION]\n把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0031-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Dav338876/status/2130535701351686175",
+        "author": {
+          "name": "小梦梦",
+          "handle": "Dav338876",
+          "profile_url": "https://x.com/Dav338876"
+        }
+      },
+      "likes": 4,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "structured-prompt",
+        "fashion",
+        "chinese-prompt",
+        "lighting"
+      ]
+    },
+    {
+      "id": "nb3-0032",
+      "title": "Tower of Babel reimagined as ancient AI",
+      "title_zh": "把巴别塔重想成古代人工智能",
+      "category": "Illustration & 3D",
+      "prompt": "Reimagine the Tower of Babel as ancient artificial intelligence",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0032-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/hanaponodata/status/2130522760942391452",
+        "author": {
+          "name": "Hana Pono Data",
+          "handle": "hanaponodata",
+          "profile_url": "https://x.com/hanaponodata"
+        }
+      },
+      "likes": 3,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "concept-art",
+        "short-prompt"
+      ]
+    },
+    {
+      "id": "nb3-0033",
+      "title": "Chinese textbook page for the poem \"Shu Dao Nan\"",
+      "title_zh": "《蜀道难》古诗教材页",
+      "category": "Infographics & Knowledge",
+      "prompt": "一张中国古风插画教科书页面，标题为《蜀道难》，李白诗全文完整呈现，配有注释和学习提示框，右侧有诗人举杯对月的水墨插图，柔和纸张质感，清晰排版，无错字",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0033-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Miku_010603/status/2130301582290161976",
+        "author": {
+          "name": "糖果心人",
+          "handle": "Miku_010603",
+          "profile_url": "https://x.com/Miku_010603"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-08",
+      "added": "2026-12-10",
+      "tags": [
+        "chinese-text",
+        "textbook",
+        "ink-painting",
+        "long-text"
+      ]
+    },
+    {
+      "id": "nb3-0034",
+      "title": "Song-dynasty gongbi painting of a modern poem",
+      "title_zh": "宋代工笔画表现郑愁予《错误》意境",
+      "category": "Illustration & 3D",
+      "prompt": "画一张能表示郑愁予的诗《错误》意境的宋代工笔画",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0034-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/jiangding01/status/2130520650330878218",
+        "author": {
+          "name": "一页繁华",
+          "handle": "jiangding01",
+          "profile_url": "https://x.com/jiangding01"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-09",
+      "added": "2026-12-10",
+      "tags": [
+        "gongbi",
+        "chinese-painting",
+        "poetry",
+        "short-prompt"
+      ]
     }
   ]
 }

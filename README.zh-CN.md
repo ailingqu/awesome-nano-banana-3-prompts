@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--09-blue) ![Prompts](https://img.shields.io/badge/prompts-23-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--10-blue) ![Prompts](https://img.shields.io/badge/prompts-33-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **23 条提示词** · 8 个分类 · 最近更新 **2026-12-09**
+共 **33 条提示词** · 8 个分类 · 最近更新 **2026-12-10**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,27 +21,27 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (4)
-- [摄影与人像](#摄影与人像) (4)
-- [插画与 3D](#插画与-3d) (5)
+- [摄影与人像](#摄影与人像) (7)
+- [插画与 3D](#插画与-3d) (8)
 - [产品与品牌](#产品与品牌) (2)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (3)
-- [透明 PNG 与抠图](#透明-png-与抠图) (2)
-- [信息图与知识类](#信息图与知识类) (2)
-- [角色与一致性](#角色与一致性) (1)
+- [透明 PNG 与抠图](#透明-png-与抠图) (3)
+- [信息图与知识类](#信息图与知识类) (3)
+- [角色与一致性](#角色与一致性) (3)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
 
 <table>
 <tr>
+<td width="33%" valign="top"><a href="#nb3-0025"><img src="images/nb3-0025-1.webp" alt="透明底像素精灵帧 + 同步声谱图"></a><br><b>透明底像素精灵帧 + 同步声谱图</b><br>❤️ 2,749 · @fofrAI</td>
 <td width="33%" valign="top"><a href="#nb3-0006"><img src="images/nb3-0006-1.webp" alt="一句话让模型秀写实、风格切换和幽默"></a><br><b>一句话让模型秀写实、风格切换和幽默</b><br>❤️ 302 · @chetaslua</td>
 <td width="33%" valign="top"><a href="#nb3-0001"><img src="images/nb3-0001-1.webp" alt="伦敦地铁站里的二维码广告"></a><br><b>伦敦地铁站里的二维码广告</b><br>❤️ 257 · @fofrAI</td>
-<td width="33%" valign="top"><a href="#nb3-0002"><img src="images/nb3-0002-1.webp" alt="无限递归的唱片店抓拍"></a><br><b>无限递归的唱片店抓拍</b><br>❤️ 208 · @fofrAI</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="#nb3-0026"><img src="images/nb3-0026-1.webp" alt="浅蓝刺绣礼服时尚人像"></a><br><b>浅蓝刺绣礼服时尚人像</b><br>❤️ 250 · @KhanWasdn</td>
+<td width="33%" valign="top"><a href="#nb3-0002"><img src="images/nb3-0002-1.webp" alt="无限递归的唱片店抓拍"></a><br><b>无限递归的唱片店抓拍</b><br>❤️ 208 · @fofrAI</td>
 <td width="33%" valign="top"><a href="#nb3-0003"><img src="images/nb3-0003-1.webp" alt="小众摄影集里的一页"></a><br><b>小众摄影集里的一页</b><br>❤️ 205 · @fofrAI</td>
-<td width="33%" valign="top"><a href="#nb3-0007"><img src="images/nb3-0007-1.webp" alt="怀表机芯里的微缩城市"></a><br><b>怀表机芯里的微缩城市</b><br>❤️ 162 · @RezAIT00</td>
-<td width="33%" valign="top"><a href="#nb3-0004"><img src="images/nb3-0004-1.webp" alt="涂鸦生成深度图再变成风景"></a><br><b>涂鸦生成深度图再变成风景</b><br>❤️ 102 · @fofrAI</td>
 </tr>
 </table>
 
@@ -97,6 +97,18 @@ Re-set only the headline words "NEXT" and "RISE" in image 1 to match the heavy s
 
 ## 摄影与人像
 
+<a id="nb3-0026"></a>
+
+### 浅蓝刺绣礼服时尚人像
+
+<img src="images/nb3-0026-1.webp" width="420" alt="浅蓝刺绣礼服时尚人像">
+
+作者 [@KhanWasdn](https://x.com/KhanWasdn/status/2130537541254390147) 来自 X · ❤️ 250 赞（收录时）
+
+```text
+Create a highly realistic, premium fashion portrait of a beautiful young South Asian woman wearing an elegant light-blue embroidered traditional outfit with delicate silver floral details. Her dark brown hair is styled in a loose messy bun, with elegant earrings and natural makeup. She is seated gracefully, resting her cheek on one hand, with a gentle smile. Soft warm studio lighting, neutral background, shallow depth of field, realistic skin texture, luxury editorial photography, highly detailed, vertical 4:5 composition.
+```
+
 <a id="nb3-0002"></a>
 
 ### 无限递归的唱片店抓拍
@@ -146,6 +158,46 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 ```
 
 </details>
+
+<a id="nb3-0027"></a>
+
+### 给迷你版自己改衣服的裁缝
+
+<img src="images/nb3-0027-1.webp" width="420" alt="给迷你版自己改衣服的裁缝">
+
+作者 [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) 来自 X · ❤️ 68 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using tiny tailoring tools in it ..
+She sits at a fashion-style workbench, carefully aligning fabric seams with delicate hand movements.
+The miniature figure wears an identical outfit with perfectly scaled stitching and realistic fabric drape.
+The workspace includes miniature hangers, fabric swatches, pins, measuring tapes, and sewing tools.
+Soft studio lighting with gentle rim light highlights textile fibers, skin pores, and precision craftsmanship.
+Shallow depth of field, cinematic editorial framing, ultra-photoreal textures, modern studio atmosphere, 8K realism.
+Style: cinematic miniature fashion realism, professional photography, no cartoon, no CGI look. 1: 1.
+```
+
+</details>
+
+<a id="nb3-0031"></a>
+
+### 变量式提示词：粗野主义室内西装大片
+
+<img src="images/nb3-0031-1.webp" width="420" alt="变量式提示词：粗野主义室内西装大片">
+
+作者 [@Dav338876](https://x.com/Dav338876/status/2130535701351686175) 来自 X · ❤️ 4 赞（收录时）
+
+```text
+[VARIABLES]
+SUBJECT_A = "30多岁女性，黑色短发，穿米色廓形西装，丝绸质感"
+LOCATION_B = " brutalist 建筑室内，混凝土墙，几何硬阴影"
+LIGHTING_C = "高对比轮廓光，左侧冷蓝补光，右侧暖色主光"
+CAM_SETTINGS = "85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外"
+[EXECUTION]
+把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。
+```
 
 <a id="nb3-0011"></a>
 
@@ -199,6 +251,30 @@ make a image so that world can see how good you are at realism , style switching
 make a photo of the 3D floating graffiti "fofr", make a depth map of it, invert the depth map then use that as the basis of a vast landscape image
 ```
 
+<a id="nb3-0030"></a>
+
+### 冷门孔版印刷插画书内页
+
+<img src="images/nb3-0030-1.webp" width="300" alt="冷门孔版印刷插画书内页"> <img src="images/nb3-0030-2.webp" width="300" alt="冷门孔版印刷插画书内页">
+
+作者 [@offxaii](https://x.com/offxaii/status/2130545211311030473) 来自 X · ❤️ 7 赞（收录时）
+
+```text
+Consider the most unusual modern risograph illustration books, show me an illustrated page from one, it's a well produced matte uncoated book. No animals. Contemporary urban illustration. Include a caption.
+```
+
+<a id="nb3-0032"></a>
+
+### 把巴别塔重想成古代人工智能
+
+<img src="images/nb3-0032-1.webp" width="420" alt="把巴别塔重想成古代人工智能">
+
+作者 [@hanaponodata](https://x.com/hanaponodata/status/2130522760942391452) 来自 X · ❤️ 3 赞（收录时）
+
+```text
+Reimagine the Tower of Babel as ancient artificial intelligence
+```
+
 <a id="nb3-0012"></a>
 
 ### 雨后便利店门口的日系动画场景
@@ -241,6 +317,18 @@ A black and white line drawing coloring illustration, suitable for direct printi
 Suitable for: [6-9 year old children]
 Scene description:
 [An Elephant is walking on the grass in the forest, with bright sunshine, blue sky and white clouds]
+```
+
+<a id="nb3-0034"></a>
+
+### 宋代工笔画表现郑愁予《错误》意境
+
+<img src="images/nb3-0034-1.webp" width="420" alt="宋代工笔画表现郑愁予《错误》意境">
+
+作者 [@jiangding01](https://x.com/jiangding01/status/2130520650330878218) 来自 X
+
+```text
+画一张能表示郑愁予的诗《错误》意境的宋代工笔画
 ```
 
 ## 产品与品牌
@@ -323,6 +411,51 @@ Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D 
 
 ## 透明 PNG 与抠图
 
+<a id="nb3-0025"></a>
+
+### 透明底像素精灵帧 + 同步声谱图
+
+<img src="images/nb3-0025-1.webp" width="420" alt="透明底像素精灵帧 + 同步声谱图">
+
+作者 [@fofrAI](https://x.com/fofrAI/status/2130742061485711704) 来自 X · ❤️ 2,749 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
+
+TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):
+A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.
+Arrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.
+
+Frame-by-frame motion:
+- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.
+- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.
+- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.
+- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.
+- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.
+- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.
+- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.
+- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.
+- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.
+
+BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):
+The bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.
+
+Exact time-frequency acoustic content aligned to Frames 1 through 9:
+- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.
+- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:
+  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.
+  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.
+  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.
+- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.
+
+STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
+NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
+```
+
+</details>
+
 <a id="nb3-0016"></a>
 
 ### 街拍服装逐件抠成透明图
@@ -373,7 +506,102 @@ Localize all English text on this Swiss-grid cloud platform slide into Spanish (
 Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled "BEAN TO BAR" with rounded photo cards and verified timings and temperatures beneath each stage.
 ```
 
+<a id="nb3-0033"></a>
+
+### 《蜀道难》古诗教材页
+
+<img src="images/nb3-0033-1.webp" width="420" alt="《蜀道难》古诗教材页">
+
+作者 [@Miku_010603](https://x.com/Miku_010603/status/2130301582290161976) 来自 X
+
+```text
+一张中国古风插画教科书页面，标题为《蜀道难》，李白诗全文完整呈现，配有注释和学习提示框，右侧有诗人举杯对月的水墨插图，柔和纸张质感，清晰排版，无错字
+```
+
 ## 角色与一致性
+
+<a id="nb3-0028"></a>
+
+### 三联 Y2K 风时尚写真拼图
+
+<img src="images/nb3-0028-1.webp" width="420" alt="三联 Y2K 风时尚写真拼图">
+
+作者 [@john_my07](https://x.com/john_my07/status/2130530293945929729) 来自 X · ❤️ 52 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired editorial photo collage featuring an original, gorgeous adult woman with distinctive facial features, expressive eyes, naturally glossy lips, and long, voluminous, beautifully styled dark hair. Maintain exactly the same woman and facial identity across all three photographs.
+
+TOP PANEL — THE POWERFUL PORTRAIT
+
+A close-up editorial photograph with her head slightly tilted, chin gently raised, and eyes looking directly into the camera. One hand elegantly rests near her jaw while the other lightly touches her hair. Her expression is confident, mysterious, and effortlessly glamorous. A few loose strands frame her face. She wears subtle silver earrings and a delicate necklace.
+
+MIDDLE PANEL — THE FASHION EDITORIAL
+
+A striking three-quarter-length photograph. She stands beside a bedroom window, one hand resting casually in her jeans pocket and the other gently holding her hair. Her body is angled slightly away from the camera while she looks back over her shoulder with a confident smile. She wears a fitted black long-sleeve top with a modest neckline, high-waisted loose-fit blue denim jeans, a stylish black leather belt, and silver accessories. Strong, relaxed fashion-model posture.
+
+BOTTOM PANEL — THE PLAYFUL CANDID
+
+A spontaneous photograph captured from a slightly low camera angle. She sits sideways on a vintage chair, leaning one arm over its backrest while casually brushing her hair away from her face. She gives the camera a playful, self-assured smile. Her outfit features an elegant oversized charcoal-grey blazer over a fully covered fitted top, paired with dark denim trousers. The pose feels natural, fashionable, and effortlessly cool.
+
+FASHION & STYLING:
+
+Sophisticated early-2000s street-style fashion, fully covered outfits, tasteful silhouettes, high-waisted jeans, fitted long-sleeve tops, oversized blazers, leather jackets, elegant accessories, silver jewelry, subtle makeup, glossy hair, and understated luxury.
+
+PHOTOGRAPHY & AESTHETIC:
+
+Authentic early-2000s digital-camera photography, direct camera flash, natural skin texture, realistic pores, detailed individual hair strands, slightly warm color grading, subtle vintage digital grain, imperfect candid framing, natural shadows, and nostalgic Y2K celebrity photo-dump energy.
+
+IMPORTANT REQUIREMENTS:
+
+- All three panels must feature the exact same original adult woman.
+- Each panel must have a completely different pose, expression, and camera angle.
+- Bold and confident poses without revealing clothing.
+- No lingerie, no swimwear, no cleavage, no exposed midriff, no deep necklines, no sheer fabric, and no excessively short clothing.
+- Keep the styling elegant, fashionable, sophisticated, and tasteful.
+- No text, no watermark, no artificial beauty filters, no plastic-looking skin, no facial distortions, and no excessive blur.
+```
+
+</details>
+
+<a id="nb3-0029"></a>
+
+### 五帧电影感日落人像组图
+
+<img src="images/nb3-0029-1.webp" width="420" alt="五帧电影感日落人像组图">
+
+作者 [@harboriis](https://x.com/harboriis/status/2130532836033851774) 来自 X · ❤️ 50 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+CINEMATIC SUNSET PORTRAIT PHOTO SERIES | 9:16 VERTICAL
+
+Create a cinematic, photorealistic vertical editorial photography composition featuring the same young man across five seamlessly stacked horizontal frames. The entire composition captures a quiet, introspective moment in an open rural landscape during a beautiful pink and orange sunset.
+
+Subject & Appearance: A young man with medium-length, naturally messy brown hair, round black eyeglasses, a youthful face, and a thoughtful expression. He wears a burgundy oversized zip-up jacket with a light gray collar over a dark shirt. His hair moves gently in the evening breeze.
+
+Frame 1: Medium-wide side profile portrait of the young man standing in a vast field of dry grass. He turns his head slightly toward the camera, looking over his shoulder with a calm, contemplative expression. A soft pink sky stretches across the distant horizon.
+
+Frame 2: Medium shot of the young man gently running one hand through his messy hair, his head slightly tilted downward. Behind him, a glowing peach and coral sunset illuminates the open countryside, creating a warm and dreamy atmosphere.
+
+Frame 3: Side-profile medium close-up of the young man raising a thin grass stem between his fingers and observing it against the pastel sunset sky. His glasses catch subtle reflections of the fading light. The background is softly blurred.
+
+Frame 4: Medium-wide frontal portrait of the young man standing in a green rural field, looking thoughtfully toward the right side of the frame. A bare tree occupies the foreground on the right, with distant hills and a muted blue-pink evening sky behind him.
+
+Frame 5: Extreme close-up portrait focusing on the young man's eyes behind his round eyeglasses. His natural skin texture, subtle eye reflections, individual hair strands, and the delicate reflections on his lenses are captured in exceptional detail.
+
+Photography & Color Grading: Shot on a professional full-frame camera using a 50mm lens for environmental portraits and an 85mm lens for close-ups. Natural ambient sunset lighting, soft cinematic shadows, shallow depth of field, subtle film grain, muted burgundy tones, pastel peach skies, cool blue shadows, realistic skin texture, and authentic analog film aesthetics.
+
+Composition: Exactly five horizontal cinematic frames stacked vertically, each occupying approximately 20% of the total vertical composition. Clean horizontal transitions, no borders, no text, no logos, no additional subjects.
+
+Overall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet coming-of-age film still captured during the last moments of daylight.
+
+Ultra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.
+```
+
+</details>
 
 <a id="nb3-0010"></a>
 
