@@ -921,6 +921,367 @@
         "poetry",
         "short-prompt"
       ]
+    },
+    {
+      "id": "nb3-0035",
+      "title": "Hidden word embedded in architecture",
+      "title_zh": "把单词藏进建筑照片里",
+      "category": "Posters & Typography",
+      "prompt": "make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"nano banana\", use [font], set it in [architecture style]",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0035-1.webp",
+        "images/nb3-0035-2.webp",
+        "images/nb3-0035-3.webp",
+        "images/nb3-0035-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/fofrAI/status/2131027783585239199",
+        "author": {
+          "name": "fofr",
+          "handle": "fofrAI",
+          "profile_url": "https://x.com/fofrAI"
+        }
+      },
+      "likes": 842,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "hidden-text",
+        "architecture",
+        "typography",
+        "template"
+      ]
+    },
+    {
+      "id": "nb3-0036",
+      "title": "Split an illustration into part layers",
+      "title_zh": "把插画按部件拆成图层",
+      "category": "Layers & Object Editing",
+      "prompt": "このイラストをパーツごとにレイヤー分離して",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0036-1.webp",
+        "images/nb3-0036-2.webp",
+        "images/nb3-0036-3.webp",
+        "images/nb3-0036-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/notoro_ai/status/2130382276039213359",
+        "author": {
+          "name": "のとろ",
+          "handle": "notoro_ai",
+          "profile_url": "https://x.com/notoro_ai"
+        }
+      },
+      "likes": 218,
+      "posted": "2026-12-08",
+      "added": "2026-12-11",
+      "tags": [
+        "layers",
+        "illustration",
+        "short-prompt",
+        "japanese"
+      ]
+    },
+    {
+      "id": "nb3-0037",
+      "title": "3×3 brand identity grid in 8K",
+      "title_zh": "8K 九宫格品牌识别系统",
+      "category": "Products & Brand",
+      "prompt": "Create a premium, comprehensive brand identity presentation for [brand name], featuring a perfectly structured 3×3 grid of nine equally sized square tiles, each showcasing a distinct application of the same cohesive visual identity. Art-directed like a high-end Behance branding project by a world-class creative agency.\n\nDevelop a distinctive visual identity using a consistent color palette of [color1], [color2], and [color3], custom typography, recognizable graphic elements, refined logo design, and a unified visual language. Maintain absolute consistency in logo geometry, typography, brand colors, packaging design, and graphic motifs across all nine tiles.\n\nTile 1 — Primary Logo: Hero presentation of the primary logo lockup printed on a premium textured paper card, sophisticated typography, subtle embossed details, elegant negative space.\n\nTile 2 — Logo System: Secondary logo, standalone brand symbol, monogram, and alternative logo lockups, arranged in a refined graphic design composition.\n\nTile 3 — Visual Guidelines: Carefully arranged color palette swatches, typography specimens, letterforms, signature graphic patterns, and distinctive brand design elements.\n\nTile 4 — Packaging Design: Photorealistic premium packaging mockup for [product 1], featuring custom branding, refined label design, tactile materials, and realistic printing details.\n\nTile 5 — Hero Product: High-end commercial photograph of [product 2], presented as the central focal point with sophisticated lighting, striking composition, and exceptional material realism.\n\nTile 6 — Product Collection: A coordinated collection of three [product 3] products in different sizes, featuring consistent packaging architecture, branding, and elegant arrangement.\n\nTile 7 — Brand Stationery: Premium business cards, letterhead, envelope, and branded stationery arranged in a meticulously styled flat-lay composition.\n\nTile 8 — Digital Identity: Coordinated social media campaign designs alongside a realistic smartphone displaying a beautifully branded digital interface, consistent typography and visual hierarchy.\n\nTile 9 — Lifestyle Campaign: An editorial lifestyle product photograph featuring [product 1], surrounded by carefully selected props, materials, and textures reflecting the brand's personality and color palette.\n\nUse a light gray seamless studio background, soft directional diffused lighting, realistic contact shadows, sophisticated material textures, precise compositions, balanced negative space, and premium editorial art direction.\n\nPerfectly aligned 3×3 grid, thin uniform white gutters, equal tile dimensions, consistent visual rhythm, seamless brand storytelling, each tile visually distinctive yet unmistakably part of the same brand ecosystem.\n\nProfessional graphic design combined with ultra-realistic commercial product photography, exceptional attention to detail, authentic material finishes, crisp typography, accurate brand name spelling, sharp focus, 8K detail, square 1:1 aspect ratio.\n\nNo people, no unrelated brand names, no inconsistent logos, no random typography, no distorted packaging, no overlapping tiles, no tile numbers, no watermarks.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0037-1.webp",
+        "images/nb3-0037-2.webp",
+        "images/nb3-0037-3.webp",
+        "images/nb3-0037-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/azed_ai/status/2130711561324945765",
+        "author": {
+          "name": "Amira Zairi",
+          "handle": "azed_ai",
+          "profile_url": "https://x.com/azed_ai"
+        }
+      },
+      "likes": 209,
+      "posted": "2026-12-09",
+      "added": "2026-12-11",
+      "tags": [
+        "brand-identity",
+        "grid",
+        "8k",
+        "packaging",
+        "template"
+      ]
+    },
+    {
+      "id": "nb3-0038",
+      "title": "Extraterrestrial imperial capital in the desert",
+      "title_zh": "金色沙漠中的外星帝国都城",
+      "category": "Illustration & 3D",
+      "prompt": "A magnificent extraterrestrial imperial capital surrounded by endless golden deserts, towering obsidian pyramids, colossal mechanical statues, sophisticated alien spacecraft hovering above ancient ceremonial avenues, thousands of citizens gathered beneath enormous banners, atmospheric sandstorms, monumental composition, sophisticated production design, cinematic space opera realism.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0038-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Alin_Reaper05/status/2131010870956404897",
+        "author": {
+          "name": "Alin",
+          "handle": "Alin_Reaper05",
+          "profile_url": "https://x.com/Alin_Reaper05"
+        }
+      },
+      "likes": 43,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "sci-fi",
+        "space-opera",
+        "cinematic",
+        "concept-art"
+      ]
+    },
+    {
+      "id": "nb3-0039",
+      "title": "Rainy-night portrait under an oil-paper umbrella",
+      "title_zh": "雨夜油纸伞下的古装人像",
+      "category": "Photography & Portraits",
+      "prompt": "Create an ultra-realistic, cinematic fantasy portrait of a beautiful young East Asian woman dressed in traditional historical warrior-inspired clothing, standing beneath a large traditional black umbrella during a heavy nighttime rainstorm.\n\nSUBJECT & APPEARANCE:\nA young woman with delicate natural facial features, clear porcelain-like skin, expressive dark eyes, subtle natural makeup, and long, flowing dark brown hair. Her hair moves gently in the wind, with a few loose strands framing her face. She looks directly over her shoulder toward the camera with a calm, mysterious, confident expression.\n\nCLOTHING & ACCESSORIES:\nShe wears an elegant dark navy traditional Chinese-inspired robe featuring intricate red, gold, and ivory embroidered floral patterns. A wide woven bamboo conical hat rests on her head, decorated with flowing deep-red silk ribbons that extend dramatically behind her in the wind.\n\nPOSE & COMPOSITION:\nMedium-close portrait, three-quarter rear angle. Her body faces slightly away from the camera while her head turns naturally over her shoulder. One hand gracefully holds the wooden handle of a large traditional black oil-paper umbrella above her head. Her long hair flows naturally down her back.\n\nENVIRONMENT:\nA mysterious historical East Asian street at night, surrounded by darkness, subtle traditional architecture, and distant warm lantern lights. Heavy rain falls throughout the scene, with individual droplets visibly collecting on the umbrella, clothing, and hair.\n\nLIGHTING & ATMOSPHERE:\nBeautiful cinematic contrast between warm golden lantern light illuminating her face and cool blue-black nighttime shadows. Realistic reflections on wet surfaces, atmospheric depth, volumetric lighting, dramatic rain particles, and subtle background bokeh.\n\nPHOTOGRAPHY STYLE:\nPremium cinematic photography, photorealistic human skin texture, natural facial proportions, realistic fabric details, physically accurate rain droplets, shallow depth of field, 85mm portrait lens, f/1.8, professional color grading, exquisite composition, high dynamic range.\n\nMOOD:\nMysterious, elegant, timeless, romantic, and cinematic.\n\nQUALITY:\nExtremely detailed, lifelike, professional movie-poster photography, natural anatomy, realistic hands, authentic traditional costume textures, no artificial CGI appearance.\n\nNEGATIVE PROMPT:\nAnime, illustration, cartoon, painting, plastic skin, excessive beauty filters, exaggerated facial features, distorted hands, extra fingers, malformed anatomy, blurry face, oversaturated colors, artificial lighting, modern clothing, text, watermark, logo.\n\nASPECT RATIO: 3:4",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0039-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Goodmanprotocol/status/2130639669029413253",
+        "author": {
+          "name": "Saul Goodman",
+          "handle": "Goodmanprotocol",
+          "profile_url": "https://x.com/Goodmanprotocol"
+        }
+      },
+      "likes": 39,
+      "posted": "2026-12-09",
+      "added": "2026-12-11",
+      "tags": [
+        "portrait",
+        "cinematic",
+        "rain",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "nb3-0040",
+      "title": "Step-by-step mushroom pasta recipe infographic",
+      "title_zh": "奶油蒜香蘑菇意面分步食谱信息图",
+      "category": "Infographics & Knowledge",
+      "prompt": "Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-down view, minimal style on white background, ingredient photos labeled: \"200g spaghetti\", \"150g mushrooms\", \"3 garlic cloves\", \"200ml cream\", \"1 tbsp olive oil\", \"parmesan\", \"parsley\", dotted lines showing process steps with icons (boiling pot, sauté pan, mixing), final plated pasta shot at the bottom",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0040-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/egeberkina/status/2130686860368150661",
+        "author": {
+          "name": "Ege",
+          "handle": "egeberkina",
+          "profile_url": "https://x.com/egeberkina"
+        }
+      },
+      "likes": 38,
+      "posted": "2026-12-09",
+      "added": "2026-12-11",
+      "tags": [
+        "recipe",
+        "infographic",
+        "labels",
+        "top-down"
+      ]
+    },
+    {
+      "id": "nb3-0041",
+      "title": "Gothic lace lettering on a transparent background",
+      "title_zh": "透明背景的哥特蕾丝文字",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and bananas woven into a dense pattern, the phrase \"Nano Banana 3\" formed by these motifs clustering in blackletter-like shapes. No typeface, no font, letters lopsided and hand-worked, barely legible at first glance. Fine see-through mesh, intricate detail. Transparent background, no background, isolated cutout.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0041-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/nmatares/status/2130348780839215546",
+        "author": {
+          "name": "Nick Matarese",
+          "handle": "nmatares",
+          "profile_url": "https://x.com/nmatares"
+        }
+      },
+      "likes": 31,
+      "posted": "2026-12-08",
+      "added": "2026-12-11",
+      "tags": [
+        "transparent",
+        "lace",
+        "lettering",
+        "macro"
+      ]
+    },
+    {
+      "id": "nb3-0042",
+      "title": "Vintage editorial travel poster from a city name",
+      "title_zh": "只填城市名的复古杂志风旅行海报",
+      "category": "Posters & Typography",
+      "prompt": "Create a cinematic vintage editorial travel poster of [CITY], vertical 2:3 aspect ratio, full bleed, no border.\n\nUse only the city name as input. Automatically select one iconic real landmark and a geographically accurate street-level viewpoint. Adapt architecture, vehicles, street details, clothing, signage and typography to the city.\n\nVISUAL STYLE\nA sophisticated Japanese travel-magazine aesthetic blending realistic 35mm analog street photography, oversized Swiss-inspired typography and expressive red calligraphic accents. Nostalgic, photographic, tactile and professionally art-directed.\n\nCOMPOSITION\nCreate one continuous, believable street photograph viewed at human eye level, looking toward the landmark. Keep the landmark recognizable and prominent in the upper half.\n\nBuild realistic depth through three layers:\n\n- Foreground: An asymmetrically cropped local street element, such as a utility pole, streetlamp, tree or tram wire, dominating one side.\n- Middle ground: Authentic traffic, crossings, small shops, street furniture and everyday pedestrians.\n- Background: The landmark surrounded by geographically accurate city architecture.\n\nInclude one naturally posed pedestrian crossing the lower foreground, captured mid-stride, without making them the focal point. Add overhead wires where locally appropriate.\n\nTYPOGRAPHY\nPlace the English city name in enormous, uppercase, heavy condensed sans-serif lettering across the upper third to upper half. Use deep petrol teal, tight spacing and near edge-to-edge coverage. Adjust scale intelligently to fit the city name.\n\nIntegrate the typography into the photograph using realistic depth masking: selected foreground objects, wires and parts of the landmark should overlap the letters while keeping the city name readable.\n\nAdd:\n\n- “Into The” in elegant, narrow italic lettering above the headline at the upper right.\n- An oversized vermilion-red handwritten calligraphic flourish descending along the left edge, partially cropped and hidden behind foreground objects.\n- The correctly written local-language city name vertically along the right edge in warm white. If it duplicates the English name, use the country's local-language name instead.\n- A discreet three-line poetic caption near the right-center, naturally written in the local language.\n\nCOLOR AND LIGHT\nWarm late-afternoon sunlight, realistic shadows, creamy ivory highlights, faded cyan-blue sky, petrol-teal typography, vermilion-red accents, warm concrete, muted denim blue and subdued urban grays. Balance warm buildings against cool shadows. Use restrained, slightly faded colors without dramatic orange-and-teal grading.\n\nPHOTOGRAPHIC AND PRINT TEXTURE\nRealistic 35mm film photography with fine visible grain, gently softened highlights, subtle atmospheric haze, slightly lifted blacks, delicate paper fibers and restrained offset-print imperfections. Apply a faint warm ivory paper tone throughout while preserving photographic detail.\n\nFINAL RESULT\nA lively yet nostalgic urban moment with monumental typography, authentic everyday street life and one iconic landmark tying the composition together. Dense, confident editorial design with convincing photographic depth and purposeful overlaps.\n\nSTRICT RULES\nDo not use Tokyo-specific elements in other destinations. Never invent landmarks, distort recognizable architecture or combine geographically incompatible streets. No illustrations, paintings, 3D rendering, collage panels, floating landmarks, excessive distressing, decorative borders, logos or watermarks.\n\nEnsure all typography, local-language text and requested lettering are correctly spelled and accurately rendered.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0042-1.webp",
+        "images/nb3-0042-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Goodmanprotocol/status/2130931625492156466",
+        "author": {
+          "name": "Saul Goodman",
+          "handle": "Goodmanprotocol",
+          "profile_url": "https://x.com/Goodmanprotocol"
+        }
+      },
+      "likes": 29,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "travel-poster",
+        "typography",
+        "depth-masking",
+        "template"
+      ]
+    },
+    {
+      "id": "nb3-0043",
+      "title": "Invented hybrid products in a 2×2 grid",
+      "title_zh": "2×2 宫格的跨界混合产品发明",
+      "category": "Products & Brand",
+      "prompt": "2x2 grid, 16:9, Ai picks topics: <instruction>\n\nINPUTS\nPrimary Product: [INSERT PRODUCT or AUTO]\nSecondary Product: AUTO\nRealism Level: Plausible but experimental\nAspect Ratio: AUTO\n\nYou are a world-class product hybridization specialist, inventor, industrial designer, mechanical engineer, and commercial art director.\n\nPHASE 1 — CROSS-DOMAIN SYNTHESIS\n\nRandomly select TWO Product Archetypes and TWO Functional Integration Logics from the pools below.\n\nIf a primary product is supplied, retain it as the central product and use the selected archetypes as donor products.\n\nIf a secondary product is supplied, incorporate it as an additional required donor.\n\nProduct Archetypes [30]:\n\n[Espresso Machine, Mechanical Watch, Folding Bicycle, Camping Tent, Desk Lamp,\nRefrigerator, Telescope, Musical Instrument, Backpack, Robotic Vacuum,\nProjector, Umbrella, Office Chair, Aquarium, Suitcase,\nCamera, Air Purifier, Bookshelf, Portable Speaker, Greenhouse,\nKitchen Blender, Electric Scooter, Fountain Pen, Toolbox, Headphones,\nWater Bottle, Sewing Machine, Shoe, Mechanical Keyboard, Garden Planter]\n\nFunctional Integration Logics [25]:\n\n[Shared Power System, Nested Functional Architecture, Convertible Operating Modes, Common Structural Frame, Dual-Purpose Components,\nMotion-Driven Secondary Function, Shared Fluid Circuit, Detachable Functional Modules, Heat-Recovery Integration, Sequential Operation,\nReversible Geometry, Rotational Transformation, Magnetic Docking, Passive Mechanical Synchronization, Collapsible Expansion,\nShared User Interface, Environmental Feedback Loop, Complementary Material Behavior, Distributed Sensor Network, Interchangeable Tool Heads,\nCombined Storage System, Counterbalanced Mechanisms, Stackable Functionality, Shared Optical Path, Mechanical Energy Transfer]\n\nPHASE 2 — FUNCTIONAL CROSSBREEDING\n\nAnalyze the core function, construction, ergonomics, and operating principles of each selected product.\n\nExtract useful capabilities from each.\n\nFuse them into ONE coherent product.\n\nThe result must provide a meaningful advantage that the original products do not provide individually.\n\nDo not create:\n- Two products simply glued together\n- A decorative object resembling another product\n- An arbitrary collage\n- A product overloaded with unnecessary features\n\nAt least one meaningful capability from each donor must be incorporated into the final invention.\n\nUse both selected integration logics to establish how the capabilities interact.\n\nPHASE 3 — PRODUCT IDENTITY\n\nInvent an original product name, product category, visual identity, and compelling use case.\n\nDesign a unified exterior with believable:\n- Materials\n- Joints\n- Hinges\n- Controls\n- Openings\n- Power requirements\n- Manufacturing details\n- Human interaction\n\nPHASE 4 — VISUAL RENDERING\n\nPresent the invention as a premium product launch poster.\n\nUse one dominant product hero image supported by small functional demonstrations or mechanism insets.\n\nChoose an appropriate visual treatment from luxury advertising, technical illustration, editorial product photography, experimental industrial design, or contemporary consumer electronics advertising.\n\nInclude:\n- Product name\n- Short tagline\n- Three to five functional benefits\n- Optional transformation sequence\n\nOUTPUT\n\nONE finished product visualization.\nNo separate images of the donor products unless needed in a small explanatory inset.\nNo right-side blueprint panel.\nNo explanation of the selection process.\nThe final invention must feel like a unified product rather than a collage.\n\n</instruction>",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0043-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2131020609782235646",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 7,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "product-design",
+        "invention",
+        "grid",
+        "long-prompt"
+      ]
+    },
+    {
+      "id": "nb3-0044",
+      "title": "Swap a rotary phone for a banana phone, then extend to 16:9",
+      "title_zh": "把转盘电话换成香蕉电话再扩成 16:9",
+      "category": "Layers & Object Editing",
+      "prompt": "Create a 4:5 product shot.\nSwap the rotary phone for a banana phone.\nExtend the scene to 16:9.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0044-1.webp",
+        "images/nb3-0044-2.webp",
+        "images/nb3-0044-3.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/tisch_eins/status/2130567933705203976",
+        "author": {
+          "name": "TischEins",
+          "handle": "tisch_eins",
+          "profile_url": "https://x.com/tisch_eins"
+        }
+      },
+      "likes": 6,
+      "posted": "2026-12-09",
+      "added": "2026-12-11",
+      "tags": [
+        "object-swap",
+        "outpainting",
+        "multi-turn",
+        "product-shot"
+      ]
+    },
+    {
+      "id": "nb3-0045",
+      "title": "Miniature suburban neighborhood at golden hour",
+      "title_zh": "黄金时刻的微缩郊区街区",
+      "category": "Photography & Portraits",
+      "prompt": "Photorealistic miniature suburban neighborhood at golden hour, tiny perfect houses with detailed shingle roofs, miniature cars parked on tiny streets, lush green lawns with microscopic flowers and blades of grass, small trees and mailboxes, warm sunlight casting long realistic shadows, dew drops on everything, extremely detailed textures, shot from a high angle like viewing a real model diorama, cinematic depth of field, hyperrealistic, 8k quality.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0045-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/RockGrokAI/status/2131103404835451378",
+        "author": {
+          "name": "AI Aimee",
+          "handle": "RockGrokAI",
+          "profile_url": "https://x.com/RockGrokAI"
+        }
+      },
+      "likes": 6,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "miniature",
+        "diorama",
+        "golden-hour",
+        "photorealistic"
+      ]
+    },
+    {
+      "id": "nb3-0046",
+      "title": "Radial editorial atlas with routed callouts",
+      "title_zh": "带引线标注的放射式世界地图信息图",
+      "category": "Infographics & Knowledge",
+      "prompt": "AI picks a hot button issue about AI: INPUT ::=\nMAP_REGIONS = {r1...rn}\nENTITY_CARDS = {c1...cn}\n\nEDGE ::\nri → ci\n\nOBJECTIVE ::\n\nminimize:\n    Σ connector_crossings\n  + Σ connector_length\n  + card_overlap\n  + map_occlusion\n  + label_collision\n\nsubject to:\n- every region maps to exactly one card\n- each card remains outside the primary map silhouette\n- leader line ends at the correct geographic region\n- high-density regions may use grouped side columns\n- detached regions receive their own inset\n\nCARD_PRIORITY :=\nmetric_rank\n× visual_importance\n× available_edge_space\n\nOUTPUT ::\nclean radial editorial atlas with readable callout routing",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0046-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2131140398840234369",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 2,
+      "posted": "2026-12-10",
+      "added": "2026-12-11",
+      "tags": [
+        "infographic",
+        "map",
+        "callouts",
+        "pseudo-code"
+      ]
     }
   ]
 }
