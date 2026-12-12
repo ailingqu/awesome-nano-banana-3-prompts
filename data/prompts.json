@@ -1282,6 +1282,90 @@
         "callouts",
         "pseudo-code"
       ]
+    },
+    {
+      "id": "nb3-0048",
+      "title": "2.5D cutaway of a corner bistro at night",
+      "title_zh": "雨夜街角小酒馆 2.5D 剖面插画",
+      "category": "Illustration & 3D",
+      "prompt": "A crisp 2.5D architectural cutaway illustration centered in a 1:1 square frame at a 30-degree orthographic angle, slicing cleanly through a two-story brick corner bistro on a rain-slicked night boulevard. The lower-level interior glows with warm tungsten pendant lights over honeyed oak tables, a gleaming brass espresso machine, chalkboard menus, and patrons seated beside tall brass-framed windows. Above, a cozy second-floor dining loft and exposed brick walls showcase sharp structural precision. Outside, wet granite cobblestones and a painted crosswalk mirror the amber shopfront signage, glowing iron street lanterns, and warm interior spill. Rendered with clean isometric 3D craft, rich materiality, deep indigo night shadows, and balanced 1:1 spatial composition.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0048-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DavidLi36143625/status/2131315257524244614",
+        "author": {
+          "name": "David Liang",
+          "handle": "DavidLi36143625",
+          "profile_url": "https://x.com/DavidLi36143625"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-11",
+      "added": "2026-12-12",
+      "tags": [
+        "isometric",
+        "cutaway",
+        "illustration"
+      ]
+    },
+    {
+      "id": "nb3-0049",
+      "title": "Physically honest spacecraft shots in vacuum (2x2)",
+      "title_zh": "真空物理真实的太空飞船四宫格",
+      "category": "Photography & Portraits",
+      "prompt": "2x2 grid, 16:9, pick different stunning subjects: COUNTERFACTUAL   the vessel/station exists. Nothing else is suspended.\nINTENT     indifference of the environment; a built thing in a place that will not help it\nUNKNOWNS   sun direction ;  albedo of nearby bodies ;  orbit ;  exposure\nWHAT THE ABSENCE OF AIR DELETES\n  no scattering ⇒ NO aerial perspective. Distant objects are as contrasty and saturated as near ones.\n             ⇒ scale and distance become genuinely unreadable — this is a real and reported phenomenon,\n               and it should be the FEEL of the shot, not corrected away.\n  no scattering ⇒ NO ambient fill. The only fill is BOUNCE: planetshine (and it carries the planet's\n             colour — blue-white off ocean/cloud, ochre off Mars, grey off lunar regolith), or light\n             kicked off the vessel's own hull. Shadows are near-black, and what little lives in them is\n             coloured by whatever bounced it.\n  no scattering ⇒ NO visible beams, no godrays, no haze, no volumetric anything. A searchlight in vacuum\n             is invisible except where it lands.\n  no air     ⇒ NO smoke trails, no contrails, no billowing dust clouds, no fire that spreads as flame.\n             Explosive decompression vents a brief directional jet that disperses instantly and does not\n             bloom into a fireball.\n  no air     ⇒ NO banking, no airfoils doing anything, no swooping turns. Attitude changes come from\n             discrete RCS pulses — short, hard, directional, and they must be POINTED correctly for the\n             rotation shown (a pitch up fires a specific pair). Main thrust changes velocity, not heading.\n  no air     ⇒ a rocket plume EXPANDS as it leaves the bell (no back-pressure to confine it), flaring into\n             a wide translucent cone — not a tight blue pencil.\n  on an airless surface, kicked dust follows BALLISTIC parabolas and lands. It does not hang, billow,\n             swirl, or form a cloud. Apollo footage is the reference.\nTHE EXPOSURE BUDGET (decisive)\n  sunlight at 1 AU is full daylight ⇒ a sunlit hull exposes at roughly sunny-16.\n             ⇒ at that exposure STARS DO NOT REGISTER. A correctly exposed sunlit spacecraft sits against\n               a BLACK sky. A dense starfield behind a bright hull is two exposures claiming to be one.\n             ⇒ the honest version: black sky, or a hull in shadow/planetshine with stars, never both bright.\n  the terminator on any sphere is HARD and high-contrast — no soft wrap, no twilight band (unless the body\n             has an atmosphere, which then glows as a thin limb arc and must be lit from the same sun)\nOVERDETERMINATION   sun direction recovered from hull shading, from every cast shadow, from the planet's\n                    own terminator, and from specular glints — one vector, and the planet's phase must\n                    agree with the vessel's lighting\nHONEST      one sun, one bounce source, one exposure: brutal contrast, black fill, no medium anywhere\nFORBIDDEN   visible light beams, haze, or volumetric shafts in vacuum ;\n            a brilliantly sunlit hull against a rich starfield ;\n            shadow detail with no reflective body present to have filled it ;\n            distant ships veiled or desaturated by \"distance\" where there is no air to veil them ;\n            spacecraft banking into turns, or trailing smoke ;\n            an explosion that fireballs and billows ;\n            dust rising in clouds on an airless body ;\n            a soft, gradual day/night terminator on an airless world ;\n            RCS thrusters firing in a direction that does not produce the rotation depicted ;\n            engine exhaust as a tight collimated beam.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0049-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2131362362053583135",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 7,
+      "posted": "2026-12-11",
+      "added": "2026-12-12",
+      "tags": [
+        "space",
+        "physics",
+        "grid"
+      ]
+    },
+    {
+      "id": "nb3-0050",
+      "title": "AR culinary deconstruction of four Asian meals",
+      "title_zh": "四道亚洲名菜的 AR 食材拆解图",
+      "category": "Infographics & Knowledge",
+      "prompt": "2x2 grid, do this for 4 famous asian meals  scene: \"AR Culinary Deconstruction\" target_variable: \"$DISH_NAME\" environment: \"Clean white studio, soft overhead softbox\" physical_layer:   base: \"Textured dark slate + clean white plate\"   food: \"Semantic inference: Separate primary ingredients of $ DISH_NAME\"   actor: \"1/12 scale plastic country of origin chef action figure posing with tools\"   prop: \"Background Menu box displaying completed $ DISH_NAME\" digital_layer:   ui_type: \"Frosted glass spatial UI cards\"   ui_content: \"Semantic inference: Flavor radar chart for $ DISH_NAME\"   fx: \"Floating flat graphic steam and herbs\"",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0050-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2131405647035990087",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 4,
+      "posted": "2026-12-11",
+      "added": "2026-12-12",
+      "tags": [
+        "food",
+        "infographic",
+        "ui"
+      ]
     }
   ]
 }

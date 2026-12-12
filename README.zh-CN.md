@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--11-blue) ![Prompts](https://img.shields.io/badge/prompts-45-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--12-blue) ![Prompts](https://img.shields.io/badge/prompts-48-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **45 条提示词** · 8 个分类 · 最近更新 **2026-12-11**
+共 **48 条提示词** · 8 个分类 · 最近更新 **2026-12-12**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,12 +21,12 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (6)
-- [摄影与人像](#摄影与人像) (9)
-- [插画与 3D](#插画与-3d) (9)
+- [摄影与人像](#摄影与人像) (10)
+- [插画与 3D](#插画与-3d) (10)
 - [产品与品牌](#产品与品牌) (4)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (5)
 - [透明 PNG 与抠图](#透明-png-与抠图) (4)
-- [信息图与知识类](#信息图与知识类) (5)
+- [信息图与知识类](#信息图与知识类) (6)
 - [角色与一致性](#角色与一致性) (3)
 - [怎么用](#怎么用)
 
@@ -296,6 +296,65 @@ ASPECT RATIO: 3:4
 
 </details>
 
+<a id="nb3-0049"></a>
+
+### 真空物理真实的太空飞船四宫格
+
+<img src="images/nb3-0049-1.webp" width="420" alt="真空物理真实的太空飞船四宫格">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2131362362053583135) 来自 X · ❤️ 7 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+2x2 grid, 16:9, pick different stunning subjects: COUNTERFACTUAL   the vessel/station exists. Nothing else is suspended.
+INTENT     indifference of the environment; a built thing in a place that will not help it
+UNKNOWNS   sun direction ;  albedo of nearby bodies ;  orbit ;  exposure
+WHAT THE ABSENCE OF AIR DELETES
+  no scattering ⇒ NO aerial perspective. Distant objects are as contrasty and saturated as near ones.
+             ⇒ scale and distance become genuinely unreadable — this is a real and reported phenomenon,
+               and it should be the FEEL of the shot, not corrected away.
+  no scattering ⇒ NO ambient fill. The only fill is BOUNCE: planetshine (and it carries the planet's
+             colour — blue-white off ocean/cloud, ochre off Mars, grey off lunar regolith), or light
+             kicked off the vessel's own hull. Shadows are near-black, and what little lives in them is
+             coloured by whatever bounced it.
+  no scattering ⇒ NO visible beams, no godrays, no haze, no volumetric anything. A searchlight in vacuum
+             is invisible except where it lands.
+  no air     ⇒ NO smoke trails, no contrails, no billowing dust clouds, no fire that spreads as flame.
+             Explosive decompression vents a brief directional jet that disperses instantly and does not
+             bloom into a fireball.
+  no air     ⇒ NO banking, no airfoils doing anything, no swooping turns. Attitude changes come from
+             discrete RCS pulses — short, hard, directional, and they must be POINTED correctly for the
+             rotation shown (a pitch up fires a specific pair). Main thrust changes velocity, not heading.
+  no air     ⇒ a rocket plume EXPANDS as it leaves the bell (no back-pressure to confine it), flaring into
+             a wide translucent cone — not a tight blue pencil.
+  on an airless surface, kicked dust follows BALLISTIC parabolas and lands. It does not hang, billow,
+             swirl, or form a cloud. Apollo footage is the reference.
+THE EXPOSURE BUDGET (decisive)
+  sunlight at 1 AU is full daylight ⇒ a sunlit hull exposes at roughly sunny-16.
+             ⇒ at that exposure STARS DO NOT REGISTER. A correctly exposed sunlit spacecraft sits against
+               a BLACK sky. A dense starfield behind a bright hull is two exposures claiming to be one.
+             ⇒ the honest version: black sky, or a hull in shadow/planetshine with stars, never both bright.
+  the terminator on any sphere is HARD and high-contrast — no soft wrap, no twilight band (unless the body
+             has an atmosphere, which then glows as a thin limb arc and must be lit from the same sun)
+OVERDETERMINATION   sun direction recovered from hull shading, from every cast shadow, from the planet's
+                    own terminator, and from specular glints — one vector, and the planet's phase must
+                    agree with the vessel's lighting
+HONEST      one sun, one bounce source, one exposure: brutal contrast, black fill, no medium anywhere
+FORBIDDEN   visible light beams, haze, or volumetric shafts in vacuum ;
+            a brilliantly sunlit hull against a rich starfield ;
+            shadow detail with no reflective body present to have filled it ;
+            distant ships veiled or desaturated by "distance" where there is no air to veil them ;
+            spacecraft banking into turns, or trailing smoke ;
+            an explosion that fireballs and billows ;
+            dust rising in clouds on an airless body ;
+            a soft, gradual day/night terminator on an airless world ;
+            RCS thrusters firing in a direction that does not produce the rotation depicted ;
+            engine exhaust as a tight collimated beam.
+```
+
+</details>
+
 <a id="nb3-0045"></a>
 
 ### 黄金时刻的微缩郊区街区
@@ -425,6 +484,22 @@ Reimagine the Tower of Babel as ancient artificial intelligence
 ```text
 日系动画电影风格：雨后的放学时分，一位短发少女站在便利店门口，穿着藏蓝色校服，肩背书包，一手收起透明雨伞，另一只手接过店员递来的热饮。一只橘猫蹲在她脚边，仰头望着杯口的热气。店内暖光透过玻璃洒在人行道上，水洼映出人物与招牌，远处天空泛着淡紫色晚霞。人物手部自然，雨伞结构准确，线条干净，色彩柔和，横向构图，充满温暖的日常感。
 ```
+
+<a id="nb3-0048"></a>
+
+### 雨夜街角小酒馆 2.5D 剖面插画
+
+<img src="images/nb3-0048-1.webp" width="420" alt="雨夜街角小酒馆 2.5D 剖面插画">
+
+作者 [@DavidLi36143625](https://x.com/DavidLi36143625/status/2131315257524244614) 来自 X · ❤️ 1 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+A crisp 2.5D architectural cutaway illustration centered in a 1:1 square frame at a 30-degree orthographic angle, slicing cleanly through a two-story brick corner bistro on a rain-slicked night boulevard. The lower-level interior glows with warm tungsten pendant lights over honeyed oak tables, a gleaming brass espresso machine, chalkboard menus, and patrons seated beside tall brass-framed windows. Above, a cozy second-floor dining loft and exposed brick walls showcase sharp structural precision. Outside, wet granite cobblestones and a painted crosswalk mirror the amber shopfront signage, glowing iron street lanterns, and warm interior spill. Rendered with clean isometric 3D craft, rich materiality, deep indigo night shadows, and balanced 1:1 spatial composition.
+```
+
+</details>
 
 <a id="nb3-0008"></a>
 
@@ -820,6 +895,18 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 ```text
 Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-down view, minimal style on white background, ingredient photos labeled: "200g spaghetti", "150g mushrooms", "3 garlic cloves", "200ml cream", "1 tbsp olive oil", "parmesan", "parsley", dotted lines showing process steps with icons (boiling pot, sauté pan, mixing), final plated pasta shot at the bottom
+```
+
+<a id="nb3-0050"></a>
+
+### 四道亚洲名菜的 AR 食材拆解图
+
+<img src="images/nb3-0050-1.webp" width="420" alt="四道亚洲名菜的 AR 食材拆解图">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2131405647035990087) 来自 X · ❤️ 4 赞（收录时）
+
+```text
+2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
 ```
 
 <a id="nb3-0046"></a>
