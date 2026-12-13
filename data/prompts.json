@@ -1366,6 +1366,263 @@
         "infographic",
         "ui"
       ]
+    },
+    {
+      "id": "nb3-0051",
+      "title": "Hamlet poster made entirely of the play's text",
+      "title_zh": "用剧本原文拼出的《哈姆雷特》海报",
+      "category": "Posters & Typography",
+      "prompt": "a stunning poster for hamlet, made completely out of the text in act 3 scene 1",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0051-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/emollick/status/2131131371724959961",
+        "author": {
+          "name": "Ethan Mollick",
+          "handle": "emollick",
+          "profile_url": "https://x.com/emollick"
+        }
+      },
+      "likes": 1837,
+      "posted": "2026-12-10",
+      "added": "2026-12-13",
+      "tags": [
+        "poster",
+        "typography",
+        "text-art"
+      ]
+    },
+    {
+      "id": "nb3-0052",
+      "title": "\"Earth Aliens\" specimen files of real deep-sea life",
+      "title_zh": "「地球异星生命档案」科学信息图",
+      "category": "Infographics & Knowledge",
+      "prompt": "地球異星生命檔案 × Scientific Imaging 科學成像 × Low-key Photography 低調攝影 × Scientific Visualization 科學可視化 × Integrated Editorial Typography 融合式編輯排版。\n\n依序為以下六種真實存在且具有強烈外星感的地球生物，各創作一張現代科幻風格的生物檔案。\n\nEA 001｜小口管眼魚（Macropinna microstoma）\n透明頭罩、可旋轉管狀眼、微光視覺。\n\nEA 002｜大鰭魷魚（Magnapinna spp.）\n大型鰭、肘狀彎折附肢、超長絲狀腕足與觸腕。\n\nEA 003｜球形放射蟲（Spumellaria）\n矽質骨架、放射對稱、精密網孔結構。\n\nEA 004｜絨毛管水母（Apolemia lanosa）\n群體生命、功能單元分工、鏈式捕食結構。\n\nEA 005｜多頭絨泡菌（Physarum polycephalum）\n多核單細胞、網絡重組、路徑優化能力。\n\nEA 006｜鱗角腹足蝸牛（Chrysomallon squamiferum）\n黑色族群的硫化鐵礦化鱗片、化學合成共生、深海熱液環境。\n\n保留各種生物真實的形態、生理構造、身體比例、色彩、材質及生態習性。\n\n根據生物自身的尺度與棲息環境，自由選擇水下攝影、微距攝影、顯微成像等科學影像方式，運用具有物理可信度的低調光影與真實生態空間，營造深邃、神秘而富有視覺衝擊力的異星生命氛圍。\n\n突出最具辨識度的生物形態，根據其特殊構造與生命機制，自由選擇局部放大、結構引線、比例比較、功能示意、顯微構造或生理機制圖解等解析方式。\n\n採用現代科幻風格的大字體編輯排版，統一使用 EARTH ALIENS｜地球異星生命檔案作為系列標識。\n\n突出檔案編號、生物中文名稱及拉丁文分類名稱，呈現三項核心生物特徵，每項以醒目的繁體中文關鍵詞搭配20字以內的簡短說明。\n\n基本生物資訊以大字數據與簡潔圖形呈現，另以一句精煉文字揭示其具有外星感的核心原因。\n\n以生物影像為絕對視覺核心，使科學解析與文字自然融入生態背景。建立鮮明的文字層級、清晰的圖地對比及充足留白，確保手機正常瀏覽時文字清晰可讀。\n\n六張保持統一的系列設計語言，根據各種生物特徵自由變化構圖、視角、配色、背景及資訊布局。\n\n所有生物學資訊以可核實的科學事實為依據，明確區分生態影像、科學示意與實驗結果，避免虛構器官、能力及數據。無法確認的精確數據不予標註。\n\n避免過度銳化、虛假生物發光、裝飾性科技線框、密集資訊卡片及重複解析內容。\n\n2:3 直式，逐張獨立單圖。\n左下深藍小圓點，後接白色極細體 DeepBlue。\nn=6",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0052-1.webp",
+        "images/nb3-0052-2.webp",
+        "images/nb3-0052-3.webp",
+        "images/nb3-0052-4.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DeepBlueX0/status/2131629458398322756",
+        "author": {
+          "name": "DeepBlue深藍",
+          "handle": "DeepBlueX0",
+          "profile_url": "https://x.com/DeepBlueX0"
+        }
+      },
+      "likes": 3,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "infographic",
+        "science",
+        "series"
+      ]
+    },
+    {
+      "id": "nb3-0053",
+      "title": "Emerald, espresso and brass Art Nouveau palette plate and facade",
+      "title_zh": "新艺术风格配色样板与建筑立面",
+      "category": "Illustration & 3D",
+      "prompt": "IMAGE PROMPT (Theme)\nA 1:1 square museum-grade Art Nouveau color-palette plate composed with symmetrical whiplash-curved geometry. Three interlocking organic panels showcase rare tactile materials strictly locked to the palette: backlit translucent cathedral stained glass in deep emerald (#115E46) with delicate botanical veining, hand-carved lacquered espresso bog-oak (#2B1D16) with flowing relief curves, and brushed antique brass (#C9A24D) with fine iris repoussé filigree. Engraved in elegant Art Nouveau serif typography directly upon each respective surface are the words \"EMERALD\", \"ESPRESSO\", and \"BRASS\". Dramatic directional chiaroscuro and warm raking light illuminate the beveled glass, satin metal, and dark wood grain, casting subtle emerald caustics. Captured on a medium-format macro lens with razor-sharp micro-textures and archival depth.\n\nIMAGE PROMPT (Scene)\nA symmetrical 1:1 fine-art architectural photograph of a monumental Art Nouveau conservatory facade at dusk. The structure is sculpted from dark espresso basalt and carved espresso-stained mahogany, framed by sinuous, whiplash-curved burnished brass filigree and botanical ironwork. At the center, a soaring parabolic archway houses intricate emerald stained-glass windows, backlit from within by warm brass lantern light that casts jewel-toned emerald reflections across wet espresso cobblestone steps. Glazed emerald ceramic friezes and delicate brass floral medallions adorn the upper cornices, veiled in thin, lingering evening mist. Captured with a medium-format tilt-shift lens for razor-sharp vertical symmetry, dramatic chiaroscuro contrast, and strict chromatic lock to emerald, espresso, and brass.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0053-1.webp",
+        "images/nb3-0053-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DavidLi36143625/status/2131722718831894852",
+        "author": {
+          "name": "David Liang",
+          "handle": "DavidLi36143625",
+          "profile_url": "https://x.com/DavidLi36143625"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "architecture",
+        "art-nouveau",
+        "hex-color"
+      ]
+    },
+    {
+      "id": "nb3-0054",
+      "title": "Miniature-globe luxury travel poster template",
+      "title_zh": "微缩地球旅行海报模板",
+      "category": "Posters & Typography",
+      "prompt": "Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.\n\nMain Subject: A joyful young female traveler sits naturally on a beautifully crafted miniature globe inspired by {DESTINATION}. She wears modern neutral-toned travel clothing and white sneakers, holds a vintage camera, and expresses a relaxed, adventurous spirit.\n\nMiniature World: Transform the globe into a highly detailed miniature diorama featuring {DESTINATION}'s most iconic landmarks, architecture, mountains, coastlines, forests, rivers, villages, transportation, and famous attractions. Blend everything into a seamless handcrafted paper-cut world with realistic miniature textures.\n\nSurrounding Details: Add authentic destination-inspired elements, including traditional food, flowers, cultural artifacts, wildlife, flags, passport stamps, souvenirs, local transportation, and recognizable cultural symbols.\n\nTypography & Layout:\n\n- Top: Display \"{DESTINATION}\" in oversized, elegant serif typography spanning almost the entire width.\n- Below the title: Add the handwritten slogan \"{DESTINATION TAGLINE}\".\n- Top left: \"Collect Moments. Not Things.\"\n- Top right: A circular tourism badge featuring \"{DESTINATION TOURISM SLOGAN}\".\n- Left side: A clean vertical icon list featuring New Places, Real Stories, Local Flavors, Slow Travel, and Lasting Memories.\n- Bottom: Arrange premium miniature souvenirs, local foods, flowers, cultural objects, and destination-inspired transportation.\n- Bottom caption: \"Travel. Experience. Live.\"\n\nVisual Style: Premium tourism campaign, luxury editorial design, handcrafted paper sculpture, layered paper-cut artwork, miniature diorama, realistic clay-model aesthetic, ultra-detailed textures, cinematic composition, soft warm natural lighting, subtle volumetric effects, ambient occlusion, gentle depth of field, cream background, muted earth-tone palette, sophisticated typography, balanced composition, photorealistic details, 8K quality.\n\nOverall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0054-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Goodmanprotocol/status/2131413068647469110",
+        "author": {
+          "name": "Saul Goodman",
+          "handle": "Goodmanprotocol",
+          "profile_url": "https://x.com/Goodmanprotocol"
+        }
+      },
+      "likes": 74,
+      "posted": "2026-12-11",
+      "added": "2026-12-13",
+      "tags": [
+        "poster",
+        "travel",
+        "template",
+        "diorama"
+      ]
+    },
+    {
+      "id": "nb3-0055",
+      "title": "Portrait fused with thick acrylic impasto paint",
+      "title_zh": "写实人像与厚涂丙烯融合",
+      "category": "Photography & Portraits",
+      "prompt": "Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.\n\nPose & Expression: Three-quarter portrait, head slightly turned, looking directly at the camera with a calm, confident expression and slightly parted lips.\n\nBackground: Textured teal-blue canvas wall covered in expressive multicolored paint splashes, thick brushstrokes, and dripping acrylic paint.\n\nArt Style: Fusion of photorealistic fashion photography and bold impasto painting, rich colors, heavy paint textures, glossy wet-paint details, dramatic artistic composition, soft natural lighting, ultra-detailed skin texture, cinematic depth of field.\n\nComposition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0055-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Goodmanprotocol/status/2131656905739186543",
+        "author": {
+          "name": "Saul Goodman",
+          "handle": "Goodmanprotocol",
+          "profile_url": "https://x.com/Goodmanprotocol"
+        }
+      },
+      "likes": 53,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "portrait",
+        "paint",
+        "editorial"
+      ]
+    },
+    {
+      "id": "nb3-0056",
+      "title": "Candid street-style portrait with headphones",
+      "title_zh": "戴耳机的街拍抓拍人像",
+      "category": "Photography & Portraits",
+      "prompt": "Create an ultra-realistic candid street-style portrait photograph of a young woman with a short, voluminous, layered dark brown-black bob haircut, soft messy curtain bangs, and a warm, natural smile showing her teeth. She has delicate facial features, expressive dark eyes, subtle natural makeup, and small silver hoop earrings.\n\nShe is wearing an oversized beige/khaki utility jacket with a high collar over a dark inner outfit. Large black over-ear headphones rest around her neck. One hand, wearing a dark charcoal-gray knitted glove, is gently raised beside her neck, casually touching her hair.\n\nPose & Expression: Relaxed, spontaneous candid pose, shoulders slightly angled, looking directly into the camera with a genuine cheerful smile. Natural body language, effortless personality.\n\nPhotography Style: Professional editorial street photography, authentic behind-the-scenes candid atmosphere, shot on a high-end DSLR camera with an 85mm portrait lens, shallow depth of field, beautifully blurred urban background, soft natural overcast daylight, realistic skin texture, subtle film grain, gentle muted color grading.\n\nComposition: Vertical 9:16 portrait, medium close-up framing from the waist up, subject positioned centrally, face in sharp focus, softly blurred neutral gray and white architectural background.\n\nOverall Aesthetic: Photorealistic, cinematic, natural imperfections, soft contrast, muted earthy tones, premium fashion editorial photography, unposed spontaneous moment, exceptionally realistic details.\n\nNo text, no watermark, no artificial beauty filters, no exaggerated facial features.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0056-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/harboriis/status/2131742490143400151",
+        "author": {
+          "name": "Harboris",
+          "handle": "harboriis",
+          "profile_url": "https://x.com/harboriis"
+        }
+      },
+      "likes": 35,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "portrait",
+        "street",
+        "photorealism"
+      ]
+    },
+    {
+      "id": "nb3-0057",
+      "title": "Trucker hat mockup worn backwards",
+      "title_zh": "反戴卡车帽的产品样机图",
+      "category": "Products & Brand",
+      "prompt": "A professional close-up, rear-view product mockup photo of a woman wearing a two-tone trucker hat backwards, with the white front panel facing the camera and clearly visible, and the black brim and mesh back oriented toward the front. Her blonde hair is styled in a loose, thick braid. Her right hand is raised to touch the side of the hat, showcasing several rings on her fingers and a stack of chunky silver link bracelets and cuffs on her wrist. She is wearing a plain sage green t-shirt. Soft, flattering studio lighting, crisp realistic fabric and jewelry details, clean commercial product photography, and a soft-focus neutral-toned textured wall background with shallow depth of field.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0057-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/heathergreen/status/2131841520492065183",
+        "author": {
+          "name": "Heather Green",
+          "handle": "heathergreen",
+          "profile_url": "https://x.com/heathergreen"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "mockup",
+        "product",
+        "apparel"
+      ]
+    },
+    {
+      "id": "nb3-0058",
+      "title": "Gothic jewellery campaign ear close-ups",
+      "title_zh": "哥特首饰广告耳部特写",
+      "category": "Photography & Portraits",
+      "prompt": "High-fashion editorial close-up photography for a gothic jewellery campaign, 16:9 aspect ratio. Shot from a sideways/almost rear three-quarter angle focusing sharply on the left ear and pale neck of a very fair-skinned woman with jet-black glossy straight hair and an undercut. Her ear is heavily adorned with polished silver chrome gothic piercings. Jet black monochrome studio background, soft diffused cool lighting highlighting metallic reflections and realistic skin texture, shallow depth of field, shot on 85mm macro lens, photorealistic, no text. She is wearing a sleeveless high neck black goth top, no bra strap visible.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0058-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/genevieve__h/status/2131408068235677817",
+        "author": {
+          "name": "genevieveh@",
+          "handle": "genevieve__h",
+          "profile_url": "https://x.com/genevieve__h"
+        }
+      },
+      "likes": 972,
+      "posted": "2026-12-11",
+      "added": "2026-12-13",
+      "tags": [
+        "jewellery",
+        "campaign",
+        "macro"
+      ]
+    },
+    {
+      "id": "nb3-0059",
+      "title": "Historic days as beach-driftwood dioramas",
+      "title_zh": "漂流木拼出的历史瞬间微缩场景",
+      "category": "Illustration & 3D",
+      "prompt": "2x2 grid, 16:9 3d diorama of 4 days that changed history \n\n*Transforms the subject into a beach-combed sculpture.*\nAnchor: `[Uploaded Image]::2.5`\nMorphology: `Assembled individual wooden pieces, organic flow, gap-filled silhouette, nailed/tied construction::3`\nMaterial Physics: `Sun-bleached wood, salt-worn grain, dry texture, grey/beige palette, rusty nails::3`\nIllumination: `Golden hour coastal sunlight, warm side lighting, long shadows::1.5`\nRender Stack: `Fine art nature photography, high texture detail, rustic aesthetic::1`\nNegative: `[labels, Polished, manufactured, plastic, metal, paint, smooth]:: -1`",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0059-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2131832961926635555",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 3,
+      "posted": "2026-12-12",
+      "added": "2026-12-13",
+      "tags": [
+        "diorama",
+        "wood",
+        "sculpture"
+      ]
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--12-blue) ![Prompts](https://img.shields.io/badge/prompts-48-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--13-blue) ![Prompts](https://img.shields.io/badge/prompts-57-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**48 prompts** · 8 categories · last update **2026-12-12**
+**57 prompts** · 8 categories · last update **2026-12-13**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,13 +20,13 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (6)
-- [Photography & Portraits](#photography--portraits) (10)
-- [Illustration & 3D](#illustration--3d) (10)
-- [Products & Brand](#products--brand) (4)
+- [Posters & Typography](#posters--typography) (8)
+- [Photography & Portraits](#photography--portraits) (13)
+- [Illustration & 3D](#illustration--3d) (12)
+- [Products & Brand](#products--brand) (5)
 - [Layers & Object Editing](#layers--object-editing) (5)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (4)
-- [Infographics & Knowledge](#infographics--knowledge) (6)
+- [Infographics & Knowledge](#infographics--knowledge) (7)
 - [Characters & Consistency](#characters--consistency) (3)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -35,17 +35,29 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 <table>
 <tr>
 <td width="33%" valign="top"><a href="#nb3-0025"><img src="images/nb3-0025-1.webp" alt="Transparent pixel sprite sheet with a time-synced spectrogram"></a><br><b>Transparent pixel sprite sheet with a time-synced spectrogram</b><br>❤️ 2,749 · @fofrAI</td>
-<td width="33%" valign="top"><a href="#nb3-0035"><img src="images/nb3-0035-1.webp" alt="Hidden word embedded in architecture"></a><br><b>Hidden word embedded in architecture</b><br>❤️ 842 · @fofrAI</td>
-<td width="33%" valign="top"><a href="#nb3-0006"><img src="images/nb3-0006-1.webp" alt="Show off realism, style switching and humour"></a><br><b>Show off realism, style switching and humour</b><br>❤️ 302 · @chetaslua</td>
+<td width="33%" valign="top"><a href="#nb3-0051"><img src="images/nb3-0051-1.webp" alt="Hamlet poster made entirely of the play's text"></a><br><b>Hamlet poster made entirely of the play's text</b><br>❤️ 1,837 · @emollick</td>
+<td width="33%" valign="top"><a href="#nb3-0058"><img src="images/nb3-0058-1.webp" alt="Gothic jewellery campaign ear close-ups"></a><br><b>Gothic jewellery campaign ear close-ups</b><br>❤️ 972 · @genevieve__h</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="#nb3-0035"><img src="images/nb3-0035-1.webp" alt="Hidden word embedded in architecture"></a><br><b>Hidden word embedded in architecture</b><br>❤️ 842 · @fofrAI</td>
+<td width="33%" valign="top"><a href="#nb3-0006"><img src="images/nb3-0006-1.webp" alt="Show off realism, style switching and humour"></a><br><b>Show off realism, style switching and humour</b><br>❤️ 302 · @chetaslua</td>
 <td width="33%" valign="top"><a href="#nb3-0001"><img src="images/nb3-0001-1.webp" alt="QR-code subway ad at King's Cross"></a><br><b>QR-code subway ad at King's Cross</b><br>❤️ 257 · @fofrAI</td>
-<td width="33%" valign="top"><a href="#nb3-0026"><img src="images/nb3-0026-1.webp" alt="Premium fashion portrait in a light-blue embroidered outfit"></a><br><b>Premium fashion portrait in a light-blue embroidered outfit</b><br>❤️ 250 · @KhanWasdn</td>
-<td width="33%" valign="top"><a href="#nb3-0036"><img src="images/nb3-0036-1.webp" alt="Split an illustration into part layers"></a><br><b>Split an illustration into part layers</b><br>❤️ 218 · @notoro_ai</td>
 </tr>
 </table>
 
 ## Posters & Typography
+
+<a id="nb3-0051"></a>
+
+### Hamlet poster made entirely of the play's text
+
+<img src="images/nb3-0051-1.webp" width="420" alt="Hamlet poster made entirely of the play's text">
+
+by [@emollick](https://x.com/emollick/status/2131131371724959961) on X · ❤️ 1,837 likes (when collected)
+
+```text
+a stunning poster for hamlet, made completely out of the text in act 3 scene 1
+```
 
 <a id="nb3-0035"></a>
 
@@ -82,6 +94,42 @@ by [@fofrAI](https://x.com/fofrAI/status/2130349299880153094) on X · ❤️ 80 
 ```text
 a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
 ```
+
+<a id="nb3-0054"></a>
+
+### Miniature-globe luxury travel poster template
+
+<img src="images/nb3-0054-1.webp" width="420" alt="Miniature-globe luxury travel poster template">
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131413068647469110) on X · ❤️ 74 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.
+
+Main Subject: A joyful young female traveler sits naturally on a beautifully crafted miniature globe inspired by {DESTINATION}. She wears modern neutral-toned travel clothing and white sneakers, holds a vintage camera, and expresses a relaxed, adventurous spirit.
+
+Miniature World: Transform the globe into a highly detailed miniature diorama featuring {DESTINATION}'s most iconic landmarks, architecture, mountains, coastlines, forests, rivers, villages, transportation, and famous attractions. Blend everything into a seamless handcrafted paper-cut world with realistic miniature textures.
+
+Surrounding Details: Add authentic destination-inspired elements, including traditional food, flowers, cultural artifacts, wildlife, flags, passport stamps, souvenirs, local transportation, and recognizable cultural symbols.
+
+Typography & Layout:
+
+- Top: Display "{DESTINATION}" in oversized, elegant serif typography spanning almost the entire width.
+- Below the title: Add the handwritten slogan "{DESTINATION TAGLINE}".
+- Top left: "Collect Moments. Not Things."
+- Top right: A circular tourism badge featuring "{DESTINATION TOURISM SLOGAN}".
+- Left side: A clean vertical icon list featuring New Places, Real Stories, Local Flavors, Slow Travel, and Lasting Memories.
+- Bottom: Arrange premium miniature souvenirs, local foods, flowers, cultural objects, and destination-inspired transportation.
+- Bottom caption: "Travel. Experience. Live."
+
+Visual Style: Premium tourism campaign, luxury editorial design, handcrafted paper sculpture, layered paper-cut artwork, miniature diorama, realistic clay-model aesthetic, ultra-detailed textures, cinematic composition, soft warm natural lighting, subtle volumetric effects, ambient occlusion, gentle depth of field, cream background, muted earth-tone palette, sophisticated typography, balanced composition, photorealistic details, 8K quality.
+
+Overall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.
+```
+
+</details>
 
 <a id="nb3-0042"></a>
 
@@ -167,6 +215,18 @@ Re-set only the headline words "NEXT" and "RISE" in image 1 to match the heavy s
 
 ## Photography & Portraits
 
+<a id="nb3-0058"></a>
+
+### Gothic jewellery campaign ear close-ups
+
+<img src="images/nb3-0058-1.webp" width="420" alt="Gothic jewellery campaign ear close-ups">
+
+by [@genevieve__h](https://x.com/genevieve__h/status/2131408068235677817) on X · ❤️ 972 likes (when collected)
+
+```text
+High-fashion editorial close-up photography for a gothic jewellery campaign, 16:9 aspect ratio. Shot from a sideways/almost rear three-quarter angle focusing sharply on the left ear and pale neck of a very fair-skinned woman with jet-black glossy straight hair and an undercut. Her ear is heavily adorned with polished silver chrome gothic piercings. Jet black monochrome studio background, soft diffused cool lighting highlighting metallic reflections and realistic skin texture, shallow depth of field, shot on 85mm macro lens, photorealistic, no text. She is wearing a sleeveless high neck black goth top, no bra strap visible.
+```
+
 <a id="nb3-0026"></a>
 
 ### Premium fashion portrait in a light-blue embroidered outfit
@@ -251,6 +311,30 @@ Style: cinematic miniature fashion realism, professional photography, no cartoon
 
 </details>
 
+<a id="nb3-0055"></a>
+
+### Portrait fused with thick acrylic impasto paint
+
+<img src="images/nb3-0055-1.webp" width="420" alt="Portrait fused with thick acrylic impasto paint">
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2131656905739186543) on X · ❤️ 53 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.
+
+Pose & Expression: Three-quarter portrait, head slightly turned, looking directly at the camera with a calm, confident expression and slightly parted lips.
+
+Background: Textured teal-blue canvas wall covered in expressive multicolored paint splashes, thick brushstrokes, and dripping acrylic paint.
+
+Art Style: Fusion of photorealistic fashion photography and bold impasto painting, rich colors, heavy paint textures, glossy wet-paint details, dramatic artistic composition, soft natural lighting, ultra-detailed skin texture, cinematic depth of field.
+
+Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
+```
+
+</details>
+
 <a id="nb3-0039"></a>
 
 ### Rainy-night portrait under an oil-paper umbrella
@@ -292,6 +376,34 @@ NEGATIVE PROMPT:
 Anime, illustration, cartoon, painting, plastic skin, excessive beauty filters, exaggerated facial features, distorted hands, extra fingers, malformed anatomy, blurry face, oversaturated colors, artificial lighting, modern clothing, text, watermark, logo.
 
 ASPECT RATIO: 3:4
+```
+
+</details>
+
+<a id="nb3-0056"></a>
+
+### Candid street-style portrait with headphones
+
+<img src="images/nb3-0056-1.webp" width="420" alt="Candid street-style portrait with headphones">
+
+by [@harboriis](https://x.com/harboriis/status/2131742490143400151) on X · ❤️ 35 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Create an ultra-realistic candid street-style portrait photograph of a young woman with a short, voluminous, layered dark brown-black bob haircut, soft messy curtain bangs, and a warm, natural smile showing her teeth. She has delicate facial features, expressive dark eyes, subtle natural makeup, and small silver hoop earrings.
+
+She is wearing an oversized beige/khaki utility jacket with a high collar over a dark inner outfit. Large black over-ear headphones rest around her neck. One hand, wearing a dark charcoal-gray knitted glove, is gently raised beside her neck, casually touching her hair.
+
+Pose & Expression: Relaxed, spontaneous candid pose, shoulders slightly angled, looking directly into the camera with a genuine cheerful smile. Natural body language, effortless personality.
+
+Photography Style: Professional editorial street photography, authentic behind-the-scenes candid atmosphere, shot on a high-end DSLR camera with an 85mm portrait lens, shallow depth of field, beautifully blurred urban background, soft natural overcast daylight, realistic skin texture, subtle film grain, gentle muted color grading.
+
+Composition: Vertical 9:16 portrait, medium close-up framing from the waist up, subject positioned centrally, face in sharp focus, softly blurred neutral gray and white architectural background.
+
+Overall Aesthetic: Photorealistic, cinematic, natural imperfections, soft contrast, muted earthy tones, premium fashion editorial photography, unposed spontaneous moment, exceptionally realistic details.
+
+No text, no watermark, no artificial beauty filters, no exaggerated facial features.
 ```
 
 </details>
@@ -473,6 +585,26 @@ by [@hanaponodata](https://x.com/hanaponodata/status/2130522760942391452) on X �
 Reimagine the Tower of Babel as ancient artificial intelligence
 ```
 
+<a id="nb3-0059"></a>
+
+### Historic days as beach-driftwood dioramas
+
+<img src="images/nb3-0059-1.webp" width="420" alt="Historic days as beach-driftwood dioramas">
+
+by [@Gdgtify](https://x.com/Gdgtify/status/2131832961926635555) on X · ❤️ 3 likes (when collected)
+
+```text
+2x2 grid, 16:9 3d diorama of 4 days that changed history 
+
+*Transforms the subject into a beach-combed sculpture.*
+Anchor: `[Uploaded Image]::2.5`
+Morphology: `Assembled individual wooden pieces, organic flow, gap-filled silhouette, nailed/tied construction::3`
+Material Physics: `Sun-bleached wood, salt-worn grain, dry texture, grey/beige palette, rusty nails::3`
+Illumination: `Golden hour coastal sunlight, warm side lighting, long shadows::1.5`
+Render Stack: `Fine art nature photography, high texture detail, rustic aesthetic::1`
+Negative: `[labels, Polished, manufactured, plastic, metal, paint, smooth]:: -1`
+```
+
 <a id="nb3-0012"></a>
 
 ### Anime after-school scene at a convenience store
@@ -497,6 +629,26 @@ by [@DavidLi36143625](https://x.com/DavidLi36143625/status/2131315257524244614) 
 
 ```text
 A crisp 2.5D architectural cutaway illustration centered in a 1:1 square frame at a 30-degree orthographic angle, slicing cleanly through a two-story brick corner bistro on a rain-slicked night boulevard. The lower-level interior glows with warm tungsten pendant lights over honeyed oak tables, a gleaming brass espresso machine, chalkboard menus, and patrons seated beside tall brass-framed windows. Above, a cozy second-floor dining loft and exposed brick walls showcase sharp structural precision. Outside, wet granite cobblestones and a painted crosswalk mirror the amber shopfront signage, glowing iron street lanterns, and warm interior spill. Rendered with clean isometric 3D craft, rich materiality, deep indigo night shadows, and balanced 1:1 spatial composition.
+```
+
+</details>
+
+<a id="nb3-0053"></a>
+
+### Emerald, espresso and brass Art Nouveau palette plate and facade
+
+<img src="images/nb3-0053-1.webp" width="300" alt="Emerald, espresso and brass Art Nouveau palette plate and facade"> <img src="images/nb3-0053-2.webp" width="300" alt="Emerald, espresso and brass Art Nouveau palette plate and facade">
+
+by [@DavidLi36143625](https://x.com/DavidLi36143625/status/2131722718831894852) on X · ❤️ 1 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+IMAGE PROMPT (Theme)
+A 1:1 square museum-grade Art Nouveau color-palette plate composed with symmetrical whiplash-curved geometry. Three interlocking organic panels showcase rare tactile materials strictly locked to the palette: backlit translucent cathedral stained glass in deep emerald (#115E46) with delicate botanical veining, hand-carved lacquered espresso bog-oak (#2B1D16) with flowing relief curves, and brushed antique brass (#C9A24D) with fine iris repoussé filigree. Engraved in elegant Art Nouveau serif typography directly upon each respective surface are the words "EMERALD", "ESPRESSO", and "BRASS". Dramatic directional chiaroscuro and warm raking light illuminate the beveled glass, satin metal, and dark wood grain, casting subtle emerald caustics. Captured on a medium-format macro lens with razor-sharp micro-textures and archival depth.
+
+IMAGE PROMPT (Scene)
+A symmetrical 1:1 fine-art architectural photograph of a monumental Art Nouveau conservatory facade at dusk. The structure is sculpted from dark espresso basalt and carved espresso-stained mahogany, framed by sinuous, whiplash-curved burnished brass filigree and botanical ironwork. At the center, a soaring parabolic archway houses intricate emerald stained-glass windows, backlit from within by warm brass lantern light that casts jewel-toned emerald reflections across wet espresso cobblestone steps. Glazed emerald ceramic friezes and delicate brass floral medallions adorn the upper cornices, veiled in thin, lingering evening mist. Captured with a medium-format tilt-shift lens for razor-sharp vertical symmetry, dramatic chiaroscuro contrast, and strict chromatic lock to emerald, espresso, and brass.
 ```
 
 </details>
@@ -724,6 +876,18 @@ Deep nighttime darkness fills the sky outside the far window, transforming the i
 
 </details>
 
+<a id="nb3-0057"></a>
+
+### Trucker hat mockup worn backwards
+
+<img src="images/nb3-0057-1.webp" width="420" alt="Trucker hat mockup worn backwards">
+
+by [@heathergreen](https://x.com/heathergreen/status/2131841520492065183) on X · ❤️ 1 likes (when collected)
+
+```text
+A professional close-up, rear-view product mockup photo of a woman wearing a two-tone trucker hat backwards, with the white front panel facing the camera and clearly visible, and the black brim and mesh back oriented toward the front. Her blonde hair is styled in a loose, thick braid. Her right hand is raised to touch the side of the hat, showcasing several rings on her fingers and a stack of chunky silver link bracelets and cuffs on her wrist. She is wearing a plain sage green t-shirt. Soft, flattering studio lighting, crisp realistic fabric and jewelry details, clean commercial product photography, and a soft-focus neutral-toned textured wall background with shallow depth of field.
+```
+
 <a id="nb3-0021"></a>
 
 ### Wrap a label around a can in exact brand colors
@@ -908,6 +1072,66 @@ by [@Gdgtify](https://x.com/Gdgtify/status/2131405647035990087) on X · ❤️ 4
 ```text
 2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
 ```
+
+<a id="nb3-0052"></a>
+
+### "Earth Aliens" specimen files of real deep-sea life
+
+<img src="images/nb3-0052-1.webp" width="300" alt=""Earth Aliens" specimen files of real deep-sea life"> <img src="images/nb3-0052-2.webp" width="300" alt=""Earth Aliens" specimen files of real deep-sea life">
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0/status/2131629458398322756) on X · ❤️ 3 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+地球異星生命檔案 × Scientific Imaging 科學成像 × Low-key Photography 低調攝影 × Scientific Visualization 科學可視化 × Integrated Editorial Typography 融合式編輯排版。
+
+依序為以下六種真實存在且具有強烈外星感的地球生物，各創作一張現代科幻風格的生物檔案。
+
+EA 001｜小口管眼魚（Macropinna microstoma）
+透明頭罩、可旋轉管狀眼、微光視覺。
+
+EA 002｜大鰭魷魚（Magnapinna spp.）
+大型鰭、肘狀彎折附肢、超長絲狀腕足與觸腕。
+
+EA 003｜球形放射蟲（Spumellaria）
+矽質骨架、放射對稱、精密網孔結構。
+
+EA 004｜絨毛管水母（Apolemia lanosa）
+群體生命、功能單元分工、鏈式捕食結構。
+
+EA 005｜多頭絨泡菌（Physarum polycephalum）
+多核單細胞、網絡重組、路徑優化能力。
+
+EA 006｜鱗角腹足蝸牛（Chrysomallon squamiferum）
+黑色族群的硫化鐵礦化鱗片、化學合成共生、深海熱液環境。
+
+保留各種生物真實的形態、生理構造、身體比例、色彩、材質及生態習性。
+
+根據生物自身的尺度與棲息環境，自由選擇水下攝影、微距攝影、顯微成像等科學影像方式，運用具有物理可信度的低調光影與真實生態空間，營造深邃、神秘而富有視覺衝擊力的異星生命氛圍。
+
+突出最具辨識度的生物形態，根據其特殊構造與生命機制，自由選擇局部放大、結構引線、比例比較、功能示意、顯微構造或生理機制圖解等解析方式。
+
+採用現代科幻風格的大字體編輯排版，統一使用 EARTH ALIENS｜地球異星生命檔案作為系列標識。
+
+突出檔案編號、生物中文名稱及拉丁文分類名稱，呈現三項核心生物特徵，每項以醒目的繁體中文關鍵詞搭配20字以內的簡短說明。
+
+基本生物資訊以大字數據與簡潔圖形呈現，另以一句精煉文字揭示其具有外星感的核心原因。
+
+以生物影像為絕對視覺核心，使科學解析與文字自然融入生態背景。建立鮮明的文字層級、清晰的圖地對比及充足留白，確保手機正常瀏覽時文字清晰可讀。
+
+六張保持統一的系列設計語言，根據各種生物特徵自由變化構圖、視角、配色、背景及資訊布局。
+
+所有生物學資訊以可核實的科學事實為依據，明確區分生態影像、科學示意與實驗結果，避免虛構器官、能力及數據。無法確認的精確數據不予標註。
+
+避免過度銳化、虛假生物發光、裝飾性科技線框、密集資訊卡片及重複解析內容。
+
+2:3 直式，逐張獨立單圖。
+左下深藍小圓點，後接白色極細體 DeepBlue。
+n=6
+```
+
+</details>
 
 <a id="nb3-0046"></a>
 
