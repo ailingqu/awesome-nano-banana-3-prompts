@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--13-blue) ![Prompts](https://img.shields.io/badge/prompts-57-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14-blue) ![Prompts](https://img.shields.io/badge/prompts-66-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **57 条提示词** · 8 个分类 · 最近更新 **2026-12-13**
+共 **66 条提示词** · 8 个分类 · 最近更新 **2026-12-14**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,14 +20,14 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (8)
-- [摄影与人像](#摄影与人像) (13)
-- [插画与 3D](#插画与-3d) (12)
-- [产品与品牌](#产品与品牌) (5)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (5)
+- [海报与字体排版](#海报与字体排版) (10)
+- [摄影与人像](#摄影与人像) (16)
+- [插画与 3D](#插画与-3d) (13)
+- [产品与品牌](#产品与品牌) (6)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (6)
 - [透明 PNG 与抠图](#透明-png-与抠图) (4)
 - [信息图与知识类](#信息图与知识类) (7)
-- [角色与一致性](#角色与一致性) (3)
+- [角色与一致性](#角色与一致性) (4)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -189,6 +189,76 @@ Ensure all typography, local-language text and requested lettering are correctly
 
 </details>
 
+<a id="nb3-0061"></a>
+
+### 「Into The 城市」旅行杂志封面
+
+<img src="images/nb3-0061-1.webp" width="420" alt="「Into The 城市」旅行杂志封面">
+
+作者 [@ksa8Turky](https://x.com/ksa8Turky/status/2132127386351087855) 来自 X · ❤️ 10 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Create an extraordinary premium cinematic travel magazine cover featuring [CITY NAME], inspired by contemporary Japanese editorial design, urban street photography, and experimental oversized typography.
+
+MAIN PHOTOGRAPHY:
+Capture a breathtaking photorealistic street-level view of [ICONIC LANDMARK OR STREET], featuring authentic local architecture, recognizable cultural details, and a strong cinematic perspective.
+
+Use the natural geometry of the buildings and streets to create powerful leading lines directing the viewer toward the main landmark.
+
+STREET LIFE & ACTION:
+Include natural everyday urban activity appropriate to the selected city: pedestrians walking across the street, local vehicles, subtle human interactions, and authentic street details.
+
+The environment must accurately reflect the chosen city's architectural and cultural identity.
+
+TYPOGRAPHY & GRAPHIC DESIGN:
+Place the exact text "[CITY NAME]" in enormous, bold, condensed sans-serif typography across the upper section.
+
+Use a sophisticated color sampled from the photograph.
+
+Above the main title, add a small elegant italic serif phrase:
+
+"Into The"
+
+The final headline should visually read:
+
+"Into The [CITY NAME]"
+
+Add oversized vertical Japanese-inspired editorial typography along the left side.
+
+Use authentic Japanese characters only when appropriate, or replace them with culturally relevant vertical typography.
+
+On the right side, include minimalist vertical English text displaying the destination name.
+
+Add subtle editorial micro-text and small artistic symbols to achieve a premium international travel magazine aesthetic.
+
+COLOR PALETTE:
+Extract a harmonious cinematic color palette from the location itself.
+
+Use rich architectural colors, muted cinematic tones, natural daylight, deep editorial typography, and subtle warm highlights.
+
+PHOTOGRAPHIC STYLE:
+Cinematic documentary photography, contemporary travel editorial, Japanese street magazine aesthetics, authentic urban storytelling, refined film photography, realistic textures, subtle analog grain.
+
+CAMERA:
+35mm street photography, eye-level viewpoint, strong architectural symmetry, natural perspective, realistic depth, carefully controlled exposure.
+
+COMPOSITION:
+Vertical 9:16 magazine cover, full-bleed photography, oversized editorial title, asymmetrical graphic accents, layered international typography, strong negative space, and exceptional visual hierarchy.
+
+SIGNATURE:
+Integrate the exact handwritten logo "Ksa8Turky" in the bottom-left corner, subtle white or complementary color, approximately 45% opacity.
+
+FINAL QUALITY:
+Premium international travel magazine cover, cinematic realism, sharp architecture, authentic atmosphere, sophisticated typography, professional editorial art direction, 8K.
+
+NEGATIVE PROMPT:
+Incorrect landmarks, distorted buildings, unrealistic streets, duplicated pedestrians, deformed vehicles, oversaturated colors, excessive graphic decorations, illegible main title, random text, inconsistent typography, artificial-looking photography, unwanted watermarks.
+```
+
+</details>
+
 <a id="nb3-0020"></a>
 
 ### 带可编辑 SVG 文字的广告图
@@ -211,6 +281,18 @@ Turn this editorial portrait wearing over-ear headphones into a layered 16:9 cam
 
 ```text
 Re-set only the headline words "NEXT" and "RISE" in image 1 to match the heavy slab-serif specimen in image 2, keeping height, color, milestones, and lighting identical.
+```
+
+<a id="nb3-0065"></a>
+
+### 街拍人物叠加膨胀泡泡字
+
+<img src="images/nb3-0065-1.webp" width="420" alt="街拍人物叠加膨胀泡泡字">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#image-generation) 来自 Google Cloud Blog
+
+```text
+Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.
 ```
 
 ## 摄影与人像
@@ -408,6 +490,32 @@ No text, no watermark, no artificial beauty filters, no exaggerated facial featu
 
 </details>
 
+<a id="nb3-0060"></a>
+
+### 高级餐厅生活方式写真
+
+<img src="images/nb3-0060-1.webp" width="420" alt="高级餐厅生活方式写真">
+
+作者 [@aniyaintel](https://x.com/aniyaintel/status/2132338596644610056) 来自 X · ❤️ 13 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Create an ultra-photorealistic luxury lifestyle photograph of a naturally beautiful young woman sitting at an elegant fine-dining restaurant. She has long, silky dark-brown hair, expressive eyes, flawless natural makeup and a sophisticated, confident expression.
+
+She is wearing a fitted white short-sleeve top, delicate gold necklace, elegant gold wristwatch, pearl-and-gold bracelet and minimal gold rings. Her hair falls naturally over her shoulders.
+
+She sits gracefully at a beautifully arranged dining table, facing the camera, with both hands gently raised near her hair. In front of her is an exquisite gourmet dish featuring beautifully plated steak, vegetables, artistic garnishing and rich sauce, served on a large elegant ceramic plate. Crystal glassware and polished cutlery complete the table setting.
+
+Environment: An opulent European fine-dining restaurant featuring ornate golden ceiling decorations, marble columns, antique mirrors, dark wooden windows, warm ambient lighting and a beautifully illuminated bar in the background.
+
+Photography: Luxury editorial lifestyle photography, eye-level composition, medium portrait framing, realistic skin texture, natural facial features, warm golden lighting, rich interior details, professional DSLR photography, 50mm portrait lens, shallow depth of field, sophisticated color grading, high dynamic range, extremely detailed, 8K photorealism.
+
+Important: Natural human proportions, realistic hands and fingers, elegant relaxed pose, authentic restaurant atmosphere, no artificial beauty filters, no cartoon effects, no text, no watermark.
+```
+
+</details>
+
 <a id="nb3-0049"></a>
 
 ### 真空物理真实的太空飞船四宫格
@@ -497,6 +605,190 @@ CAM_SETTINGS = "85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外"
 把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。
 ```
 
+<a id="nb3-0062"></a>
+
+### 宠物时尚摄影 JSON 模板
+
+<img src="images/nb3-0062-1.webp" width="420" alt="宠物时尚摄影 JSON 模板">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2132214729561043058) 来自 X · ❤️ 2 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+{
+  "animal_portrait_photography": {
+    "subject_details": {
+      "animal_type": "Cat | Dog | Bird | Rabbit | Horse | Exotic (specify)",
+      "breed_species": "e.g., British Shorthair, Golden Retriever, Cockatiel",
+      "age_stage": "Kitten/Puppy | Young Adult | Senior",
+      "coat_fur_texture": "Short-haired | Long-haired | Wire-haired | Curly | Feathered | Scaled",
+      "distinctive_features": "Eye color, markings, unique patterns",
+      "size_scale": "Toy | Small | Medium | Large | Giant"
+    },
+    
+    "camera_details": {
+      "make_model": "Sony Alpha A7III | Canon EOS R5 | Nikon Z9 | Fujifilm X-T5",
+      "lens_type": "Prime Lens | Zoom Lens | Macro Lens",
+      "focal_length_mm": "35mm | 50mm | 85mm | 135mm | 70-200mm",
+      "aperture_f_stop": "f/1.4 | f/1.8 | f/2.8 | f/4 | f/5.6",
+      "shutter_speed_s": "1/250s | 1/500s | 1/1000s (for action/movement)",
+      "iso": "ISO 100 | ISO 400 | ISO 800 | ISO 1600",
+      "sensor_size": "Full Frame | APS-C | Micro Four Thirds",
+      "autofocus_mode": "Continuous AF (Animal Eye Detect) | Single AF | Manual Focus",
+      "burst_mode": "High-speed continuous | Single shot"
+    },
+    
+    "lighting": {
+      "shooting_time": "Golden Hour | Blue Hour | Midday | Overcast | Indoor Studio",
+      "natural_light": {
+        "primary_source": "Soft window light | Direct sunlight | Open shade | Dappled forest light",
+        "direction": "Front-lit | Side-lit | Backlit | Rim-lit",
+        "diffusion": "Harsh | Soft | Filtered through foliage"
+      },
+      "artificial_light": {
+        "key_light": {
+          "type": "Softbox | Octabox | Ring Light | Speedlight with diffuser",
+          "position": "45-degree angle | Eye-level | Above subject",
+          "power_ratio": "1:1 | 2:1 | 3:1",
+          "modifier": "Grid | Softbox | Umbrella | Beauty dish"
+        },
+        "fill_light": {
+          "type": "Reflector (White/Silver/Gold) | Secondary softbox | Natural bounce",
+          "position": "Opposite key | Below eye level",
+          "intensity": "Subtle | Moderate"
+        },
+        "rim_light": {
+          "presence": true,
+          "purpose": "Separate from background | Highlight fur texture | Create halo effect",
+          "position": "Behind and above subject"
+        }
+      },
+      "color_temperature_kelvin": "3200K (Warm tungsten) | 5500K (Daylight) | 6500K (Cool daylight)",
+      "special_considerations": "Fast recycle time for animal movement | No harsh flashes that startle animals"
+    },
+    
+    "composition_framing": {
+      "camera_angle": "Eye-level with animal | Low angle (ground perspective) | High angle | Dutch tilt",
+      "framing_style": "Tight portrait | Environmental portrait | Action shot | Candid moment",
+      "rule_of_thirds": "Applied | Centered (for direct gaze) | Broken creatively",
+      "leading_lines": "Natural environment lines | Pathways | Fencing | Architectural elements",
+      "depth_elements": {
+        "foreground": "Grass blades | Flowers | Bokeh elements | Leaves",
+        "midground": "Subject positioned",
+        "background": "Blurred trees | Studio backdrop | Natural environment"
+      },
+      "negative_space": "Minimal | Moderate | Generous (for commercial use)",
+      "aspect_ratio": "4:5 (Instagram) | 3:2 (Classic) | 16:9 (Cinematic) | 1:1 (Square)",
+      "cropping_style": "Full body | Three-quarter | Head and shoulders | Extreme close-up (face/eyes)"
+    },
+    
+    "depth_of_field_focus": {
+      "focus_point": "Eyes (critical) | Nose | Full face | Body",
+      "focus_technique": "Single-point AF | Eye-detection AF | Face-detection AF",
+      "depth_of_field": "Shallow (f/1.4-f/2.8) | Moderate (f/4-f/5.6) | Deep (f/8+)",
+      "bokeh_quality": "Creamy smooth | Defined circles | Natural blur | Busy/distracting",
+      "background_separation": "Strong (subject pops) | Moderate | Environmental context maintained"
+    },
+    
+    "environmental_context": {
+      "location_type": "Natural outdoor | Studio | Home environment | Urban setting | Seasonal landscape",
+      "background_elements": {
+        "texture_material": "Autumn leaves | Snow | Grass | Sand | Fabric backdrop | Concrete | Wood",
+        "color_palette": "Warm autumn tones | Cool winter blues | Vibrant spring greens | Monochromatic",
+        "environmental_props": "Fallen leaves | Flowers | Tree trunks | Water features | Rocks"
+      },
+      "weather_conditions": "Sunny | Overcast | Misty | Snowy | Rainy (for special effects)",
+      "season": "Spring | Summer | Autumn/Fall | Winter"
+    },
+    
+    "costume_accessories": {
+      "presence": true,
+      "type": "Knitted costume | Bandana | Bow tie | Seasonal attire | Fantasy costume | Practical clothing",
+      "color_coordination": "Complementary to fur color | Seasonal theme | Brand colors",
+      "comfort_level": "Non-restrictive | Allows natural expression | Safe materials",
+      "thematic_elements": "Holiday theme | Character costume | Whimsical | Elegant"
+    },
+    
+    "animal_behavior_direction": {
+      "gaze_direction": "Direct to camera | Off-camera (natural) | Focused on treat/toy | Relaxed/unfocused",
+      "expression_emotion": "Alert and engaged | Relaxed and calm | Playful | Curious | Serious | Regal | Contemplative",
+      "ear_position": "Forward (alert) | Relaxed | Back (cautious)",
+      "body_language": "Sitting composed | Standing alert | Lying down | In motion | Playing",
+      "posture": "Upright and confident | Relaxed | Attentive | Natural",
+      "tail_position": "(for applicable animals) Upright | Relaxed | Curved | Wagging | Still",
+      "mouth_expression": "Closed peaceful | Slight open | Tongue out (playful) | Panting",
+      "handler_interaction": "Minimal visible | Treat motivation | Toy engagement | Natural behavior capture"
+    },
+    
+    "post_processing": {
+      "fur_feather_enhancement": {
+        "texture_detail": "Sharpened | Natural | Softened slightly",
+        "flyaways": "Cleaned up | Natural | Enhanced for texture",
+        "color_correction": "True to life | Enhanced vibrancy | Seasonal toning"
+      },
+      "eye_enhancement": {
+        "catchlight_addition": "Natural reflection | Enhanced sparkle | Multiple catchlights",
+        "eye_sharpening": "Critical focus | Enhanced detail | Color saturation boost",
+        "iris_detail": "Enhanced | Natural"
+      },
+      "nose_whisker_detail": {
+        "nose_leather_sharpening": true,
+        "whisker_definition": "Enhanced | Natural | Slightly desaturated background to emphasize"
+      },
+      "color_grading": {
+        "style": "Warm and inviting | Cool and moody | Bright and airy | Rich and saturated | Desaturated fine art | Cinematic",
+        "seasonal_toning": "Autumn warmth | Winter cool | Spring freshness | Summer brightness",
+        "tones_emphasis": "Warm highlights | Cool shadows | Golden midtones | Earthy tones"
+      },
+      "background_adjustment": {
+        "blur_enhancement": "Increased bokeh | Natural depth | Lens blur added",
+        "distraction_removal": "Cleaned | Minimal editing | Kept for authenticity",
+        "color_harmonization": "Background desaturated | Color matched to subject | High contrast"
+      },
+      "contrast_clarity": {
+        "global_contrast": "Enhanced | Softened | Neutral",
+        "local_contrast": "Fur texture boost | Face detail enhancement",
+        "clarity_structure": "Moderate increase | Heavy (for dramatic effect) | Minimal"
+      },
+      "vignetting": "Subtle darkening | Natural falloff | None | Heavy artistic",
+      "grain_texture": "Fine film grain added | Clean digital | Vintage texture",
+      "sharpening": {
+        "global": "Moderate | Light | None",
+        "selective": "Eyes and nose only | Face priority | Fur detail"
+      },
+      "color_adjustments": {
+        "saturation": "Boosted | Natural | Muted",
+        "vibrance": "Enhanced | Subtle | None",
+        "hsl_adjustments": "Orange tones warmed | Green tones subdued | Specific color shifts"
+      },
+      "specialty_effects": {
+        "sun_flare": "Added | Natural | None",
+        "light_leaks": "Vintage effect | None",
+        "glow_halation": "Dreamy glow | Sharp and clear",
+        "split_toning": "Warm highlights/cool shadows | Monochromatic | None"
+      }
+    },
+    
+    "technical_challenges_solutions": {
+      "movement_management": "Fast shutter speed | Burst mode | Anticipation | Treats for stillness",
+      "attention_getting": "Squeaky toys | Treat motivation | Handler assistance | Sound cues",
+      "safety_first": "No stressful lighting | Comfortable environment | Short sessions | Positive reinforcement",
+      "eye_focus_critical": "Animal eye-detect AF | Multiple focus points | Manual focus confirmation",
+      "outdoor_challenges": "Wind management | Temperature considerations | Unpredictable behavior | Golden hour timing"
+    },
+    
+    "style_references": {
+      "photography_style": "Editorial pet fashion | Natural documentary | Fine art portrait | Commercial product | Lifestyle casual | Whimsical fantasy",
+      "mood_atmosphere": "Joyful and playful | Dignified and regal | Cozy and intimate | Adventurous | Ethereal dreamlike",
+      "inspiration_reference": "Like [specific photographer] | Magazine editorial style | Social media trending | Classic studio portrait"
+    }
+  }
+}
+```
+
+</details>
+
 <a id="nb3-0011"></a>
 
 ### 赛博朋克士兵与重启的无人机
@@ -519,6 +811,32 @@ If a reference photo is attached, use it for the soldier’s face. Preserve the 
 Frame him from mid-thigh up in a slightly low-angle three-quarter view. Use a 50mm cinematic lens look, with sharp focus on the eyes and raised hand. Behind him, stacked city towers and distant transit lights recede into mist. Cool cyan light from the street outlines his silhouette, while the drone’s warm amber glow brings out the expression in his eyes.
 
 Grounded cyberpunk noir, deep charcoal shadows, wet surfaces with physically plausible reflections, subtle film grain, realistic anatomy, clean separation between the soldier and the city. Keep the face and drone clearly readable at phone-screen size. No readable text, logos, watermarks, borders, or UI overlays.
+```
+
+</details>
+
+<a id="nb3-0064"></a>
+
+### 黄金时刻露台童话风人像
+
+<img src="images/nb3-0064-1.webp" width="420" alt="黄金时刻露台童话风人像">
+
+作者 [@punkhuri1](https://x.com/punkhuri1/status/2131999908823519286) 来自 X
+
+<details><summary>提示词</summary>
+
+```text
+Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, leaning gracefully against an elegant white wooden balcony railing overlooking a secluded garden at golden hour. The atmosphere evokes ethereal femininity, romantic innocence, timeless elegance, and the enchanting sophistication of vintage fairytale-inspired fashion editorials. The image must resemble an authentic luxury analog photograph, never CGI or digital artwork.
+
+Woman and Facial Features: A graceful woman with luminous fair ivory-peach skin, delicately sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full rose-pink lips. Her makeup features softly defined brows, delicate champagne eyeshadow, subtle rosy blush, and muted pink lipstick. Her expression is dreamy and contemplative as she gazes toward the distant garden. Preserve realistic skin texture and natural facial asymmetry.
+
+Hair: Her extraordinarily long, thick golden-blonde hair cascades toward her waist in magnificent, loosely defined natural waves. Delicate honey and champagne highlights, softly feathered bangs, and luminous windblown strands create an enchanting, angelic appearance.
+
+Outfit: She wears an exquisite pale blush-ivory romantic gown featuring delicate spaghetti straps, off-the-shoulder floral lace sleeves, a softly gathered sweetheart neckline, and an intricately fitted corset-inspired bodice. Layers of flowing chiffon and embroidered lace cascade into a graceful floor-length skirt, creating delicate translucent textures over an opaque lining.
+
+Pose and Composition: Captured in an elegant right-facing side profile, she leans gently forward against the white railing, both palms resting naturally upon its surface. Her shoulders remain relaxed, with her chin slightly raised and cascading hair flowing down her back.
+
+Environment and Photography: A secluded garden featuring lush emerald lawns, dense woodland foliage, and warm sunlight filtering through distant trees. Radiant golden-hour backlighting creates a luminous halo around her blonde hair, soft champagne highlights, dreamy atmospheric haze, and delicate cinematic shadows. Shot on Kodak Portra 400 with an 85mm portrait lens at f/1.8. Romantic fairytale couture aesthetic, subtle film grain, realistic lace textures, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.
 ```
 
 </details>
@@ -696,6 +1014,53 @@ Scene description:
 ```text
 画一张能表示郑愁予的诗《错误》意境的宋代工笔画
 ```
+
+<a id="nb3-0063"></a>
+
+### 泡泡字玩具场景：消逝的古文明
+
+<img src="images/nb3-0063-1.webp" width="420" alt="泡泡字玩具场景：消逝的古文明">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2132332000564388188) 来自 X
+
+<details><summary>提示词</summary>
+
+```text
+2x2 grid, 16:9, do this for 4 fallen citilizations:  class ToyBubbleDiorama:
+    def __init__(self, topic):
+        self.topic = topic
+        self.title = derive_short_title(topic)
+        self.moment = infer_core_moment(topic)
+        self.props = infer_iconic_props(topic, count=3)
+        self.characters = infer_mini_characters(topic)
+        self.base = infer_environment_base(topic)
+        self.palette = infer_playful_palette(topic)
+
+    def letters(self):
+        return {
+            "form": "chunky rounded 3D bubble letters",
+            "material": "soft toy plastic / clay / rubbery foam",
+            "finish": "matte with gentle gloss highlights",
+            "layout": "large centered title"
+        }
+
+    def scene(self):
+        return {
+            "props": self.props,
+            "characters": self.characters,
+            "base": self.base,
+            "background": "dark studio backdrop"
+        }
+
+    def render(self):
+        return """
+        Render one compact 3D diorama where colorful bubble letters tell the title
+        and the surrounding props explain the topic.
+        """
+generate_image(ToyBubbleDiorama(TOPIC))
+```
+
+</details>
 
 ## 产品与品牌
 
@@ -900,6 +1265,18 @@ A professional close-up, rear-view product mockup photo of a woman wearing a two
 Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets.
 ```
 
+<a id="nb3-0066"></a>
+
+### 虚构球队「西雅图大脚怪」队徽
+
+<img src="images/nb3-0066-1.webp" width="420" alt="虚构球队「西雅图大脚怪」队徽">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#chat-editing) 来自 Google Cloud Blog
+
+```text
+Professional sports logo for a fictitious Seattle basketball team called the Seattle Sasquatch. A stylized, fierce Bigfoot mascot bursting out from behind a basketball, holding a pine tree. Modern athletic branding, sharp angles, bold clean outlines. Color palette: moss green, cedar brown, and copper. Vector art, athletic typography, isolated on a solid black background.
+```
+
 ## 图层拆分与局部编辑
 
 <a id="nb3-0036"></a>
@@ -962,6 +1339,18 @@ Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1
 
 ```text
 Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale.
+```
+
+<a id="nb3-0068"></a>
+
+### 一句话把房间照片拆成图层
+
+<img src="images/nb3-0068-1.webp" width="420" alt="一句话把房间照片拆成图层">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition) 来自 Google Cloud Blog · 📎 需要上传参考图
+
+```text
+Decompose the layers in this image.
 ```
 
 ## 透明 PNG 与抠图
@@ -1334,6 +1723,18 @@ AVOID: cartoon, anime, illustration, plastic skin, doll face, visor covering the
 ```
 
 </details>
+
+<a id="nb3-0067"></a>
+
+### 六张参考图拼出整套穿搭
+
+<img src="images/nb3-0067-1.webp" width="420" alt="六张参考图拼出整套穿搭">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#multiple-references) 来自 Google Cloud Blog · 📎 需要上传参考图
+
+```text
+Generate an image of a woman wearing white pants, a navy blue shirt, a cropped trench coat, and black boots. She's carrying a black bag. The outline of the woman is cropped against a piece of cardstock with a giant paperclip attached at the top.
+```
 
 ## 怎么用
 
