@@ -1869,6 +1869,119 @@
       "tags": [
         "layers"
       ]
+    },
+    {
+      "id": "nb3-0069",
+      "title": "Cozy coloring page of framed botanical doodles",
+      "title_zh": "治愈系相框植物涂鸦填色页",
+      "category": "Illustration & 3D",
+      "prompt": "A black and white coloring page featuring a grid-like composition of various rectangular and oval frames, each containing simple, stylized botanical and geometric illustrations. The elements include single flowers with stems, clusters of small blossoms, a heart shape, and abstract wavy patterns. The lines are thick, bold, and hand-drawn, creating a playful, doodle-style aesthetic with a clean white background.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0069-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/heathergreen/status/2132566300190703789",
+        "author": {
+          "name": "Heather Green",
+          "handle": "heathergreen",
+          "profile_url": "https://x.com/heathergreen"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-14",
+      "added": "2026-12-15",
+      "tags": [
+        "coloring-page",
+        "line-art",
+        "doodle"
+      ]
+    },
+    {
+      "id": "nb3-0070",
+      "title": "Levitation photos with honest gravity and shadows (2x2)",
+      "title_zh": "符合重力与阴影的悬浮照片（2×2）",
+      "category": "Photography & Portraits",
+      "prompt": "2x2 grid, ai picks topics INPUT = [ SUBJECT / SETTING_CONTEXT / FLOAT_HEIGHT / METHOD / GRAVITY_TELL ]\n\nRun LEVITATION_SUPPORT_AND_ERASE:\nPREMISE            := a person or object genuinely appears to FLOAT, unsupported, in a real photograph\nMETHOD             := choose ONE and honor its physics —\n  SUPPORT_ERASE    := the subject rests on a CONCEALED SUPPORT — an apple box, a stool, a pole behind the\n                      hip — that is composited out afterward; the subject's WEIGHT SETTLES ONTO IT, so the\n                      body reads as SUPPORTED, not falling; the ERASED support's ground shadow is replaced\n                      convincingly\n  HIDDEN_FRAME_SIT := the subject reclines on a hidden platform (a plank on two supports) shot so the\n                      supports sit outside the frame or behind the body; the pose is a genuine LYING or\n                      SITTING pose, relaxed and weight-bearing, merely oriented to read as floating\n  JUMP_FREEZE      := a real JUMP frozen at its APEX — but honored as a jump: the hair and clothing LIFTED\n                      by the upward motion, the face showing effort, the body in a natural leap shape, a\n                      motion-blur-free freeze\nGRAVITY_TRUTH      := the tell that sells it — CLOTHING AND HAIR must OBEY THE POSE'S REAL GRAVITY: a\n                      supported recline lets hair fall toward the platform; a true float would have\n                      everything hang DOWNWARD, so if selling weightlessness, fabric and hair hang toward the\n                      true floor while the body reads as unsupported\nSHADOW_LOGIC       := a floating subject still casts a shadow ONTO THE GROUND BELOW at the correct offset\n                      for its height, OR the concept explicitly removes ground contact — but the shadow is\n                      handled deliberately, never simply forgotten\nBODY_STATE         := the body must NOT look like it is falling (flailing, tense, wind-struck) unless a fall\n                      is intended — a serene float means a settled, supported-looking body\nCONTEXT_DNA        := infer a setting whose floor and light make the shadow and the impossibility read\nCAPTURE_DNA        := 35–50mm equiv at f/8, deep DOF, controlled light, tripod for the erase methods\nFOCAL_ANCHOR       := the subject sharp; the gap beneath them undeniable\nLIGHT_LOGIC        := consistent key, a real shadow on the ground below at the right offset\nIMPERFECTION       := a slightly imperfect erase, a natural fabric fold, a real expression, environmental\n                      clutter left in\nDEPTH & FRAME      := clear space beneath the subject; vertical 4:5 or 3:2\nMOOD               := serene, uncanny, quietly magical\n\nRender: one honest frame where a real support method and honest gravity make the float convincing.\n\nForbidden — objects: a visible support left in frame that should have been erased\nForbidden — look:    a floating body that reads as falling, hair and clothing defying the pose's gravity, NO\n                     ground shadow where one is required, a stiff frozen jump with no lift in hair or fabric,\n                     an obviously composited cut-out subject",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0070-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2132572333877624971",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 3,
+      "posted": "2026-12-14",
+      "added": "2026-12-15",
+      "tags": [
+        "levitation",
+        "photorealism",
+        "grid",
+        "template"
+      ]
+    },
+    {
+      "id": "nb3-0071",
+      "title": "Pinterest-style café fashion collage in four panels",
+      "title_zh": "Pinterest 风咖啡馆四宫格穿搭拼图",
+      "category": "Photography & Portraits",
+      "prompt": "Create a highly realistic 4-grid Pinterest-style fashion collage featuring the same girl in all four photographs.\n\nOutfit & appearance:\n\nExtremely baggy, oversized, full-length wide-leg blue denim jeans with natural folds.\nBlack chunky oversized knit cardigan.\nClean white sneakers.\nLong, voluminous, wavy burgundy hair (rich dark wine-red shade).\nDelicate silver heart-shaped pendant and minimal rings.\nElegant black Zara handbag.\n\nFour-panel composition:\n\nFull-body standing street-style shot outside a beautiful minimalist café, showing the extremely baggy jeans and white sneakers.\nCozy café close-up with the girl sitting at a table, a takeaway coffee cup and a small, cute chocolate-brown cake with cream decoration.\nA detailed aesthetic close-up highlighting burgundy hair, black cardigan, heart pendant and rings.\nCasual sitting pose near the café window, showing the oversized jeans, sneakers and handbag.\n\nPhotography style: Authentic Pinterest fashion photography, candid poses, warm beige café surroundings, soft natural daylight, muted brown and black tones, subtle vintage film grain, realistic skin and fabric textures.\n\nKeep the same person, outfit and hair colour consistent in every panel. Make the jeans genuinely oversized and extra baggy, not slim or straight-fit.\n\nUltra-photorealistic, editorial quality, 4K details, clean four-grid layout, no artificial-looking effects or unnecessary decorations.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0071-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Naiknelofar788/status/2132348363786080692",
+        "author": {
+          "name": "simeon-sanai",
+          "handle": "Naiknelofar788",
+          "profile_url": "https://x.com/Naiknelofar788"
+        }
+      },
+      "likes": 57,
+      "posted": "2026-12-14",
+      "added": "2026-12-15",
+      "tags": [
+        "fashion",
+        "collage",
+        "street-style"
+      ]
+    },
+    {
+      "id": "nb3-0072",
+      "title": "Hardware audio-plugin UI as a silver flat-lay device",
+      "title_zh": "银白硬件音频插件界面（俯拍工业设计）",
+      "category": "Products & Brand",
+      "prompt": "Photorealistic industrial-design UI concept for a hardware audio plugin instrument called \"AXIOM — Acoustic Sound Instrument\".\nStrictly orthographic 90-degree top-down flat-lay view, zero perspective distortion, perfectly parallel horizontal and vertical edges, landscape 4:3 rectangular device centered on a soft cool-grey studio backdrop.\nInspired by Scandinavian automotive console design (Polestar / Braun): a precision modular tiled grid inside a sleek anodized silver-white machined frame, with razor-sharp 1px seams between tiles. Tonal vertical gradient from deep obsidian-black glossy OLED glass at the top, stepping down through matte charcoal, cool slate grey, light pearl grey, and silky matte ceramic-white tiles at the bottom.\nLayout:\nTop bar: crisp Swiss sans-serif \"AXIOM\" logo on the left, subtle \"LOCAL\" status pill with a tiny glowing amber LED dot on the right.\nUpper black OLED screen: glowing warm amber-orange spectrogram heatmap waveform, hairline scale ticks, \"1.10 s\" and \"-0.0 dBFS\" digital readout on the right.\nMiddle frosted pearl-grey e-ink prompt tile reading \"Dry metal impact with a short dusty tail\", with three etched tactile preset micro-tiles below (\"CLICK\", \"IMPACT\", \"TEXTURE\").\nBottom ceramic-white modular tile grid with controls recessed in precision circular wells: left tiles with brushed aluminum tactile switches \"PLAY\" (tiny amber triangle) and \"A/B\"; center tiles with three CNC diamond-knurled silver aluminum rotary knobs labeled \"LENGTH\", \"GAIN\", \"SPACE\"; right hero tile with ONE signature anodized GOLD diamond-knurled push-button/dial labeled \"GENERATE\" with a tiny amber LED, plus a clean matte tile labeled \"WAV\".\nSoft diffused studio lighting from top-left, subtle realistic shadows inside recessed wells, museum-grade industrial product photography.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0072-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/AmirMushich/status/2131041592395911545",
+        "author": {
+          "name": "AmirMušić",
+          "handle": "AmirMushich",
+          "profile_url": "https://x.com/AmirMushich"
+        }
+      },
+      "likes": 239,
+      "posted": "2026-12-10",
+      "added": "2026-12-15",
+      "tags": [
+        "ui-design",
+        "industrial-design",
+        "hardware"
+      ]
     }
   ]
 }

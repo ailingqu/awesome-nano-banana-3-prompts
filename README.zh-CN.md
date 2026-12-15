@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14-blue) ![Prompts](https://img.shields.io/badge/prompts-66-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--15-blue) ![Prompts](https://img.shields.io/badge/prompts-70-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **66 条提示词** · 8 个分类 · 最近更新 **2026-12-14**
+共 **70 条提示词** · 8 个分类 · 最近更新 **2026-12-15**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,9 +21,9 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (10)
-- [摄影与人像](#摄影与人像) (16)
-- [插画与 3D](#插画与-3d) (13)
-- [产品与品牌](#产品与品牌) (6)
+- [摄影与人像](#摄影与人像) (18)
+- [插画与 3D](#插画与-3d) (14)
+- [产品与品牌](#产品与品牌) (7)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (6)
 - [透明 PNG 与抠图](#透明-png-与抠图) (4)
 - [信息图与知识类](#信息图与知识类) (7)
@@ -393,6 +393,44 @@ Style: cinematic miniature fashion realism, professional photography, no cartoon
 
 </details>
 
+<a id="nb3-0071"></a>
+
+### Pinterest 风咖啡馆四宫格穿搭拼图
+
+<img src="images/nb3-0071-1.webp" width="420" alt="Pinterest 风咖啡馆四宫格穿搭拼图">
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788/status/2132348363786080692) 来自 X · ❤️ 57 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Create a highly realistic 4-grid Pinterest-style fashion collage featuring the same girl in all four photographs.
+
+Outfit & appearance:
+
+Extremely baggy, oversized, full-length wide-leg blue denim jeans with natural folds.
+Black chunky oversized knit cardigan.
+Clean white sneakers.
+Long, voluminous, wavy burgundy hair (rich dark wine-red shade).
+Delicate silver heart-shaped pendant and minimal rings.
+Elegant black Zara handbag.
+
+Four-panel composition:
+
+Full-body standing street-style shot outside a beautiful minimalist café, showing the extremely baggy jeans and white sneakers.
+Cozy café close-up with the girl sitting at a table, a takeaway coffee cup and a small, cute chocolate-brown cake with cream decoration.
+A detailed aesthetic close-up highlighting burgundy hair, black cardigan, heart pendant and rings.
+Casual sitting pose near the café window, showing the oversized jeans, sneakers and handbag.
+
+Photography style: Authentic Pinterest fashion photography, candid poses, warm beige café surroundings, soft natural daylight, muted brown and black tones, subtle vintage film grain, realistic skin and fabric textures.
+
+Keep the same person, outfit and hair colour consistent in every panel. Make the jeans genuinely oversized and extra baggy, not slim or straight-fit.
+
+Ultra-photorealistic, editorial quality, 4K details, clean four-grid layout, no artificial-looking effects or unnecessary decorations.
+```
+
+</details>
+
 <a id="nb3-0055"></a>
 
 ### 写实人像与厚涂丙烯融合
@@ -604,6 +642,60 @@ CAM_SETTINGS = "85mm 镜头，f/1.2，极浅景深，奶油状圆形焦外"
 [EXECUTION]
 把 SUBJECT_A 放在 LOCATION_B 中，用 LIGHTING_C 强调西装质感，按 CAM_SETTINGS 出商业时尚片效果。
 ```
+
+<a id="nb3-0070"></a>
+
+### 符合重力与阴影的悬浮照片（2×2）
+
+<img src="images/nb3-0070-1.webp" width="420" alt="符合重力与阴影的悬浮照片（2×2）">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2132572333877624971) 来自 X · ❤️ 3 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+2x2 grid, ai picks topics INPUT = [ SUBJECT / SETTING_CONTEXT / FLOAT_HEIGHT / METHOD / GRAVITY_TELL ]
+
+Run LEVITATION_SUPPORT_AND_ERASE:
+PREMISE            := a person or object genuinely appears to FLOAT, unsupported, in a real photograph
+METHOD             := choose ONE and honor its physics —
+  SUPPORT_ERASE    := the subject rests on a CONCEALED SUPPORT — an apple box, a stool, a pole behind the
+                      hip — that is composited out afterward; the subject's WEIGHT SETTLES ONTO IT, so the
+                      body reads as SUPPORTED, not falling; the ERASED support's ground shadow is replaced
+                      convincingly
+  HIDDEN_FRAME_SIT := the subject reclines on a hidden platform (a plank on two supports) shot so the
+                      supports sit outside the frame or behind the body; the pose is a genuine LYING or
+                      SITTING pose, relaxed and weight-bearing, merely oriented to read as floating
+  JUMP_FREEZE      := a real JUMP frozen at its APEX — but honored as a jump: the hair and clothing LIFTED
+                      by the upward motion, the face showing effort, the body in a natural leap shape, a
+                      motion-blur-free freeze
+GRAVITY_TRUTH      := the tell that sells it — CLOTHING AND HAIR must OBEY THE POSE'S REAL GRAVITY: a
+                      supported recline lets hair fall toward the platform; a true float would have
+                      everything hang DOWNWARD, so if selling weightlessness, fabric and hair hang toward the
+                      true floor while the body reads as unsupported
+SHADOW_LOGIC       := a floating subject still casts a shadow ONTO THE GROUND BELOW at the correct offset
+                      for its height, OR the concept explicitly removes ground contact — but the shadow is
+                      handled deliberately, never simply forgotten
+BODY_STATE         := the body must NOT look like it is falling (flailing, tense, wind-struck) unless a fall
+                      is intended — a serene float means a settled, supported-looking body
+CONTEXT_DNA        := infer a setting whose floor and light make the shadow and the impossibility read
+CAPTURE_DNA        := 35–50mm equiv at f/8, deep DOF, controlled light, tripod for the erase methods
+FOCAL_ANCHOR       := the subject sharp; the gap beneath them undeniable
+LIGHT_LOGIC        := consistent key, a real shadow on the ground below at the right offset
+IMPERFECTION       := a slightly imperfect erase, a natural fabric fold, a real expression, environmental
+                      clutter left in
+DEPTH & FRAME      := clear space beneath the subject; vertical 4:5 or 3:2
+MOOD               := serene, uncanny, quietly magical
+
+Render: one honest frame where a real support method and honest gravity make the float convincing.
+
+Forbidden — objects: a visible support left in frame that should have been erased
+Forbidden — look:    a floating body that reads as falling, hair and clothing defying the pose's gravity, NO
+                     ground shadow where one is required, a stiff frozen jump with no lift in hair or fabric,
+                     an obviously composited cut-out subject
+```
+
+</details>
 
 <a id="nb3-0062"></a>
 
@@ -971,6 +1063,18 @@ A symmetrical 1:1 fine-art architectural photograph of a monumental Art Nouveau 
 
 </details>
 
+<a id="nb3-0069"></a>
+
+### 治愈系相框植物涂鸦填色页
+
+<img src="images/nb3-0069-1.webp" width="420" alt="治愈系相框植物涂鸦填色页">
+
+作者 [@heathergreen](https://x.com/heathergreen/status/2132566300190703789) 来自 X · ❤️ 1 赞（收录时）
+
+```text
+A black and white coloring page featuring a grid-like composition of various rectangular and oval frames, each containing simple, stylized botanical and geometric illustrations. The elements include single flowers with stems, clusters of small blossoms, a heart shape, and abstract wavy patterns. The lines are thick, bold, and hand-drawn, creating a playful, doodle-style aesthetic with a clean white background.
+```
+
 <a id="nb3-0008"></a>
 
 ### 晶洞里的天文台（8K）
@@ -1063,6 +1167,30 @@ generate_image(ToyBubbleDiorama(TOPIC))
 </details>
 
 ## 产品与品牌
+
+<a id="nb3-0072"></a>
+
+### 银白硬件音频插件界面（俯拍工业设计）
+
+<img src="images/nb3-0072-1.webp" width="420" alt="银白硬件音频插件界面（俯拍工业设计）">
+
+作者 [@AmirMushich](https://x.com/AmirMushich/status/2131041592395911545) 来自 X · ❤️ 239 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Photorealistic industrial-design UI concept for a hardware audio plugin instrument called "AXIOM — Acoustic Sound Instrument".
+Strictly orthographic 90-degree top-down flat-lay view, zero perspective distortion, perfectly parallel horizontal and vertical edges, landscape 4:3 rectangular device centered on a soft cool-grey studio backdrop.
+Inspired by Scandinavian automotive console design (Polestar / Braun): a precision modular tiled grid inside a sleek anodized silver-white machined frame, with razor-sharp 1px seams between tiles. Tonal vertical gradient from deep obsidian-black glossy OLED glass at the top, stepping down through matte charcoal, cool slate grey, light pearl grey, and silky matte ceramic-white tiles at the bottom.
+Layout:
+Top bar: crisp Swiss sans-serif "AXIOM" logo on the left, subtle "LOCAL" status pill with a tiny glowing amber LED dot on the right.
+Upper black OLED screen: glowing warm amber-orange spectrogram heatmap waveform, hairline scale ticks, "1.10 s" and "-0.0 dBFS" digital readout on the right.
+Middle frosted pearl-grey e-ink prompt tile reading "Dry metal impact with a short dusty tail", with three etched tactile preset micro-tiles below ("CLICK", "IMPACT", "TEXTURE").
+Bottom ceramic-white modular tile grid with controls recessed in precision circular wells: left tiles with brushed aluminum tactile switches "PLAY" (tiny amber triangle) and "A/B"; center tiles with three CNC diamond-knurled silver aluminum rotary knobs labeled "LENGTH", "GAIN", "SPACE"; right hero tile with ONE signature anodized GOLD diamond-knurled push-button/dial labeled "GENERATE" with a tiny amber LED, plus a clean matte tile labeled "WAV".
+Soft diffused studio lighting from top-left, subtle realistic shadows inside recessed wells, museum-grade industrial product photography.
+```
+
+</details>
 
 <a id="nb3-0037"></a>
 
