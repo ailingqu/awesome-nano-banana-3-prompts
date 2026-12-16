@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--15-blue) ![Prompts](https://img.shields.io/badge/prompts-70-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--16-blue) ![Prompts](https://img.shields.io/badge/prompts-74-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**70 prompts** · 8 categories · last update **2026-12-15**
+**74 prompts** · 8 categories · last update **2026-12-16**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,9 +20,9 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (10)
-- [Photography & Portraits](#photography--portraits) (18)
-- [Illustration & 3D](#illustration--3d) (14)
+- [Posters & Typography](#posters--typography) (11)
+- [Photography & Portraits](#photography--portraits) (20)
+- [Illustration & 3D](#illustration--3d) (15)
 - [Products & Brand](#products--brand) (7)
 - [Layers & Object Editing](#layers--object-editing) (6)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (4)
@@ -259,6 +259,205 @@ Incorrect landmarks, distorted buildings, unrealistic streets, duplicated pedest
 
 </details>
 
+<a id="nb3-0073"></a>
+
+### Famous cities as typographic totem wordmarks (2x2)
+
+<img src="images/nb3-0073-1.webp" width="420" alt="Famous cities as typographic totem wordmarks (2x2)">
+
+by [@Gdgtify](https://x.com/Gdgtify/status/2132772654822130101) on X · ❤️ 6 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+2x2 grid, 16:9, do this for 4 famous cities: Style = {
+<typographic_totem_metamorphosis>
+CORE IDEA:
+Transform the subject's name into a compact sculptural typographic composition where the whole word bends, stacks, stretches, and interlocks until its outer silhouette becomes the subject.
+Rather than hiding one icon inside one letter, make the ENTIRE WORD behave like an abstract body.
+WORD = SUBJECT.
+The result should sit between:
+logo,
+optical puzzle,
+calligram,
+modernist poster,
+and visual poetry.
+</typographic_totem_metamorphosis>
+<identity_lock>
+Preserve:
+exact word,
+correct letter sequence,
+immediate subject identity,
+strongest silhouette cues.
+Do not add letters.
+Do not omit letters.
+Do not rearrange spelling merely to make the illustration easier.
+</identity_lock>
+<global_shape_engine>
+Analyze the subject's dominant overall geometry.
+Possible global structures:
+TALL
+WIDE
+ARCHED
+CIRCULAR
+COILED
+TRIANGULAR
+TOP-HEAVY
+BOTTOM-HEAVY
+SYMMETRIC
+ASYMMETRIC
+RADIAL
+HORIZONTAL
+VERTICAL
+SERPENTINE.
+Then reorganize the word typographically so the entire word assumes this geometry.
+</global_shape_engine>
+<letter_role_assignment>
+Give every letter a structural role.
+Possible roles:
+FRAME
+BODY
+HEAD
+BASE
+LIMB
+TAIL
+WING
+ROOF
+HANDLE
+WHEEL
+HORIZON
+SUPPORT
+FLOW
+SHADOW.
+A letter may perform multiple roles if elegant.
+No letter should feel arbitrarily pasted into the composition.
+</letter_role_assignment>
+<shared_contour_system>
+Adjacent letters may fuse.
+Allow:
+shared stems,
+continuous curves,
+overlapping bowls,
+connected terminals,
+mirrored shapes,
+nested counters,
+interlocking diagonals.
+Where possible, remove redundant strokes.
+Use the fewest shapes capable of expressing both word and subject.
+</shared_contour_system>
+<subject_as_outer_silhouette>
+At a distance, the entire composition should resemble the subject.
+At closer range, individual letters become visible.
+This reverses conventional wordmarks:
+DISTANCE:
+subject first.
+CLOSER:
+word second.
+Both readings must remain satisfying.
+</subject_as_outer_silhouette>
+<compression_logic>
+For long names:
+compress letters vertically or stack into 2–3 tiers.
+For short names:
+expand letterforms dramatically and allow each to occupy a larger anatomical role.
+For multiword subjects:
+allow words to form different major structural regions of the same silhouette.
+Do not simply stack text conventionally.
+</compression_logic>
+<movement>
+Infer directional character from the subject.
+FAST:
+leaning diagonals, stretched terminals.
+HEAVY:
+wide bases, compressed verticality.
+GRACEFUL:
+long continuous arcs.
+AGGRESSIVE:
+sharp wedges and forward thrust.
+CALM:
+balanced curves and symmetrical spacing.
+MECHANICAL:
+modular rectangles and circles.
+ORGANIC:
+smooth contour transitions.
+Use this to alter letter anatomy.
+</movement>
+<optical_transition>
+Create 1–2 ambiguous regions where the eye cannot immediately determine whether it is seeing:
+letter or object,
+positive or negative,
+word or silhouette.
+These perceptual transitions are the signature feature.
+</optical_transition>
+<composition>
+One isolated central mark.
+Large blank field.
+No scenery.
+No secondary objects.
+No slogan.
+No decorative icons.
+The word-object should occupy approximately 30–55% of the canvas.
+Choose horizontal, vertical, or stacked orientation according to the subject.
+</composition>
+<material>
+Flat vector appearance.
+Pure solid shapes.
+Crisp edges.
+No outlines unless the subject absolutely requires one.
+No lighting or dimensional modeling.
+</material>
+<palette>
+Default:
+black + white.
+Optional:
+one subject-derived accent color occupying less than 15% of the mark.
+Never use a multicolor palette unless color itself is essential to the subject.
+</palette>
+<transformation>
+Infer the subject from text or upload.
+Determine its most recognizable global silhouette.
+Determine the shortest meaningful name.
+Analyze each letter geometrically.
+Assign each letter a structural role within the silhouette.
+Merge adjacent strokes wherever possible.
+Use negative space to recover missing anatomy.
+Distort proportions only enough to achieve fusion.
+Recheck exact spelling.
+Remove every element not necessary for either reading.
+</transformation>
+<quality_test>
+The design succeeds only if all four tests pass:
+TEST 1:
+Can the word be read without explanation?
+TEST 2:
+Can the subject be recognized without reading the word?
+TEST 3:
+Does removing the typography destroy the illustration?
+TEST 4:
+Does removing the subject transformation destroy the typography concept?
+If either component could exist independently, integrate them further.
+</quality_test>
+<avoid>
+icon beside word
+icon above word
+ordinary type with decorative subject imagery
+character illustrations
+full scenes
+gradients
+shadows
+textures
+photorealism
+unnecessary punctuation
+standard font treatment
+arbitrary warped letters
+illegibility for cleverness
+repeating the same gimmick across subjects
+</avoid>
+}
+```
+
+</details>
+
 <a id="nb3-0020"></a>
 
 ### Campaign ad with editable SVG text
@@ -451,6 +650,30 @@ Background: Textured teal-blue canvas wall covered in expressive multicolored pa
 Art Style: Fusion of photorealistic fashion photography and bold impasto painting, rich colors, heavy paint textures, glossy wet-paint details, dramatic artistic composition, soft natural lighting, ultra-detailed skin texture, cinematic depth of field.
 
 Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
+```
+
+</details>
+
+<a id="nb3-0076"></a>
+
+### Candid fashion photo in a rustic Italian café
+
+<img src="images/nb3-0076-1.webp" width="420" alt="Candid fashion photo in a rustic Italian café">
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788/status/2132747271792165264) on X · ❤️ 45 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+A Pinterest-inspired, candid fashion photograph of a young woman sitting elegantly on a wooden café stool inside a charming rustic Italian-style coffee shop. She has a short, voluminous, wavy burgundy-cherry bob haircut with soft layers, partially covering her face as she looks sideways.
+
+She is wearing a beautiful cream-white fluffy cardigan with oversized teal-blue floral prints, dramatic black faux-fur cuffs and black floral detailing along the hem, layered over a simple black top and fitted black trousers. Delicate gold rings adorn her fingers. A structured caramel-brown crocodile-textured leather handbag with elegant gold chain hardware rests on the marble counter beside her.
+
+A tiny vintage porcelain coffee cup sits nearby. The café features warm terracotta plaster walls, exposed rustic brick arches, dark wooden ceiling beams, vintage framed Italian posters, glass shelves filled with ceramic cups and jars, a beautiful brass espresso machine and glowing industrial pendant lights.
+
+Photography style: Ultra-realistic luxury lifestyle photography, candid editorial fashion aesthetic, warm golden ambient lighting, natural skin texture, rich earthy tones, sophisticated European café atmosphere, subtle film grain, beautifully balanced composition, realistic fabric textures, authentic iPhone photography mixed with Pinterest editorial styling.
+
+Vertical 9:16 composition, high detail, natural proportions, no artificial-looking elements, no text, no watermark.
 ```
 
 </details>
@@ -693,6 +916,80 @@ Forbidden — objects: a visible support left in frame that should have been era
 Forbidden — look:    a floating body that reads as falling, hair and clothing defying the pose's gravity, NO
                      ground shadow where one is required, a stiff frozen jump with no lift in hair or fabric,
                      an obviously composited cut-out subject
+```
+
+</details>
+
+<a id="nb3-0074"></a>
+
+### Focus-stacked macro shots of tiny creatures (2x2)
+
+<img src="images/nb3-0074-1.webp" width="420" alt="Focus-stacked macro shots of tiny creatures (2x2)">
+
+by [@Gdgtify](https://x.com/Gdgtify/status/2132934218867183826) on X · ❤️ 3 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+2x2 grid, 16:9, do this for 4 stunning macro shots of different creatures: {
+  "meta": { "schema": "macro_v2", "inference_mode": "resolve_all_auto" },
+  "scene_brief": "A jumping spider on a dew-covered leaf, staring into the lens, early morning.",
+  "intent": {
+    "use_case": { "choose_from": ["science publication", "fine art", "nature magazine", "stock"] },
+    "mood": "auto",
+    "era_or_trend": "auto"
+  },
+  "subject": {
+    "type": "auto",
+    "species_or_material": "auto",
+    "key_detail": { "value": "auto", "hint": "compound eyes, hairs, scales, pollen grains, crystal structure" },
+    "pose_or_state": "auto",
+    "size_real_world_mm": "auto"
+  },
+  "micro_environment": {
+    "perch_or_surface": "auto",
+    "moisture": { "value": "auto", "hint": "dew droplets refracting the scene" },
+    "background": { "value": "auto", "hint": "smooth color wash from distant foliage or sky" },
+    "background_color": "auto"
+  },
+  "light": {
+    "setup": { "choose_from": ["natural diffuse morning light", "diffused twin flash", "backlit sun"] },
+    "diffusion": { "value": "auto", "hint": "large diffuser to avoid harsh specular dots" },
+    "translucency": { "value": "auto", "hint": "backlight through petals and wings" }
+  },
+  "capture": {
+    "camera": { "value": "auto", "hint": "Olympus OM-1 or Canon EOS R5" },
+    "lens": { "choose_from": ["100mm macro 1:1", "Laowa 2.5-5x ultra macro", "MP-E 65mm"] },
+    "magnification": { "value": "auto", "hint": "1:1 to 5:1" },
+    "aperture": { "value": "auto", "hint": "f/8-f/11 single shot, or wide with focus stack" },
+    "focus_stacking": { "value": "auto", "hint": "20-80 frames for full subject depth" },
+    "focus_point": { "value": "eyes or key detail", "lock": true }
+  },
+  "composition": {
+    "framing": "auto",
+    "angle": { "value": "auto", "hint": "parallel to subject plane to maximize sharpness" },
+    "negative_space": "auto",
+    "aspect_ratio": "auto"
+  },
+  "finish": {
+    "color_grade": "auto",
+    "sharpening": "fine detail, no halos",
+    "background_smoothness": "auto",
+    "cleanup": { "value": "auto", "hint": "remove stray dust only" }
+  },
+  "realism_anchors": {
+    "imperfections": "pollen specks, a torn leaf edge, slight asymmetry in droplets",
+    "optical_artifacts": "razor-thin focal plane falloff, droplet refractions, slight chromatic fringing",
+    "human_traces": "none"
+  },
+  "coherence_rules": [
+    "At 1:1+ magnification depth of field is under 1 mm: without stacking only one plane is sharp.",
+    "Diffraction softens images beyond f/16 at high magnification.",
+    "Dew implies early morning, cool temperature and still air.",
+    "Anatomy must match the real species: leg count, eye arrangement."
+  ],
+  "avoid": ["auto", "wrong insect anatomy", "cartoon-like eyes", "everything in focus at 5:1 without stacking", "harsh flash dots"]
+}
 ```
 
 </details>
@@ -1074,6 +1371,32 @@ by [@heathergreen](https://x.com/heathergreen/status/2132566300190703789) on X �
 ```text
 A black and white coloring page featuring a grid-like composition of various rectangular and oval frames, each containing simple, stylized botanical and geometric illustrations. The elements include single flowers with stems, clusters of small blossoms, a heart shape, and abstract wavy patterns. The lines are thick, bold, and hand-drawn, creating a playful, doodle-style aesthetic with a clean white background.
 ```
+
+<a id="nb3-0075"></a>
+
+### News-topic webcomic caricature scene
+
+<img src="images/nb3-0075-1.webp" width="420" alt="News-topic webcomic caricature scene">
+
+by [@Gdgtify](https://x.com/Gdgtify/status/2133019278836113455) on X · ❤️ 1 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+do this for a topic in the news LOCK   :: webcomic caricature | wobbly thick ink | cel shade + grain
+       :: huge bagged eyes, tiny pupils, big head/small body
+       :: value structure locked, hue = f(habitat)
+FREE   :: setting, cast, props, angle, ALL text  ← 100% derived from topic
+CHAIN  :: topic → habitat → inhabitant → ritual[+REPEAT]
+       :: ritual → wreckage → gags → angle
+TEXT   :: diegetic only — printed on screens/notes/labels/spines/shirts
+ANGLE  :: maximize visibility of wreckage + one punchline object
+BAN    :: reusable slots, template geometry, floating text,
+          generic props, anything that survives a topic swap
+t      :: "____________"          ← the only thing you ever write
+```
+
+</details>
 
 <a id="nb3-0008"></a>
 

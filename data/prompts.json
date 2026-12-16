@@ -1982,6 +1982,122 @@
         "industrial-design",
         "hardware"
       ]
+    },
+    {
+      "id": "nb3-0073",
+      "title": "Famous cities as typographic totem wordmarks (2x2)",
+      "title_zh": "城市名字母拼成地标剪影的字形图腾（2×2）",
+      "category": "Posters & Typography",
+      "prompt": "2x2 grid, 16:9, do this for 4 famous cities: Style = {\n<typographic_totem_metamorphosis>\nCORE IDEA:\nTransform the subject's name into a compact sculptural typographic composition where the whole word bends, stacks, stretches, and interlocks until its outer silhouette becomes the subject.\nRather than hiding one icon inside one letter, make the ENTIRE WORD behave like an abstract body.\nWORD = SUBJECT.\nThe result should sit between:\nlogo,\noptical puzzle,\ncalligram,\nmodernist poster,\nand visual poetry.\n</typographic_totem_metamorphosis>\n<identity_lock>\nPreserve:\nexact word,\ncorrect letter sequence,\nimmediate subject identity,\nstrongest silhouette cues.\nDo not add letters.\nDo not omit letters.\nDo not rearrange spelling merely to make the illustration easier.\n</identity_lock>\n<global_shape_engine>\nAnalyze the subject's dominant overall geometry.\nPossible global structures:\nTALL\nWIDE\nARCHED\nCIRCULAR\nCOILED\nTRIANGULAR\nTOP-HEAVY\nBOTTOM-HEAVY\nSYMMETRIC\nASYMMETRIC\nRADIAL\nHORIZONTAL\nVERTICAL\nSERPENTINE.\nThen reorganize the word typographically so the entire word assumes this geometry.\n</global_shape_engine>\n<letter_role_assignment>\nGive every letter a structural role.\nPossible roles:\nFRAME\nBODY\nHEAD\nBASE\nLIMB\nTAIL\nWING\nROOF\nHANDLE\nWHEEL\nHORIZON\nSUPPORT\nFLOW\nSHADOW.\nA letter may perform multiple roles if elegant.\nNo letter should feel arbitrarily pasted into the composition.\n</letter_role_assignment>\n<shared_contour_system>\nAdjacent letters may fuse.\nAllow:\nshared stems,\ncontinuous curves,\noverlapping bowls,\nconnected terminals,\nmirrored shapes,\nnested counters,\ninterlocking diagonals.\nWhere possible, remove redundant strokes.\nUse the fewest shapes capable of expressing both word and subject.\n</shared_contour_system>\n<subject_as_outer_silhouette>\nAt a distance, the entire composition should resemble the subject.\nAt closer range, individual letters become visible.\nThis reverses conventional wordmarks:\nDISTANCE:\nsubject first.\nCLOSER:\nword second.\nBoth readings must remain satisfying.\n</subject_as_outer_silhouette>\n<compression_logic>\nFor long names:\ncompress letters vertically or stack into 2–3 tiers.\nFor short names:\nexpand letterforms dramatically and allow each to occupy a larger anatomical role.\nFor multiword subjects:\nallow words to form different major structural regions of the same silhouette.\nDo not simply stack text conventionally.\n</compression_logic>\n<movement>\nInfer directional character from the subject.\nFAST:\nleaning diagonals, stretched terminals.\nHEAVY:\nwide bases, compressed verticality.\nGRACEFUL:\nlong continuous arcs.\nAGGRESSIVE:\nsharp wedges and forward thrust.\nCALM:\nbalanced curves and symmetrical spacing.\nMECHANICAL:\nmodular rectangles and circles.\nORGANIC:\nsmooth contour transitions.\nUse this to alter letter anatomy.\n</movement>\n<optical_transition>\nCreate 1–2 ambiguous regions where the eye cannot immediately determine whether it is seeing:\nletter or object,\npositive or negative,\nword or silhouette.\nThese perceptual transitions are the signature feature.\n</optical_transition>\n<composition>\nOne isolated central mark.\nLarge blank field.\nNo scenery.\nNo secondary objects.\nNo slogan.\nNo decorative icons.\nThe word-object should occupy approximately 30–55% of the canvas.\nChoose horizontal, vertical, or stacked orientation according to the subject.\n</composition>\n<material>\nFlat vector appearance.\nPure solid shapes.\nCrisp edges.\nNo outlines unless the subject absolutely requires one.\nNo lighting or dimensional modeling.\n</material>\n<palette>\nDefault:\nblack + white.\nOptional:\none subject-derived accent color occupying less than 15% of the mark.\nNever use a multicolor palette unless color itself is essential to the subject.\n</palette>\n<transformation>\nInfer the subject from text or upload.\nDetermine its most recognizable global silhouette.\nDetermine the shortest meaningful name.\nAnalyze each letter geometrically.\nAssign each letter a structural role within the silhouette.\nMerge adjacent strokes wherever possible.\nUse negative space to recover missing anatomy.\nDistort proportions only enough to achieve fusion.\nRecheck exact spelling.\nRemove every element not necessary for either reading.\n</transformation>\n<quality_test>\nThe design succeeds only if all four tests pass:\nTEST 1:\nCan the word be read without explanation?\nTEST 2:\nCan the subject be recognized without reading the word?\nTEST 3:\nDoes removing the typography destroy the illustration?\nTEST 4:\nDoes removing the subject transformation destroy the typography concept?\nIf either component could exist independently, integrate them further.\n</quality_test>\n<avoid>\nicon beside word\nicon above word\nordinary type with decorative subject imagery\ncharacter illustrations\nfull scenes\ngradients\nshadows\ntextures\nphotorealism\nunnecessary punctuation\nstandard font treatment\narbitrary warped letters\nillegibility for cleverness\nrepeating the same gimmick across subjects\n</avoid>\n}",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0073-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2132772654822130101",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 6,
+      "posted": "2026-12-15",
+      "added": "2026-12-16",
+      "tags": [
+        "typography",
+        "wordmark",
+        "calligram",
+        "2x2-grid"
+      ]
+    },
+    {
+      "id": "nb3-0074",
+      "title": "Focus-stacked macro shots of tiny creatures (2x2)",
+      "title_zh": "晨露微距昆虫摄影 JSON 模板（2×2）",
+      "category": "Photography & Portraits",
+      "prompt": "2x2 grid, 16:9, do this for 4 stunning macro shots of different creatures: {\n  \"meta\": { \"schema\": \"macro_v2\", \"inference_mode\": \"resolve_all_auto\" },\n  \"scene_brief\": \"A jumping spider on a dew-covered leaf, staring into the lens, early morning.\",\n  \"intent\": {\n    \"use_case\": { \"choose_from\": [\"science publication\", \"fine art\", \"nature magazine\", \"stock\"] },\n    \"mood\": \"auto\",\n    \"era_or_trend\": \"auto\"\n  },\n  \"subject\": {\n    \"type\": \"auto\",\n    \"species_or_material\": \"auto\",\n    \"key_detail\": { \"value\": \"auto\", \"hint\": \"compound eyes, hairs, scales, pollen grains, crystal structure\" },\n    \"pose_or_state\": \"auto\",\n    \"size_real_world_mm\": \"auto\"\n  },\n  \"micro_environment\": {\n    \"perch_or_surface\": \"auto\",\n    \"moisture\": { \"value\": \"auto\", \"hint\": \"dew droplets refracting the scene\" },\n    \"background\": { \"value\": \"auto\", \"hint\": \"smooth color wash from distant foliage or sky\" },\n    \"background_color\": \"auto\"\n  },\n  \"light\": {\n    \"setup\": { \"choose_from\": [\"natural diffuse morning light\", \"diffused twin flash\", \"backlit sun\"] },\n    \"diffusion\": { \"value\": \"auto\", \"hint\": \"large diffuser to avoid harsh specular dots\" },\n    \"translucency\": { \"value\": \"auto\", \"hint\": \"backlight through petals and wings\" }\n  },\n  \"capture\": {\n    \"camera\": { \"value\": \"auto\", \"hint\": \"Olympus OM-1 or Canon EOS R5\" },\n    \"lens\": { \"choose_from\": [\"100mm macro 1:1\", \"Laowa 2.5-5x ultra macro\", \"MP-E 65mm\"] },\n    \"magnification\": { \"value\": \"auto\", \"hint\": \"1:1 to 5:1\" },\n    \"aperture\": { \"value\": \"auto\", \"hint\": \"f/8-f/11 single shot, or wide with focus stack\" },\n    \"focus_stacking\": { \"value\": \"auto\", \"hint\": \"20-80 frames for full subject depth\" },\n    \"focus_point\": { \"value\": \"eyes or key detail\", \"lock\": true }\n  },\n  \"composition\": {\n    \"framing\": \"auto\",\n    \"angle\": { \"value\": \"auto\", \"hint\": \"parallel to subject plane to maximize sharpness\" },\n    \"negative_space\": \"auto\",\n    \"aspect_ratio\": \"auto\"\n  },\n  \"finish\": {\n    \"color_grade\": \"auto\",\n    \"sharpening\": \"fine detail, no halos\",\n    \"background_smoothness\": \"auto\",\n    \"cleanup\": { \"value\": \"auto\", \"hint\": \"remove stray dust only\" }\n  },\n  \"realism_anchors\": {\n    \"imperfections\": \"pollen specks, a torn leaf edge, slight asymmetry in droplets\",\n    \"optical_artifacts\": \"razor-thin focal plane falloff, droplet refractions, slight chromatic fringing\",\n    \"human_traces\": \"none\"\n  },\n  \"coherence_rules\": [\n    \"At 1:1+ magnification depth of field is under 1 mm: without stacking only one plane is sharp.\",\n    \"Diffraction softens images beyond f/16 at high magnification.\",\n    \"Dew implies early morning, cool temperature and still air.\",\n    \"Anatomy must match the real species: leg count, eye arrangement.\"\n  ],\n  \"avoid\": [\"auto\", \"wrong insect anatomy\", \"cartoon-like eyes\", \"everything in focus at 5:1 without stacking\", \"harsh flash dots\"]\n}",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0074-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2132934218867183826",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 3,
+      "posted": "2026-12-15",
+      "added": "2026-12-16",
+      "tags": [
+        "macro",
+        "nature",
+        "json-prompt",
+        "2x2-grid"
+      ]
+    },
+    {
+      "id": "nb3-0075",
+      "title": "News-topic webcomic caricature scene",
+      "title_zh": "新闻话题漫画讽刺场景",
+      "category": "Illustration & 3D",
+      "prompt": "do this for a topic in the news LOCK   :: webcomic caricature | wobbly thick ink | cel shade + grain\n       :: huge bagged eyes, tiny pupils, big head/small body\n       :: value structure locked, hue = f(habitat)\nFREE   :: setting, cast, props, angle, ALL text  ← 100% derived from topic\nCHAIN  :: topic → habitat → inhabitant → ritual[+REPEAT]\n       :: ritual → wreckage → gags → angle\nTEXT   :: diegetic only — printed on screens/notes/labels/spines/shirts\nANGLE  :: maximize visibility of wreckage + one punchline object\nBAN    :: reusable slots, template geometry, floating text,\n          generic props, anything that survives a topic swap\nt      :: \"____________\"          ← the only thing you ever write",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0075-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2133019278836113455",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-16",
+      "added": "2026-12-16",
+      "tags": [
+        "webcomic",
+        "caricature",
+        "ink",
+        "cel-shade"
+      ]
+    },
+    {
+      "id": "nb3-0076",
+      "title": "Candid fashion photo in a rustic Italian café",
+      "title_zh": "意式复古咖啡馆里的抓拍时装照",
+      "category": "Photography & Portraits",
+      "prompt": "A Pinterest-inspired, candid fashion photograph of a young woman sitting elegantly on a wooden café stool inside a charming rustic Italian-style coffee shop. She has a short, voluminous, wavy burgundy-cherry bob haircut with soft layers, partially covering her face as she looks sideways.\n\nShe is wearing a beautiful cream-white fluffy cardigan with oversized teal-blue floral prints, dramatic black faux-fur cuffs and black floral detailing along the hem, layered over a simple black top and fitted black trousers. Delicate gold rings adorn her fingers. A structured caramel-brown crocodile-textured leather handbag with elegant gold chain hardware rests on the marble counter beside her.\n\nA tiny vintage porcelain coffee cup sits nearby. The café features warm terracotta plaster walls, exposed rustic brick arches, dark wooden ceiling beams, vintage framed Italian posters, glass shelves filled with ceramic cups and jars, a beautiful brass espresso machine and glowing industrial pendant lights.\n\nPhotography style: Ultra-realistic luxury lifestyle photography, candid editorial fashion aesthetic, warm golden ambient lighting, natural skin texture, rich earthy tones, sophisticated European café atmosphere, subtle film grain, beautifully balanced composition, realistic fabric textures, authentic iPhone photography mixed with Pinterest editorial styling.\n\nVertical 9:16 composition, high detail, natural proportions, no artificial-looking elements, no text, no watermark.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0076-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Naiknelofar788/status/2132747271792165264",
+        "author": {
+          "name": "simeon-sanai",
+          "handle": "Naiknelofar788",
+          "profile_url": "https://x.com/Naiknelofar788"
+        }
+      },
+      "likes": 45,
+      "posted": "2026-12-15",
+      "added": "2026-12-16",
+      "tags": [
+        "fashion",
+        "lifestyle",
+        "cafe",
+        "editorial"
+      ]
     }
   ]
 }
