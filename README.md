@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--16-blue) ![Prompts](https://img.shields.io/badge/prompts-74-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--17-blue) ![Prompts](https://img.shields.io/badge/prompts-82-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**74 prompts** · 8 categories · last update **2026-12-16**
+**82 prompts** · 8 categories · last update **2026-12-17**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,13 +20,13 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (11)
-- [Photography & Portraits](#photography--portraits) (20)
+- [Posters & Typography](#posters--typography) (13)
+- [Photography & Portraits](#photography--portraits) (21)
 - [Illustration & 3D](#illustration--3d) (15)
 - [Products & Brand](#products--brand) (7)
-- [Layers & Object Editing](#layers--object-editing) (6)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (4)
-- [Infographics & Knowledge](#infographics--knowledge) (7)
+- [Layers & Object Editing](#layers--object-editing) (8)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (5)
+- [Infographics & Knowledge](#infographics--knowledge) (9)
 - [Characters & Consistency](#characters--consistency) (4)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -494,6 +494,30 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.
 ```
 
+<a id="nb3-0079"></a>
+
+### Search-grounded 21:9 typographic event flyer
+
+<img src="images/nb3-0079-1.webp" width="420" alt="Search-grounded 21:9 typographic event flyer">
+
+by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#search-grounded-flyer) on Google Cloud Blog
+
+```text
+Generate a typographic flyer for Google Cloud Next 2027. Include only the event title, dates, and location, without any additional text, logos, or graphics, rendered in clean white Google Sans text centered against a solid plain black background.
+```
+
+<a id="nb3-0082"></a>
+
+### Editable layered SVG magazine cover from a style guide
+
+<img src="images/nb3-0082-1.webp" width="420" alt="Editable layered SVG magazine cover from a style guide">
+
+by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-svg) on Google Cloud Blog · 📎 Needs an input image
+
+```text
+Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.
+```
+
 ## Photography & Portraits
 
 <a id="nb3-0058"></a>
@@ -747,6 +771,38 @@ Composition: Vertical 9:16 portrait, medium close-up framing from the waist up, 
 Overall Aesthetic: Photorealistic, cinematic, natural imperfections, soft contrast, muted earthy tones, premium fashion editorial photography, unposed spontaneous moment, exceptionally realistic details.
 
 No text, no watermark, no artificial beauty filters, no exaggerated facial features.
+```
+
+</details>
+
+<a id="nb3-0077"></a>
+
+### 2x2 autumn park and retro camera candid collage
+
+<img src="images/nb3-0077-1.webp" width="420" alt="2x2 autumn park and retro camera candid collage">
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788/status/2133112096258969689) on X · ❤️ 34 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+A 2x2 four-panel aesthetic lifestyle photo collage separated by thin crisp white borders, captured with a candid iPhone film-inspired look and natural color grading.
+
+Top-left panel: A full-body rear-view shot of a young woman with long straight dark hair walking down a circular cobblestone city plaza at dusk. She is wearing a loose pastel pink oversized hoodie, wide-leg baggy blue jeans, black leather boots, and a black leather shoulder bag slung over her left shoulder.
+
+In her right hand, she holds a black BMW key fob down at her side. Warm glowing streetlights, trees with autumn foliage, and modern buildings illuminate the evening background.
+
+Top-right panel: A top-down POV shot looking down at feet wearing black leather boots and baggy blue jeans standing on green grass scattered with fallen yellow, orange, and red maple leaves.
+
+Lying on the grass next to the feet are a compact black retro rangefinder camera with its strap and a sleek black leather crossbody bag.
+
+Bottom-left panel: A close-up candid shot from a high angle of the woman sitting cross-legged on green grass in a pastel pink baggy hoodie and wide-leg blue jeans, with black lace-up boots visible.
+
+A black retro rangefinder camera hangs across her lap on a black strap, and her hand—featuring dark manicured nails—holds up clear-framed eyeglasses in the sunlight.
+
+Bottom-right panel: A first-person POV shot looking down at baggy blue jeans, black leather boots, and a black retro camera resting on the lap while sitting on a textured concrete surface.
+
+Her left hand, emerging from the ribbed cuff of the pastel pink hoodie with natural unpainted nails, forms a half-heart hand gesture in the center of the frame.
 ```
 
 </details>
@@ -1804,6 +1860,30 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 Decompose the layers in this image.
 ```
 
+<a id="nb3-0081"></a>
+
+### Binary mask edit adding leather stripes to a handbag
+
+<img src="images/nb3-0081-1.webp" width="420" alt="Binary mask edit adding leather stripes to a handbag">
+
+by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-editing) on Google Cloud Blog · 📎 Needs an input image
+
+```text
+Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.
+```
+
+<a id="nb3-0084"></a>
+
+### Garage wall redesign with modular slat storage
+
+<img src="images/nb3-0084-1.webp" width="420" alt="Garage wall redesign with modular slat storage">
+
+by [Google Search Team](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#garage-organization) on Google Blog · 📎 Needs an input image
+
+```text
+redesign this wall with a modular slat wall storage system holding 2 road bikes, 3 clear storage bins on the top shelf and a workbench
+```
+
 ## Transparent PNG & Cutouts
 
 <a id="nb3-0025"></a>
@@ -1885,6 +1965,18 @@ by [Khulan Davaajav (Google)](https://cloud.google.com/blog/products/ai-machine-
 
 ```text
 Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+<a id="nb3-0078"></a>
+
+### Die-cut rocket launch sticker on transparent background
+
+<img src="images/nb3-0078-1.webp" width="420" alt="Die-cut rocket launch sticker on transparent background">
+
+by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#transparent-sticker) on Google Cloud Blog
+
+```text
+A die-cut sticker of a rocket launching
 ```
 
 ## Infographics & Knowledge
@@ -2048,6 +2140,30 @@ by [@Miku_010603](https://x.com/Miku_010603/status/2130301582290161976) on X
 
 ```text
 一张中国古风插画教科书页面，标题为《蜀道难》，李白诗全文完整呈现，配有注释和学习提示框，右侧有诗人举杯对月的水墨插图，柔和纸张质感，清晰排版，无错字
+```
+
+<a id="nb3-0080"></a>
+
+### Video-to-image search queries infographic
+
+<img src="images/nb3-0080-1.webp" width="420" alt="Video-to-image search queries infographic">
+
+by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#video-to-infographic) on Google Cloud Blog · 📎 Needs an input image
+
+```text
+Generate a graphic of all the search queries in this video. Use a light blue and white color theme.
+```
+
+<a id="nb3-0083"></a>
+
+### Photorealistic concert hall acoustics cutaway diagram
+
+<img src="images/nb3-0083-1.webp" width="420" alt="Photorealistic concert hall acoustics cutaway diagram">
+
+by [Google Search Team](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#concert-hall) on Google Blog
+
+```text
+I was at a concert last night and was seated at the very top back row of the balcony but I could hear the violin perfectly. how do curved wooden ceilings bounce sound that far back? create a photorealistic image to help me understand how this works
 ```
 
 ## Characters & Consistency

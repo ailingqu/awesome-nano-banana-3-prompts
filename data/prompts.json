@@ -2098,6 +2098,236 @@
         "cafe",
         "editorial"
       ]
+    },
+    {
+      "id": "nb3-0077",
+      "title": "2x2 autumn park and retro camera candid collage",
+      "title_zh": "秋日广场与复古相机的 2×2 生活感胶片拼贴",
+      "category": "Photography & Portraits",
+      "prompt": "A 2x2 four-panel aesthetic lifestyle photo collage separated by thin crisp white borders, captured with a candid iPhone film-inspired look and natural color grading.\n\nTop-left panel: A full-body rear-view shot of a young woman with long straight dark hair walking down a circular cobblestone city plaza at dusk. She is wearing a loose pastel pink oversized hoodie, wide-leg baggy blue jeans, black leather boots, and a black leather shoulder bag slung over her left shoulder.\n\nIn her right hand, she holds a black BMW key fob down at her side. Warm glowing streetlights, trees with autumn foliage, and modern buildings illuminate the evening background.\n\nTop-right panel: A top-down POV shot looking down at feet wearing black leather boots and baggy blue jeans standing on green grass scattered with fallen yellow, orange, and red maple leaves.\n\nLying on the grass next to the feet are a compact black retro rangefinder camera with its strap and a sleek black leather crossbody bag.\n\nBottom-left panel: A close-up candid shot from a high angle of the woman sitting cross-legged on green grass in a pastel pink baggy hoodie and wide-leg blue jeans, with black lace-up boots visible.\n\nA black retro rangefinder camera hangs across her lap on a black strap, and her hand—featuring dark manicured nails—holds up clear-framed eyeglasses in the sunlight.\n\nBottom-right panel: A first-person POV shot looking down at baggy blue jeans, black leather boots, and a black retro camera resting on the lap while sitting on a textured concrete surface.\n\nHer left hand, emerging from the ribbed cuff of the pastel pink hoodie with natural unpainted nails, forms a half-heart hand gesture in the center of the frame.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0077-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Naiknelofar788/status/2133112096258969689",
+        "author": {
+          "name": "simeon-sanai",
+          "handle": "Naiknelofar788",
+          "profile_url": "https://x.com/Naiknelofar788"
+        }
+      },
+      "likes": 34,
+      "posted": "2026-12-16",
+      "added": "2026-12-17",
+      "tags": [
+        "collage",
+        "2x2-grid",
+        "film",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "nb3-0078",
+      "title": "Die-cut rocket launch sticker on transparent background",
+      "title_zh": "透明背景火箭发射模切贴纸",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "A die-cut sticker of a rocket launching",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0078-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#transparent-sticker",
+        "author": {
+          "name": "Katie Nguyen (Google)",
+          "handle": "katiemnguyen",
+          "profile_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-17",
+      "tags": [
+        "transparent-png",
+        "sticker",
+        "rocket",
+        "cutout"
+      ]
+    },
+    {
+      "id": "nb3-0079",
+      "title": "Search-grounded 21:9 typographic event flyer",
+      "title_zh": "联网检索日期地点的 21:9 极简活动排版传单",
+      "category": "Posters & Typography",
+      "prompt": "Generate a typographic flyer for Google Cloud Next 2027. Include only the event title, dates, and location, without any additional text, logos, or graphics, rendered in clean white Google Sans text centered against a solid plain black background.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0079-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#search-grounded-flyer",
+        "author": {
+          "name": "Katie Nguyen (Google)",
+          "handle": "katiemnguyen",
+          "profile_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-17",
+      "tags": [
+        "typography",
+        "web-search",
+        "21:9",
+        "flyer"
+      ]
+    },
+    {
+      "id": "nb3-0080",
+      "title": "Video-to-image search queries infographic",
+      "title_zh": "从视频中提取搜索词生成浅蓝白信息图",
+      "category": "Infographics & Knowledge",
+      "prompt": "Generate a graphic of all the search queries in this video. Use a light blue and white color theme.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0080-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#video-to-infographic",
+        "author": {
+          "name": "Katie Nguyen (Google)",
+          "handle": "katiemnguyen",
+          "profile_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-17",
+      "tags": [
+        "infographic",
+        "video-to-image",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "nb3-0081",
+      "title": "Binary mask edit adding leather stripes to a handbag",
+      "title_zh": "二值遮罩局部编辑：为黑色手提包添加拼色皮革条纹",
+      "category": "Layers & Object Editing",
+      "prompt": "Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0081-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-editing",
+        "author": {
+          "name": "Katie Nguyen (Google)",
+          "handle": "katiemnguyen",
+          "profile_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-17",
+      "tags": [
+        "mask-editing",
+        "object-editing",
+        "product",
+        "leather"
+      ]
+    },
+    {
+      "id": "nb3-0082",
+      "title": "Editable layered SVG magazine cover from a style guide",
+      "title_zh": "按视觉规范生成可编辑分层 SVG 杂志封面",
+      "category": "Posters & Typography",
+      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0082-1.webp"
+      ],
+      "source": {
+        "platform": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-svg",
+        "author": {
+          "name": "Katie Nguyen (Google)",
+          "handle": "katiemnguyen",
+          "profile_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-17",
+      "tags": [
+        "svg",
+        "layers",
+        "magazine-cover",
+        "editable-text"
+      ]
+    },
+    {
+      "id": "nb3-0083",
+      "title": "Photorealistic concert hall acoustics cutaway diagram",
+      "title_zh": "音乐厅木质弧形吊顶声学反射写实剖面图",
+      "category": "Infographics & Knowledge",
+      "prompt": "I was at a concert last night and was seated at the very top back row of the balcony but I could hear the violin perfectly. how do curved wooden ceilings bounce sound that far back? create a photorealistic image to help me understand how this works",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0083-1.webp"
+      ],
+      "source": {
+        "platform": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#concert-hall",
+        "author": {
+          "name": "Google Search Team",
+          "handle": "Google",
+          "profile_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-17",
+      "tags": [
+        "infographic",
+        "acoustics",
+        "cutaway",
+        "world-knowledge"
+      ]
+    },
+    {
+      "id": "nb3-0084",
+      "title": "Garage wall redesign with modular slat storage",
+      "title_zh": "杂乱车库局部改造为模块化挂板收纳墙",
+      "category": "Layers & Object Editing",
+      "prompt": "redesign this wall with a modular slat wall storage system holding 2 road bikes, 3 clear storage bins on the top shelf and a workbench",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0084-1.webp"
+      ],
+      "source": {
+        "platform": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#garage-organization",
+        "author": {
+          "name": "Google Search Team",
+          "handle": "Google",
+          "profile_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-17",
+      "tags": [
+        "interior-editing",
+        "object-editing",
+        "room-redesign"
+      ]
     }
   ]
 }

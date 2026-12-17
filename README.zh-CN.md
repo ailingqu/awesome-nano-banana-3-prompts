@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--16-blue) ![Prompts](https://img.shields.io/badge/prompts-74-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--17-blue) ![Prompts](https://img.shields.io/badge/prompts-82-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **74 条提示词** · 8 个分类 · 最近更新 **2026-12-16**
+共 **82 条提示词** · 8 个分类 · 最近更新 **2026-12-17**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,13 +20,13 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (11)
-- [摄影与人像](#摄影与人像) (20)
+- [海报与字体排版](#海报与字体排版) (13)
+- [摄影与人像](#摄影与人像) (21)
 - [插画与 3D](#插画与-3d) (15)
 - [产品与品牌](#产品与品牌) (7)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (6)
-- [透明 PNG 与抠图](#透明-png-与抠图) (4)
-- [信息图与知识类](#信息图与知识类) (7)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (8)
+- [透明 PNG 与抠图](#透明-png-与抠图) (5)
+- [信息图与知识类](#信息图与知识类) (9)
 - [角色与一致性](#角色与一致性) (4)
 - [怎么用](#怎么用)
 
@@ -494,6 +494,30 @@ Re-set only the headline words "NEXT" and "RISE" in image 1 to match the heavy s
 Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.
 ```
 
+<a id="nb3-0079"></a>
+
+### 联网检索日期地点的 21:9 极简活动排版传单
+
+<img src="images/nb3-0079-1.webp" width="420" alt="联网检索日期地点的 21:9 极简活动排版传单">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#search-grounded-flyer) 来自 Google Cloud Blog
+
+```text
+Generate a typographic flyer for Google Cloud Next 2027. Include only the event title, dates, and location, without any additional text, logos, or graphics, rendered in clean white Google Sans text centered against a solid plain black background.
+```
+
+<a id="nb3-0082"></a>
+
+### 按视觉规范生成可编辑分层 SVG 杂志封面
+
+<img src="images/nb3-0082-1.webp" width="420" alt="按视觉规范生成可编辑分层 SVG 杂志封面">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-svg) 来自 Google Cloud Blog · 📎 需要上传参考图
+
+```text
+Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.
+```
+
 ## 摄影与人像
 
 <a id="nb3-0058"></a>
@@ -747,6 +771,38 @@ Composition: Vertical 9:16 portrait, medium close-up framing from the waist up, 
 Overall Aesthetic: Photorealistic, cinematic, natural imperfections, soft contrast, muted earthy tones, premium fashion editorial photography, unposed spontaneous moment, exceptionally realistic details.
 
 No text, no watermark, no artificial beauty filters, no exaggerated facial features.
+```
+
+</details>
+
+<a id="nb3-0077"></a>
+
+### 秋日广场与复古相机的 2×2 生活感胶片拼贴
+
+<img src="images/nb3-0077-1.webp" width="420" alt="秋日广场与复古相机的 2×2 生活感胶片拼贴">
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788/status/2133112096258969689) 来自 X · ❤️ 34 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+A 2x2 four-panel aesthetic lifestyle photo collage separated by thin crisp white borders, captured with a candid iPhone film-inspired look and natural color grading.
+
+Top-left panel: A full-body rear-view shot of a young woman with long straight dark hair walking down a circular cobblestone city plaza at dusk. She is wearing a loose pastel pink oversized hoodie, wide-leg baggy blue jeans, black leather boots, and a black leather shoulder bag slung over her left shoulder.
+
+In her right hand, she holds a black BMW key fob down at her side. Warm glowing streetlights, trees with autumn foliage, and modern buildings illuminate the evening background.
+
+Top-right panel: A top-down POV shot looking down at feet wearing black leather boots and baggy blue jeans standing on green grass scattered with fallen yellow, orange, and red maple leaves.
+
+Lying on the grass next to the feet are a compact black retro rangefinder camera with its strap and a sleek black leather crossbody bag.
+
+Bottom-left panel: A close-up candid shot from a high angle of the woman sitting cross-legged on green grass in a pastel pink baggy hoodie and wide-leg blue jeans, with black lace-up boots visible.
+
+A black retro rangefinder camera hangs across her lap on a black strap, and her hand—featuring dark manicured nails—holds up clear-framed eyeglasses in the sunlight.
+
+Bottom-right panel: A first-person POV shot looking down at baggy blue jeans, black leather boots, and a black retro camera resting on the lap while sitting on a textured concrete surface.
+
+Her left hand, emerging from the ribbed cuff of the pastel pink hoodie with natural unpainted nails, forms a half-heart hand gesture in the center of the frame.
 ```
 
 </details>
@@ -1804,6 +1860,30 @@ Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D 
 Decompose the layers in this image.
 ```
 
+<a id="nb3-0081"></a>
+
+### 二值遮罩局部编辑：为黑色手提包添加拼色皮革条纹
+
+<img src="images/nb3-0081-1.webp" width="420" alt="二值遮罩局部编辑：为黑色手提包添加拼色皮革条纹">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-editing) 来自 Google Cloud Blog · 📎 需要上传参考图
+
+```text
+Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.
+```
+
+<a id="nb3-0084"></a>
+
+### 杂乱车库局部改造为模块化挂板收纳墙
+
+<img src="images/nb3-0084-1.webp" width="420" alt="杂乱车库局部改造为模块化挂板收纳墙">
+
+作者 [Google Search Team](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#garage-organization) 来自 Google Blog · 📎 需要上传参考图
+
+```text
+redesign this wall with a modular slat wall storage system holding 2 road bikes, 3 clear storage bins on the top shelf and a workbench
+```
+
 ## 透明 PNG 与抠图
 
 <a id="nb3-0025"></a>
@@ -1885,6 +1965,18 @@ Extract each apparel item from this candid street-style shot onto a transparent 
 
 ```text
 Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading "99.99% UPTIME" and "GLOBAL CLOUD", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.
+```
+
+<a id="nb3-0078"></a>
+
+### 透明背景火箭发射模切贴纸
+
+<img src="images/nb3-0078-1.webp" width="420" alt="透明背景火箭发射模切贴纸">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#transparent-sticker) 来自 Google Cloud Blog
+
+```text
+A die-cut sticker of a rocket launching
 ```
 
 ## 信息图与知识类
@@ -2048,6 +2140,30 @@ Search for typical fermentation, roasting, conching, and tempering times and tem
 
 ```text
 一张中国古风插画教科书页面，标题为《蜀道难》，李白诗全文完整呈现，配有注释和学习提示框，右侧有诗人举杯对月的水墨插图，柔和纸张质感，清晰排版，无错字
+```
+
+<a id="nb3-0080"></a>
+
+### 从视频中提取搜索词生成浅蓝白信息图
+
+<img src="images/nb3-0080-1.webp" width="420" alt="从视频中提取搜索词生成浅蓝白信息图">
+
+作者 [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#video-to-infographic) 来自 Google Cloud Blog · 📎 需要上传参考图
+
+```text
+Generate a graphic of all the search queries in this video. Use a light blue and white color theme.
+```
+
+<a id="nb3-0083"></a>
+
+### 音乐厅木质弧形吊顶声学反射写实剖面图
+
+<img src="images/nb3-0083-1.webp" width="420" alt="音乐厅木质弧形吊顶声学反射写实剖面图">
+
+作者 [Google Search Team](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#concert-hall) 来自 Google Blog
+
+```text
+I was at a concert last night and was seated at the very top back row of the balcony but I could hear the violin perfectly. how do curved wooden ceilings bounce sound that far back? create a photorealistic image to help me understand how this works
 ```
 
 ## 角色与一致性
