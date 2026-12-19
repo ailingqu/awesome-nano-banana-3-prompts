@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--17-blue) ![Prompts](https://img.shields.io/badge/prompts-82-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--19-blue) ![Prompts](https://img.shields.io/badge/prompts-87-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**82 prompts** · 8 categories · last update **2026-12-17**
+**87 prompts** · 8 categories · last update **2026-12-19**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,14 +20,14 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (13)
-- [Photography & Portraits](#photography--portraits) (21)
+- [Posters & Typography](#posters--typography) (16)
+- [Photography & Portraits](#photography--portraits) (22)
 - [Illustration & 3D](#illustration--3d) (15)
 - [Products & Brand](#products--brand) (7)
 - [Layers & Object Editing](#layers--object-editing) (8)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (5)
 - [Infographics & Knowledge](#infographics--knowledge) (9)
-- [Characters & Consistency](#characters--consistency) (4)
+- [Characters & Consistency](#characters--consistency) (5)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -82,6 +82,28 @@ by [@fofrAI](https://x.com/fofrAI/status/2130366047903740068) on X · ❤️ 257
 ```text
 generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano Banana 3 on the London Underground at King's Cross. Use a photo of a bunch of 3 bananas in the ad. No embellishments, but make it a compelling ad.
 ```
+
+<a id="nb3-0085"></a>
+
+### Three conceptual editorial posters: burning newspaper, torn-paper 2027 & couture dress
+
+<img src="images/nb3-0085-1.webp" width="300" alt="Three conceptual editorial posters: burning newspaper, torn-paper 2027 & couture dress"> <img src="images/nb3-0085-2.webp" width="300" alt="Three conceptual editorial posters: burning newspaper, torn-paper 2027 & couture dress">
+
+by [@Maercihh](https://x.com/Maercihh/status/2131008548499009836) on X · ❤️ 85 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+A vertical conceptual editorial photograph on a solid warm terracotta-peach studio backdrop with soft natural shadows. A person with curly dark hair wearing a textured cream knit sweater, dark charcoal relaxed trousers, and white sneakers sits on a rustic wooden barstool, holding open a large broadsheet newspaper with bold headlines in front of their face. The right edge of the newspaper is burning with delicate flames and curling smoke, disintegrating into floating paper scraps and ash particles drifting into the air on the right. Clean modern sans-serif typography integrated into the negative space: "Embrace the UNSEEN" on the left and "Release the KNOWN" on the right, with a subtle small star emblem in the bottom right corner. Crisp studio lighting, hyper-detailed textures, minimalist composition, 9:16 aspect ratio.
+
+2. Torn-Paper & Miniature Adventurer (Like Image 2)
+Prompt: A vertical graphic design poster featuring a diagonal torn-paper split between a deep forest-green textured cardstock upper-left section and a warm cream-beige textured paper lower-right section, casting a soft realistic drop shadow along the rough fibrous torn edge. Bold geometric sans-serif numbers "2027" span across the center, colored cream over the green paper and forest green where the "7" crosses onto the cream paper. A tiny realistic miniature rock climber wearing a bright orange jacket, orange helmet, harness, and carabiners climbs up along the jagged torn paper edge using a climbing rope. In the lower-right cream area, clean editorial text reads: "2027 is built on quiet effort. Show up when energy is low and keep moving forward." with key phrases highlighted in warm burnt orange, plus a subtle small four-point star mark in the bottom-right corner. Tactile paper grain, studio lighting, 9:16 aspect ratio.
+
+3. Surreal Fashion & Miniature Tailor (Like Image 3)
+Prompt: A studio conceptual fashion photograph on a warm sand-beige seamless background with soft directional lighting and subtle ground shadows. A couture gown on a tailoring dress form is constructed from layered newspaper sheets and headlines on the upper bodice and cascading skirt, transforming seamlessly near the hem and train into flowing deep crimson and emerald-green pleated silk fabric accented with autumn leaves, botanical stems, and trailing red thread. A tiny realistic miniature tailor standing on a small wooden step stool stitches and adjusts the emerald fabric with fine needles, beside a miniature vintage brass sewing box, wooden spools, and curled paper strips on the floor. Editorial sans-serif typography on the left reads: "Wear Your True Colors." in charcoal and crimson, followed by smaller body copy: "Fast fashion fades into paper waste. True style is crafted to endure. Invest in what lasts." Subtle star mark in the bottom-right corner, ultra-detailed fabric and paper textures, 3:4 aspect ratio.
+```
+
+</details>
 
 <a id="nb3-0005"></a>
 
@@ -185,6 +207,102 @@ STRICT RULES
 Do not use Tokyo-specific elements in other destinations. Never invent landmarks, distort recognizable architecture or combine geographically incompatible streets. No illustrations, paintings, 3D rendering, collage panels, floating landmarks, excessive distressing, decorative borders, logos or watermarks.
 
 Ensure all typography, local-language text and requested lettering are correctly spelled and accurately rendered.
+```
+
+</details>
+
+<a id="nb3-0087"></a>
+
+### Overhead burgundy Arabic Jumu'ah editorial typography poster
+
+<img src="images/nb3-0087-1.webp" width="420" alt="Overhead burgundy Arabic Jumu'ah editorial typography poster">
+
+by [@Faeiz4Ai](https://x.com/Faeiz4Ai/status/2131327998057947557) on X · ❤️ 25 likes (when collected) · 📎 Needs an input image
+
+<details><summary>Prompt</summary>
+
+```text
+Create a premium, ultra-realistic Islamic Friday (Jumu'ah) inspirational poster in a vertical 3:4 composition, using the uploaded image as the absolute visual reference.
+
+ABSOLUTE COMPOSITION LOCK: Reproduce the reference layout, visual hierarchy, spatial arrangement, proportions, and overall atmosphere with high accuracy.
+
+BACKGROUND & ATMOSPHERE:
+A deep burgundy and dark maroon interior-inspired background, with subtle textured surfaces, dramatic cinematic shadows, and a warm directional beam of sunlight entering diagonally from the upper left. Rich, elegant, spiritual, contemplative atmosphere.
+
+CENTRAL SUBJECT:
+A single Muslim man seen from directly above, sitting in a peaceful prayer posture on an ornate traditional Persian-style prayer rug. He wears simple white traditional clothing. Position the prayer rug vertically in the exact center, featuring intricate red, burgundy, cream, and dark geometric floral patterns. A long, sharply defined natural shadow extends diagonally toward the lower right.
+
+TYPOGRAPHIC COMPOSITION:
+Create a sophisticated Arabic editorial infographic layout, featuring perfectly readable, correctly spelled Arabic typography.
+
+- Upper right: A small white Arabic salutation: "اللهم صل وسلم على محمد".
+- Upper left: Small white Arabic text: "تقبل الله منا ومنكم صالح الأعمال".
+- Upper center: Large, bold, elegant golden Arabic headline arranged across two lines: "جمعة طيبة".
+- Middle left: A golden subheading "صلاة الجمعة", followed by white explanatory Arabic text.
+- Middle right: A golden subheading "يوم الجمعة", followed by white explanatory Arabic text.
+- Bottom center: A golden bold heading "فاحرص على التبكير", followed by centered white Arabic supporting text.
+
+GRAPHIC DETAILS:
+Minimal decorative golden diamond ornaments and tiny geometric separators distributed symmetrically around the text sections. Clean spacing, precise alignment, refined editorial typography, and balanced negative space.
+
+COLOR PALETTE:
+Deep burgundy, dark wine red, warm antique gold, ivory white, and subtle amber highlights.
+
+LIGHTING & RENDERING:
+Photorealistic overhead photography, dramatic chiaroscuro lighting, realistic fabric textures, detailed rug fibers, natural sunlight, deep shadows, premium cinematic color grading.
+
+QUALITY CONTROL:
+Preserve the reference's visual hierarchy and layout. Arabic text must be correctly written, connected, right-to-left, and highly legible. No distorted letters, random symbols, additional text, logos, watermarks, or unnecessary graphic elements. Ultra-high resolution, premium professional Islamic editorial poster.
+```
+
+</details>
+
+<a id="nb3-0088"></a>
+
+### Hijazi wooden Rawashin window & roses Arabic calligraphy poster
+
+<img src="images/nb3-0088-1.webp" width="420" alt="Hijazi wooden Rawashin window & roses Arabic calligraphy poster">
+
+by [@Faeiz4Ai](https://x.com/Faeiz4Ai/status/2131394079225184671) on X · ❤️ 21 likes (when collected) · 📎 Needs an input image
+
+<details><summary>Prompt</summary>
+
+```text
+Create a premium Islamic architectural poster inspired by authentic Hijazi heritage, vertical 9:16.
+
+ARCHITECTURE: A traditional Hijazi wooden Rawashin window, featuring intricate geometric carvings, decorative glass panels, open wooden shutters, and a projecting balcony. Decorate it with abundant cascading deep-red roses and lush climbing green vines naturally wrapping around the balcony and climbing along the window sides, without hiding the wooden details.
+
+COMPOSITION: Center the Rawashin on a smooth warm ivory-beige plaster wall, with symmetrical front-facing perspective and generous space for typography.
+
+LIGHTING: Warm golden sunlight from the upper left, creating realistic diagonal shadows across the wall.
+
+TEXT LAYOUT:
+Top: 1448 هـ on the left and 2026 م on the right.
+
+Title: «سورة الكهف» inside an elegant Islamic ornamental frame.
+
+Display the first four Quranic verses accurately:
+
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+
+﴿الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَل لَّهُ عِوَجًا ۜ ۝١ قَيِّمًا لِّيُنذِرَ بَأْسًا شَدِيدًا مِّن لَّدُنْهُ وَيُبَشِّرَ الْمُؤْمِنِينَ الَّذِينَ يَعْمَلُونَ الصَّالِحَاتِ أَنَّ لَهُمْ أَجْرًا حَسَنًا ۝٢ مَّاكِثِينَ فِيهِ أَبَدًا ۝٣ وَيُنذِرَ الَّذِينَ قَالُوا اتَّخَذَ اللَّهُ وَلَدًا ۝٤﴾
+
+HADITH AT THE BOTTOM:
+
+قال رسول الله ﷺ:
+
+«مَنْ قَرَأَ سُورَةَ الْكَهْفِ فِي يَوْمِ الْجُمُعَةِ أَضَاءَ لَهُ مِنَ النُّورِ مَا بَيْنَ الْجُمُعَتَيْنِ»
+
+English translation:
+"Whoever recites Surah Al-Kahf on Friday will be illuminated with light between this Friday and the next."
+
+Source: رواه الحاكم وصححه الألباني.
+
+Add subtle traditional navigation symbols along the side margins and elegant Arabic typography.
+
+STYLE & QUALITY: Luxury Islamic editorial design, authentic Hijazi heritage, warm beige palette, antique dark-brown wood, red roses, green climbing foliage, photorealistic architectural details, natural shadows, refined calligraphy, premium print quality.
+
+IMPORTANT: Preserve the reference image's layout, proportions, and visual hierarchy. Ensure all Arabic religious texts are accurately reproduced, fully readable, and free from errors. No logos or watermarks.
 ```
 
 </details>
@@ -590,6 +708,22 @@ THE HAND: Polished steel tweezers enter from the upper right, held by a watchmak
 THE OPTICS: One water droplet sits on a curved sapphire crystal at the lower left. Through it the whole city appears upside-down and shrunk, as real refraction would show it. A faint smudged fingerprint on the crystal catches the lamp light.
 
 SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre ticks, numbered 0, 10, 20, 30, 40, showing that the whole city is under 4 cm wide. Warm 2700K lamp light comes from the left and cool blue window light from the right, so every polished surface carries one warm and one cool highlight. Dust motes float in the beam. Brass, blued steel, ruby and enamel. Hyper-detailed micro textures, 4:5.
+```
+
+</details>
+
+<a id="nb3-0086"></a>
+
+### Minimalist luxury tennis editorial with oversized racket and bold PASSION backdrop
+
+<img src="images/nb3-0086-1.webp" width="420" alt="Minimalist luxury tennis editorial with oversized racket and bold PASSION backdrop">
+
+by [@AIwithkhan](https://x.com/AIwithkhan/status/2130676690930262091) on X · ❤️ 79 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+A clean high-fashion sports editorial featuring a confident female tennis athlete in an all-white luxury tennis outfit posing with an oversized tennis racket that towers above her like a modern art sculpture. She rests one foot casually on the racket while striking a powerful fashion pose against a seamless white studio backdrop. Behind her, giant bold black typography reading "PASSION" spans the entire background, creating a striking graphic composition. Glossy reflective floor with scattered tennis balls, minimalist luxury aesthetic, cinematic softbox lighting, ultra-sharp details, premium athletic campaign, Vogue-style editorial photography, balanced composition, high contrast, photorealistic
 ```
 
 </details>
@@ -2247,6 +2381,28 @@ Composition: Exactly five horizontal cinematic frames stacked vertically, each o
 Overall Mood: Nostalgic, melancholic, intimate, youthful, and poetic. A quiet coming-of-age film still captured during the last moments of daylight.
 
 Ultra-photorealistic, cinematic color grading, natural imperfections, realistic photography, 9:16 vertical aspect ratio, high detail.
+```
+
+</details>
+
+<a id="nb3-0089"></a>
+
+### Full character reference sheet: 4 turnaround views, expressions & outfit detail
+
+<img src="images/nb3-0089-1.webp" width="300" alt="Full character reference sheet: 4 turnaround views, expressions & outfit detail"> <img src="images/nb3-0089-2.webp" width="300" alt="Full character reference sheet: 4 turnaround views, expressions & outfit detail">
+
+by [@tisch_eins](https://x.com/tisch_eins/status/2133800677440999572) on X · ❤️ 21 likes (when collected) · 📎 Needs an input image
+
+<details><summary>Prompt</summary>
+
+```text
+Create a character reference sheet of the exact character from the attached reference image. The character in the reference image must stay 100% unchanged. Keep the face, hairstyle, body proportions, skin tone, clothing, colors, materials and small details identical to the reference. Do not redesign anything.
+
+Layout on one wide image (16:9), plain neutral light-gray background, even soft studio lighting, no shadows on the background, no text, no labels, no logos, no watermark:
+- Top row, left to right: full-body front view, full-body three-quarter view, full-body side view, full-body back view. Same height, same standing pose (relaxed A-pose), same scale, evenly spaced.
+- Bottom row, left to right: close-up of the face from the front, close-up of the face in profile, three face expressions (neutral, smiling, surprised), and one detail close-up of the most distinctive clothing or accessory.
+
+Consistency is the priority: every view must clearly show the same person with the same outfit and the same proportions. Style and rendering identical to the reference image. Sharp, clean, high detail.
 ```
 
 </details>
