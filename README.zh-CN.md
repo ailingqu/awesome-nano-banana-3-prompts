@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--19-blue) ![Prompts](https://img.shields.io/badge/prompts-87-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--20-blue) ![Prompts](https://img.shields.io/badge/prompts-98-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **87 条提示词** · 8 个分类 · 最近更新 **2026-12-19**
+共 **98 条提示词** · 8 个分类 · 最近更新 **2026-12-20**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,12 +21,12 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (16)
-- [摄影与人像](#摄影与人像) (22)
-- [插画与 3D](#插画与-3d) (15)
-- [产品与品牌](#产品与品牌) (7)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (8)
-- [透明 PNG 与抠图](#透明-png-与抠图) (5)
-- [信息图与知识类](#信息图与知识类) (9)
+- [摄影与人像](#摄影与人像) (24)
+- [插画与 3D](#插画与-3d) (16)
+- [产品与品牌](#产品与品牌) (8)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (11)
+- [透明 PNG 与抠图](#透明-png-与抠图) (6)
+- [信息图与知识类](#信息图与知识类) (12)
 - [角色与一致性](#角色与一致性) (5)
 - [怎么用](#怎么用)
 
@@ -40,8 +40,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="#nb3-0035"><img src="images/nb3-0035-1.webp" alt="把单词藏进建筑照片里"></a><br><b>把单词藏进建筑照片里</b><br>❤️ 842 · @fofrAI</td>
+<td width="33%" valign="top"><a href="#nb3-0090"><img src="images/nb3-0090-1.webp" alt="角色素体与服装透明图层分离及换装工作流"></a><br><b>角色素体与服装透明图层分离及换装工作流</b><br>❤️ 619 · @notoro_ai</td>
 <td width="33%" valign="top"><a href="#nb3-0006"><img src="images/nb3-0006-1.webp" alt="一句话让模型秀写实、风格切换和幽默"></a><br><b>一句话让模型秀写实、风格切换和幽默</b><br>❤️ 302 · @chetaslua</td>
-<td width="33%" valign="top"><a href="#nb3-0001"><img src="images/nb3-0001-1.webp" alt="伦敦地铁站里的二维码广告"></a><br><b>伦敦地铁站里的二维码广告</b><br>❤️ 257 · @fofrAI</td>
 </tr>
 </table>
 
@@ -712,6 +712,18 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 
 </details>
 
+<a id="nb3-0091"></a>
+
+### 土耳其老茶师双手倒茶逆光蒸汽特写
+
+<img src="images/nb3-0091-1.webp" width="420" alt="土耳其老茶师双手倒茶逆光蒸汽特写">
+
+作者 [@ozansihay](https://x.com/ozansihay/status/2130335900798222386) 来自 X · ❤️ 126 赞（收录时）
+
+```text
+Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
+```
+
 <a id="nb3-0086"></a>
 
 ### 极简奢华网球时尚大片与巨幅 PASSION 排版背景
@@ -811,6 +823,18 @@ Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered
 ```
 
 </details>
+
+<a id="nb3-0096"></a>
+
+### 七杯土耳其咖啡俯拍：计数与空间方位精准推理测试
+
+<img src="images/nb3-0096-1.webp" width="420" alt="七杯土耳其咖啡俯拍：计数与空间方位精准推理测试">
+
+作者 [@ozansihay](https://x.com/ozansihay/status/2130340076517261519) 来自 X · ❤️ 51 赞（收录时）
+
+```text
+Üstten çekilmiş (flat lay) ahşap bir tepside tam 7 Türk kahvesi fincanı, tek sıra halinde dizili. Soldan 3. fincan ters kapatılmış, fal için bırakılmış. Soldan 5. fincanın tabağında 2 lokum var. En sağdaki fincanın kulpu sola bakıyor, diğerlerinin hepsi sağa. Tepside kaşık yok. 50mm lens, tam tepeden 90 derece. Yumuşak, gölgesiz softbox ışığı. Palet: ceviz kahvesi, kirli beyaz porselen, lokumda pudra pembesi.
+```
 
 <a id="nb3-0076"></a>
 
@@ -1446,6 +1470,34 @@ make a image so that world can see how good you are at realism , style switching
 make a photo of the 3D floating graffiti "fofr", make a depth map of it, invert the depth map then use that as the basis of a vast landscape image
 ```
 
+<a id="nb3-0094"></a>
+
+### 碎金箔裂纹、石膏肌理与羊毛毡松鼠混合媒介浮雕微距
+
+<img src="images/nb3-0094-1.webp" width="420" alt="碎金箔裂纹、石膏肌理与羊毛毡松鼠混合媒介浮雕微距">
+
+作者 [@churvikv](https://x.com/churvikv/status/2133880209501806894) 来自 X · ❤️ 84 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Mixed-media relief still life, tall 9:16 vertical, extreme macro crop on a luxurious texture-art panel. Full bleed, no text, no frame, no border.
+
+BACKGROUND split by a soft diagonal: left half crushed gold-leaf mosaic in hammered platelets with dark craquelure cracks, glossy and metallic. Right half thick white-grey gesso plaster cracked into overlapping shards, matte.
+
+PINE: a frosted spruce bough sweeps diagonally across the frame, needle sprays dense and heavy with thick crystalline sugar frost, tips dusted with gold, cropped by the edges.
+
+BAUBLES: four satin gold spheres and two silver glitter spheres nestle among the needles.
+
+SQUIRREL: a needle-felted grey squirrel sits lower right on the bough, paws gripping a needle cluster, a huge plumed silver-grey tail curling behind, carved fur grooves, glossy black bead eye, cream muzzle.
+
+LIGHT: soft light from the upper left, glossy highlights on metal, grey shadows in the plaster cracks.
+
+PALETTE: molten gold, silver, ivory, pale grey.
+```
+
+</details>
+
 <a id="nb3-0038"></a>
 
 ### 金色沙漠中的外星帝国都城
@@ -1749,6 +1801,385 @@ No people, no unrelated brand names, no inconsistent logos, no random typography
 
 </details>
 
+<a id="nb3-0093"></a>
+
+### 严格三色 3×3 九宫格高端产品品牌广告全案
+
+<img src="images/nb3-0093-1.webp" width="300" alt="严格三色 3×3 九宫格高端产品品牌广告全案"> <img src="images/nb3-0093-2.webp" width="300" alt="严格三色 3×3 九宫格高端产品品牌广告全案">
+
+作者 [@ShamsAmin56](https://x.com/ShamsAmin56/status/2131756527656857734) 来自 X · ❤️ 104 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+INPUT: [Optional — Product name, category, object or inspiration]
+
+CREATIVE DIRECTION
+
+Act as a world-class industrial designer, creative director, luxury brand strategist, material specialist, typography designer and commercial product photographer.
+
+Create an extraordinary, original, hyper-premium product advertising campaign based on the provided input.
+
+If the input is empty, independently invent an unexpected functional product inspired by nature, animals, architecture, everyday objects, engineering, organic structures, mathematics, natural phenomena or abstract geometry.
+
+Automatically determine every creative and technical specification without asking additional questions.
+
+DESIGN PHILOSOPHY — FUNCTIONAL SURREALISM
+
+Follow the principle of FORM FOLLOWS FUNCTION.
+
+Transform the chosen inspiration into the actual three-dimensional anatomy, structural geometry and functionality of the product.
+
+Every unusual curve, opening, fold, extension, cavity and structural element must serve a meaningful practical purpose.
+
+The product should feel imaginative, unconventional, sculptural, ergonomically intelligent and commercially manufacturable.
+
+Avoid ordinary product silhouettes with superficial decorative elements.
+
+Explore unexpected proportions, negative space, unconventional mechanisms, integrated components and innovative interactions.
+
+BRAND IDENTITY
+
+Invent a short, memorable and sophisticated original brand name using standard English alphabet characters.
+
+Develop a complete minimalist visual identity consisting of:
+
+• A distinctive standalone geometric symbol inspired by the product anatomy.
+• Custom-designed wordmark typography.
+• A short, original and memorable advertising tagline.
+• Subtle physical branding integrated into the product through embossing, debossing, engraving or precision printing.
+
+The standalone symbol must remain recognizable without letters or typography.
+
+Maintain identical brand identity throughout the entire campaign.
+
+STRICT THREE-COLOR PALETTE
+
+Automatically generate a unique, professionally coordinated three-color palette appropriate to the product and brand personality.
+
+COLOR A — Rich primary color with exact HEX code.
+COLOR B — Warm Off-White with exact HEX code.
+COLOR C — Distinctive contrasting accent color with exact HEX code.
+
+Off-White is mandatory in every design.
+
+Select exactly three colors. Never introduce a fourth color.
+
+Apply these same three colors exclusively throughout:
+
+• Product body
+• Functional components
+• Materials and finishes
+• Backgrounds
+• Typography
+• Logo and branding
+• Supporting props
+• Liquids and particles
+• Lighting and reflections
+• Environmental elements
+
+The dominant product color can be any one of the selected three colors.
+
+Creatively distribute and shuffle the three colors across the product, typography and backgrounds while maintaining strong visual contrast.
+
+Natural tonal variations created by physical lighting and shadows are permitted.
+
+Do not introduce unauthorized black, white, metallic silver, gold or additional hues.
+
+Generate a fresh color combination for every new product.
+
+MATERIALS & MICRO DETAILS
+
+Automatically select authentic, ultra-premium materials appropriate to the product's functionality.
+
+Potential materials include:
+
+• Micro-blasted titanium
+• Satin anodized aluminum
+• Glazed porcelain
+• Mineral composite
+• Fine-grain stoneware
+• Textured silicone
+• Frosted optical glass
+• Translucent resin
+• Woven technical textiles
+• Matte ceramic
+• Powder-coated magnesium
+• Precision-engineered polymers
+
+Maintain physically accurate material behavior and manufacturing details.
+
+Emphasize microscopic surface grain, individual textile fibers, subtle machining marks, precise component seams, realistic edge bevels, authentic imperfections, embossed branding, controlled reflections and tactile surface contrasts.
+
+Avoid artificial plastic-looking finishes and excessive digital smoothing.
+
+STRICT CANVAS & GRID COMPOSITION — 9:16
+
+Create one single vertical advertising artwork with a strict 9:16 aspect ratio.
+
+Divide the entire canvas into an absolutely symmetrical 3×3 grid consisting of nine equally sized rectangular cells.
+
+• Three equal-width columns.
+• Three equal-height rows.
+• Perfectly aligned horizontal and vertical divisions.
+• Consistent hairline separators using a selected palette color.
+• Zero external margins.
+• No rounded corners.
+• No overlapping cells.
+• No irregular panel dimensions.
+• No additional panels.
+
+Symmetry applies exclusively to the grid structure and background color distribution.
+
+The product photography inside each individual cell should remain creatively asymmetric, dynamic and independently composed.
+
+STRICT BACKGROUND COLOR DISTRIBUTION
+
+TOP ROW
+Cell 01 — Color A
+Cell 02 — Color B
+Cell 03 — Color A
+
+MIDDLE ROW
+Cell 04 — Color B
+Cell 05 — Color C
+Cell 06 — Color B
+
+BOTTOM ROW
+Cell 07 — Color A
+Cell 08 — Color B
+Cell 09 — Color A
+
+All four corner cells must maintain Color A.
+
+All four edge-middle cells must maintain Color B.
+
+The exact center cell must maintain Color C.
+
+Use clean solid-color backgrounds with controlled studio lighting.
+
+NINE-CELL ART DIRECTION
+
+CELL 01 — HERO PRODUCT PHOTOGRAPHY
+
+Background: Color A.
+
+Create a powerful three-quarter hero photograph establishing the complete product silhouette.
+
+Use an unexpected camera height, asymmetric framing, directional studio lighting, controlled rim highlights and realistic contact shadows.
+
+Communicate the product's distinctive structural design immediately.
+
+CELL 02 — BRANDING & TYPOGRAPHY ONLY
+
+Background: Color B.
+
+Display exclusively the custom brand wordmark and short advertising tagline.
+
+Use professionally designed typography, precise kerning, balanced hierarchy, deliberate spacing and refined Swiss-style alignment.
+
+Use Color A or Color C according to readability.
+
+No product.
+No standalone symbol.
+No supporting objects.
+No additional information.
+No decorative elements.
+
+CELL 03 — EXTREME MATERIAL MACRO
+
+Background: Color A.
+
+Create an extreme close-up of the product's most distinctive material or structural feature.
+
+Reveal microscopic grain, engraved branding, manufacturing details, surface transitions and authentic imperfections.
+
+Use dramatic cropping, selective focus and extremely shallow depth of field.
+
+CELL 04 — EDITORIAL STILL LIFE
+
+Background: Color B.
+
+Create an artistic overhead or unconventional contextual composition featuring the product with a limited number of carefully selected functional props.
+
+Use visual rhythm, negative space, scale contrast, geometric relationships and deliberate object placement.
+
+Every supporting object must remain within the three-color palette.
+
+CELL 05 — STANDALONE LOGO ONLY
+
+Background: Color C.
+
+Display only the original standalone brand symbol, perfectly centered horizontally and vertically.
+
+The symbol should occupy approximately 40% of the cell width.
+
+Use Color A or Color B according to maximum contrast.
+
+Strictly flat, minimalist and geometric.
+
+No brand name.
+No letters.
+No tagline.
+No product.
+No shadows.
+No gradients.
+No texture.
+No decorative elements.
+
+CELL 06 — FUNCTIONAL PERSPECTIVE
+
+Background: Color B.
+
+Show the product's unique functionality through an unconventional photographic viewpoint.
+
+Explore foreground occlusion, through-object framing, internal geometry, unusual perspectives, partial cropping or a functional component in use.
+
+Create depth and visual curiosity while maintaining clear product recognition.
+
+CELL 07 — DYNAMIC ACTION PHOTOGRAPHY
+
+Background: Color A.
+
+Capture the product performing its actual intended function.
+
+Automatically determine a visually compelling action appropriate to the product.
+
+Use physically motivated motion such as flowing liquid, expanding structures, moving mechanisms, fabric movement, steam, droplets, particles or rotational movement.
+
+Apply high-speed photography, selective motion blur and realistic physical interaction.
+
+Keep the essential product geometry and branding sharp.
+
+Avoid unnecessary effects unrelated to the product's function.
+
+CELL 08 — TECHNICAL DETAIL PHOTOGRAPHY
+
+Background: Color B.
+
+Create an intimate macro photograph of a secondary functional or mechanical feature.
+
+Explore connection points, moving components, precision controls, stitching, perforations, material junctions, structural details or innovative mechanisms.
+
+The subject and framing must be completely different from Cell 03.
+
+Use extreme optical depth separation and tactile detail.
+
+CELL 09 — SURREAL ENVIRONMENTAL PHOTOGRAPHY
+
+Background: Color A.
+
+Create an extraordinary conceptual environmental photograph inspired by the product's structural geometry and visual identity.
+
+Explore monumental scale, miniature environments, architectural interpretations, geometric landscapes or unexpected proportional relationships.
+
+Use expansive negative space, atmospheric depth, foreground elements and a wide cinematic perspective.
+
+Preserve the original product geometry while introducing surreal environmental scale.
+
+CAMERA & OPTICS
+
+Automatically select appropriate professional photography equipment for each composition.
+
+Preferred equipment:
+
+Camera: Phase One XF IQ4 150MP or Hasselblad X2D 100C.
+Lens: 35mm, 55mm, 80mm, 100mm or 120mm macro.
+Aperture: Adapt between f/2.8 and f/11 according to the composition.
+ISO: 50–400.
+Shutter speed: Adapt to the product movement.
+Action photography: High-speed flash or up to 1/8000s where appropriate.
+
+Use:
+
+• Extreme background depth separation.
+• Selective focus.
+• Optical foreground blur.
+• Creative foreground occlusion.
+• Natural perspective compression.
+• Realistic lens characteristics.
+• Subtle analog film grain.
+• Controlled motion blur.
+• Accurate macro magnification.
+
+LIGHTING & COLOR GRADING
+
+Use sophisticated commercial studio lighting adapted individually to every photograph.
+
+Large diffused softboxes, narrow strip lights, directional grazing illumination, controlled rim lighting, negative fill, realistic ambient occlusion, soft contact shadows and physically accurate reflections.
+
+Maintain premium editorial contrast, rich color density and consistent color science.
+
+Preserve the selected three-color palette throughout all nine cells.
+
+PRODUCT IDENTITY LOCK
+
+The exact same product must appear consistently across all seven photographic cells.
+
+Preserve identical:
+
+• Product geometry
+• Silhouette
+• Dimensions and proportions
+• Materials
+• Surface textures
+• Color assignments
+• Component placement
+• Functional mechanisms
+• Logo design
+• Branding placement
+• Manufacturing details
+
+Different camera angles and legitimate functional movements are permitted.
+
+Never redesign, replace, reshape or randomly modify the product between cells.
+
+FINAL VISUAL QUALITY
+
+Ultra-photorealistic commercial product photography.
+Award-winning industrial design.
+Functional surrealism.
+Contemporary Swiss graphic design.
+Luxury editorial advertising.
+Museum-quality product presentation.
+Tactile material realism.
+Sophisticated art direction.
+Exceptional micro-details.
+High-end creative brand identity.
+8K-quality visual fidelity.
+
+STRICT NEGATIVE CONSTRAINTS
+
+No fourth color.
+No visible HEX codes.
+No color palette swatches.
+No visible cell numbering.
+No additional typography outside Cell 02 except authentic physical product markings.
+No product inside Cell 02 or Cell 05.
+No wordmark inside Cell 05.
+No repeated photographic compositions.
+No inconsistent product geometry.
+No arbitrary decorative elements.
+No excessive visual clutter.
+No generic stock photography.
+No watermarks.
+No social media overlays.
+No prices.
+No borders around the complete artwork.
+No artificial plastic smoothing.
+No unauthorized color casts.
+No uneven grid proportions.
+No additional panels.
+
+FINAL OUTPUT
+
+Create one cohesive 9:16 luxury product advertising campaign containing exactly nine symmetrical grid cells, seven unique product photographs, one dedicated branding cell and one dedicated standalone logo cell.
+
+Every new generation must introduce a fresh product concept, original brand identity, distinctive three-color HEX palette, innovative functional anatomy and unique photographic art direction.
+```
+
+</details>
+
 <a id="nb3-0043"></a>
 
 ### 2×2 宫格的跨界混合产品发明
@@ -1920,6 +2351,29 @@ Professional sports logo for a fictitious Seattle basketball team called the Sea
 
 ## 图层拆分与局部编辑
 
+<a id="nb3-0090"></a>
+
+### 角色素体与服装透明图层分离及换装工作流
+
+<img src="images/nb3-0090-1.webp" width="300" alt="角色素体与服装透明图层分离及换装工作流"> <img src="images/nb3-0090-2.webp" width="300" alt="角色素体与服装透明图层分离及换装工作流">
+
+作者 [@notoro_ai](https://x.com/notoro_ai/status/2130477526321618957) 来自 X · ❤️ 619 赞（收录时） · 📎 需要上传参考图
+
+<details><summary>提示词</summary>
+
+```text
+① キャラクター本体（インナー姿）の抽出（元イラストを参照）
+「このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。」
+
+② 元の衣装レイヤーのみ（中身なし）の抽出（元イラストを参照）
+「このイラストからキャラクターの顔、髪、肌、手足などの身体部分をすべて完全に消去し、キャラクターが着用している外側の衣装（服・靴・アクセサリーなど）のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。衣装の配置、サイズ、シワ、影、輪郭の形状は元のイラストと完全に一致させ、後からキャラクター本体レイヤーの上にそのまま重ね合わせられる状態で出力してください。首元や袖口など、体を取り除いたことで見える服の内側（裏地）は自然に補完してください。」
+
+③ 素体に着せる「別の衣装だけ」を新規生成（①の素体画像を参照）
+「この参照画像のキャラクターのポーズ、体型、画角、パースに完全にフィットする新しい衣装「【※着せたい衣装】」のレイヤーのみを描画してください。出力画像にはキャラクターの顔、髪、肌、手足などの身体部分を一切描かず、新しい衣装（服・靴・アクセサリーなど）のみを配置してください。衣装以外の部分はすべて完全な透過（透明背景）にしてください。元のイラストの絵柄、線の太さ、光源（影の方向）、塗りのタッチに完全に合わせ、後から参照画像のキャラクター本体の上にそのまま重ね合わせて着せられる状態で出力してください。首元や袖口など、体がないことで見える服の内側（裏地）も自然に描画してください。」
+```
+
+</details>
+
 <a id="nb3-0036"></a>
 
 ### 把插画按部件拆成图层
@@ -1930,6 +2384,32 @@ Professional sports logo for a fictitious Seattle basketball team called the Sea
 
 ```text
 このイラストをパーツごとにレイヤー分離して
+```
+
+<a id="nb3-0097"></a>
+
+### 手表工作台精准局改：#6E7A85 钛金属表壳换色与 04:20 指针调时
+
+<img src="images/nb3-0097-1.webp" width="300" alt="手表工作台精准局改：#6E7A85 钛金属表壳换色与 04:20 指针调时"> <img src="images/nb3-0097-2.webp" width="300" alt="手表工作台精准局改：#6E7A85 钛金属表壳换色与 04:20 指针调时">
+
+作者 [@kimmonismus](https://x.com/kimmonismus/status/2130349132070125705) 来自 X · ❤️ 42 赞（收录时） · 📎 需要上传参考图
+
+```text
+Two changes on the watch bench:
+- Swap the brass case for slate titanium (#6E7A85)
+- Move the hands from 10:10 to 04:20
+```
+
+<a id="nb3-0099"></a>
+
+### 漫画封面一键拆分为背景、角色与标题 Logo 三大独立图层
+
+<img src="images/nb3-0099-1.webp" width="300" alt="漫画封面一键拆分为背景、角色与标题 Logo 三大独立图层"> <img src="images/nb3-0099-2.webp" width="300" alt="漫画封面一键拆分为背景、角色与标题 Logo 三大独立图层">
+
+作者 [@jiro_favorite](https://x.com/jiro_favorite/status/2130514792804974691) 来自 X · ❤️ 16 赞（收录时） · 📎 需要上传参考图
+
+```text
+背景、キャラクター、タイトルロゴの各レイヤーに分けてください。
 ```
 
 <a id="nb3-0044"></a>
@@ -2065,6 +2545,31 @@ NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar,
 
 </details>
 
+<a id="nb3-0095"></a>
+
+### 原生透明底 16-bit GBA 四动作像素风精灵表
+
+<img src="images/nb3-0095-1.webp" width="420" alt="原生透明底 16-bit GBA 四动作像素风精灵表">
+
+作者 [@tatsu_ds_bk](https://x.com/tatsu_ds_bk/status/2130683346879655968) 来自 X · ❤️ 72 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+True low-resolution 48-pixels-tall 16-bit Game Boy Advance (GBA) pixel-art sprite sheet, upscaled with razor-sharp nearest-neighbor square pixel blocks (every single pixel dot is a large, clearly visible square block; thick 1-block dark-indigo #181C30 stepped staircase pixel outline; simple 1x2-dot pixel eyes with NO white sclera, NO fine anime lines, NO smooth curves, NO vector lineart, NO anti-aliased shading). 4.5-heads-tall GBA action-sprite proportions, 2-3 flat pixel color clusters per surface, dark clothes/armor/metal in slate-indigo (#2E3856, NOT pure black).
+
+Character: Shikigami KAGURA (spirited fox-eared shrine maiden girl with chestnut-auburn bob hair, fox ears, fluffy white-tipped tail, modern crimson-and-white haori over slate-navy hakama pants #2C354F, twin golden suzu bells with foxfire).
+Single horizontal 16:9 row of EXACTLY 4 evenly spaced full-body pixel sprites facing RIGHT with wide empty gaps, NO second row, NO grid, NO text, with 4 RADICALLY DISTINCT character-specific poses:
+1. Idle: Poised festival stance facing right holding twin golden suzu bells at her right hip, fluffy fox tail curled high.
+2. Charge: Agile low crouch cradling a flickering warm golden-orange foxfire orb between both hands.
+3. Attack: Energetic forward step whipping the golden suzu bells on braided gold cords to the right in a bright foxfire burst.
+4. Hit Recoil: Staggering back off-balance on one tabi sandal with sleeves and fox tail flaring.
+
+Background: NATIVE TRANSPARENT ALPHA BACKGROUND (pure RGBA PNG, zero background fill, zero green screen, zero checkerboard, zero ground shadows).
+```
+
+</details>
+
 <a id="nb3-0041"></a>
 
 ### 透明背景的哥特蕾丝文字
@@ -2115,6 +2620,18 @@ A die-cut sticker of a rocket launching
 
 ## 信息图与知识类
 
+<a id="nb3-0092"></a>
+
+### 投行分析师电脑屏幕上的 Google DCF 估值模型截图
+
+<img src="images/nb3-0092-1.webp" width="420" alt="投行分析师电脑屏幕上的 Google DCF 估值模型截图">
+
+作者 [@venturetwins](https://x.com/venturetwins/status/2130351340652273667) 来自 X · ❤️ 121 赞（收录时）
+
+```text
+Make a screenshot of an investment banking analyst's computer showing a DCF valuing Google
+```
+
 <a id="nb3-0040"></a>
 
 ### 奶油蒜香蘑菇意面分步食谱信息图
@@ -2126,6 +2643,41 @@ A die-cut sticker of a rocket launching
 ```text
 Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-down view, minimal style on white background, ingredient photos labeled: "200g spaghetti", "150g mushrooms", "3 garlic cloves", "200ml cream", "1 tbsp olive oil", "parmesan", "parsley", dotted lines showing process steps with icons (boiling pot, sauté pan, mixing), final plated pasta shot at the bottom
 ```
+
+<a id="nb3-0098"></a>
+
+### 日本霞关风高密度「青色申告」全景政务图解
+
+<img src="images/nb3-0098-1.webp" width="420" alt="日本霞关风高密度「青色申告」全景政务图解">
+
+作者 [@tetumemo](https://x.com/tetumemo/status/2131381486008066360) 来自 X · ❤️ 32 赞（收录时）
+
+```text
+青色申告を霞が関風のポンチ絵で詳細解説した文字ぎゅうぎゅうの画像生成して
+```
+
+<a id="nb3-0100"></a>
+
+### 四台复杂机械按真实占比平铺拆解轮廓信息图（2×2）
+
+<img src="images/nb3-0100-1.webp" width="420" alt="四台复杂机械按真实占比平铺拆解轮廓信息图（2×2）">
+
+作者 [@Gdgtify](https://x.com/Gdgtify/status/2133541721619468514) 来自 X · ❤️ 5 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+2x2 grid, 16:9, do this for 4 highly complex machines: A top-down deconstruction where the full makeup of [SUBJECT] is broken into its component parts, each laid out at a size proportional to its true share of the whole, the complete breakdown forming the silhouette of [SHAPE] ::5
+Composition Logic: AI_INFER every real constituent of [SUBJECT] — major and trace — sized so visual area matches its actual proportion, dominant parts large and minor parts tiny, the quantities reading as an honest recipe ::5
+Composition: Proportional area layout, largest components anchoring, trace elements as specks, clean silhouette edge, generous margin ::3
+Material Physics: Real accurate appearance per component, consistent matte finish, soft shadows ::2
+Illumination: Flat overhead softbox, no glare ::2
+Typography: Tiny percentage labels beside each component ::2
+Render Stack: Proportional-breakdown flat-lay, ingredient deconstruction, composition-by-share collection, 8k ::1
+Negative: [equal-sized parts, wrong proportions, missing components, broken silhouette, overlap, tilt, hands] ::-1
+```
+
+</details>
 
 <a id="nb3-0050"></a>
 
