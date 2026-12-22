@@ -2817,6 +2817,307 @@
         "2x2",
         "machines"
       ]
+    },
+    {
+      "id": "nb3-0101",
+      "title": "Old-world vintage portrait with ceramic teacup and black cat",
+      "title_zh": "古典油画质感红蕾丝礼服与黑猫肖像",
+      "category": "Photography & Portraits",
+      "prompt": "A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0101-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/AIwithkhan/status/2132054810958438754",
+        "author": {
+          "name": "Smiling Khan",
+          "handle": "AIwithkhan",
+          "profile_url": "https://x.com/AIwithkhan"
+        }
+      },
+      "likes": 93,
+      "posted": "2026-12-13",
+      "added": "2026-12-22",
+      "tags": [
+        "portrait",
+        "vintage",
+        "editorial",
+        "cat",
+        "lighting"
+      ]
+    },
+    {
+      "id": "nb3-0102",
+      "title": "European menswear editorial on a spiral marble ramp with 6 hex color codes",
+      "title_zh": "六组十六进制色码控制的螺旋大理石坡道男装大片",
+      "category": "Photography & Portraits",
+      "prompt": "Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxed charcoal-black (#1C1B19) leather zip jacket, white dress shirt, deep burgundy (#591A22) tie, slate-gray (#585C60) pleated trousers, and narrow black sunglasses. His short curly dark mullet-taper reaches eyebrow level in front and the nape in back, with a matte natural finish, moderate crown volume, and loose flyaways. Maintaining a closed neutral mouth and relaxed eyebrows, he looks right in near-profile with a serious, confident demeanor, leaning lightly back-left onto his left hip with his torso angled 30 degrees right and hands tucked casually into his jacket pockets. He rests against an aged, ornate dark antique bronze (#36332D) spiral balustrade with bas-relief scrollwork, winged crests, and a polished marble cap rail sweeping across the lower-right foreground and upper ramp. Curved, satin-gloss veined sage-green marble walls (#4B5647) with cream-gray streaks and a bronze tubular handrail wrap around a matte taupe-gray stone ramp floor, rising into a warm off-white (#CFCAC0) matte plaster dome with a carved cornice frieze and a bright circular oculus window upper-right. Moderately directional natural daylight from the oculus and off-frame left falls from 45 degrees top-left, casting soft-edged charcoal shadows beneath the upper ramp and inside the reliefs while catching specular highlights on the leather, cheekbone, collar, and diagonal floor shafts, softened by ceiling bounce within a moody, desaturated split-complementary palette. Shot as a digital European menswear editorial photograph from a slight low angle on a 35mm lens at f/5.6, 1/125s, and ISO 400, it renders deep depth of field, tack-sharp focus on the subject, crisp textures, subtle grain, lifted matte blacks, and warm highlights, framed in a 3:4 vertical aspect ratio.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0102-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/pictsbyai/status/2134201569642168781",
+        "author": {
+          "name": "Picts by AI",
+          "handle": "pictsbyai",
+          "profile_url": "https://x.com/pictsbyai"
+        }
+      },
+      "likes": 30,
+      "posted": "2026-12-19",
+      "added": "2026-12-22",
+      "tags": [
+        "menswear",
+        "editorial",
+        "hex-colors",
+        "architecture",
+        "portrait"
+      ]
+    },
+    {
+      "id": "nb3-0103",
+      "title": "Cryo-white biomechanical autonomous nanobot drone in a clean lab",
+      "title_zh": "冷白生化机械风纳米无人机洁净实验室 3D 渲染",
+      "category": "Illustration & 3D",
+      "prompt": "A sleek autonomous nanobot drone hovering over a glossy white diagnostic pad. High-key futuristic laboratory and precision assembly aesthetic with bright white, pearlescent white (#F8F6F0), pale silver (#C8D0D8), and cool gray surfaces, glossy white floors and ceiling panels, and soft even overhead lighting with delicate atmospheric depth. Fuses smooth organic-molded nano forms and seamless organic-to-mechanical transitions with subtle H. R. Giger-inspired ribbed vertebrae, segmented tubular conduits, and articulated skeletal-mechanical joints. Includes mirror-polished chrome and brushed steel mechanics, articulated robotic arms, pistons, rods, springs, gears, joints, screws, precision rails, conveyor tracks, and tiny motherboards and microchips integrated into organic contours. Icy electric-blue LED accents glowing from small nodes, lenses, and circuitry; subtle nacreous sheen and fine micro-pores in close-up detail. Crisp specular highlights, clean reflections, wet sheen on curved surfaces, natural depth of field, medium-format optical clarity, photorealistic 3D render, cinematic commercial finish, sharp macro detail. Strictly no gold, no warm colors, no black void, no grunge, and no people or specific objects.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0103-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/RockGrokAI/status/2133940766506463654",
+        "author": {
+          "name": "AI Aimee",
+          "handle": "RockGrokAI",
+          "profile_url": "https://x.com/RockGrokAI"
+        }
+      },
+      "likes": 10,
+      "posted": "2026-12-18",
+      "added": "2026-12-22",
+      "tags": [
+        "3d-render",
+        "sci-fi",
+        "drone",
+        "hex-colors",
+        "biomechanical"
+      ]
+    },
+    {
+      "id": "nb3-0104",
+      "title": "3D animated holiday movie dual-character turnaround reference sheet",
+      "title_zh": "3D 动画圣诞家庭电影双角色三视图设定表",
+      "category": "Characters & Consistency",
+      "prompt": "Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left half: MIA, early 20s, wavy brown hair in a loose bun, forest-green knit sweater, calm warm smile; full body front view, side view and a face close-up. Right half: CLAIRE, her older sister, early 30s, sharp blonde bob, red Christmas sweater with a snowflake pattern, one eyebrow raised in a judgy smirk; full body front view, side view and a face close-up.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0104-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/AdventureGenAI/status/2133573705842201032",
+        "author": {
+          "name": "Adventure AI",
+          "handle": "AdventureGenAI",
+          "profile_url": "https://x.com/AdventureGenAI"
+        }
+      },
+      "likes": 2,
+      "posted": "2026-12-17",
+      "added": "2026-12-22",
+      "tags": [
+        "character-sheet",
+        "3d-animation",
+        "turnaround",
+        "consistency"
+      ]
+    },
+    {
+      "id": "nb3-0105",
+      "title": "16:9 photorealistic casting-portfolio character sheet with 6 expressions",
+      "title_zh": "16:9 试镜级写实角色多视图与六表情设定表",
+      "category": "Characters & Consistency",
+      "prompt": "Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.\nShe has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.\nHer honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.\nHer outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.\nHer personality is energetic, approachable, naturally expressive and slightly playful.\nDesign the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.\nInclude expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.\nAlong the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.\nUse a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.\nMaintain identical facial features, hairstyle, clothing and accessories across every photograph.\nAvoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0105-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/HeyAbhishek/status/2134236169638642157",
+        "author": {
+          "name": "Abhishek",
+          "handle": "HeyAbhishek",
+          "profile_url": "https://x.com/HeyAbhishek"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-19",
+      "added": "2026-12-22",
+      "tags": [
+        "character-sheet",
+        "expressions",
+        "photorealistic",
+        "consistency"
+      ]
+    },
+    {
+      "id": "nb3-0106",
+      "title": "Precision material swap: turn a green frog into translucent amber glass",
+      "title_zh": "局部精准材质替换：枝头绿蛙变半透明琥珀玻璃雕塑",
+      "category": "Layers & Object Editing",
+      "prompt": "Transform only the green frog into a translucent amber glass sculpture. Preserve its exact pose, shape, eyes and position on the branch. Add realistic light refraction through the glass. Keep the branch and blurred woodland background completely unchanged.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0106-1.webp",
+        "images/nb3-0106-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/eyishazyer/status/2131344054864736613",
+        "author": {
+          "name": "Eyisha Zyer",
+          "handle": "eyishazyer",
+          "profile_url": "https://x.com/eyishazyer"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-11",
+      "added": "2026-12-22",
+      "tags": [
+        "object-edit",
+        "material-swap",
+        "glass",
+        "refraction"
+      ]
+    },
+    {
+      "id": "nb3-0107",
+      "title": "Turn a bathtub rubber duck into a transparent brass-gear mechanical toy",
+      "title_zh": "对象精准改图：浴缸小黄鸭变透明黄铜齿轮机械玩具",
+      "category": "Layers & Object Editing",
+      "prompt": "Transform the yellow rubber duck into a transparent mechanical toy. Reveal miniature brass gears, springs, rotating mechanisms and a tiny motor inside its transparent body. Keep its orange beak, blue eyes, original silhouette and position in the water. Add realistic reflections and refraction through its transparent shell. Leave the bathtub, water, faucet and surrounding environment unchanged.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0107-1.webp",
+        "images/nb3-0107-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/eyishazyer/status/2131344077056626722",
+        "author": {
+          "name": "Eyisha Zyer",
+          "handle": "eyishazyer",
+          "profile_url": "https://x.com/eyishazyer"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-11",
+      "added": "2026-12-22",
+      "tags": [
+        "object-edit",
+        "transparent",
+        "mechanical",
+        "gears"
+      ]
+    },
+    {
+      "id": "nb3-0108",
+      "title": "In-photo vinyl sleeve redesign with dual hex colors and bold condensed title",
+      "title_zh": "实景照片内精准重排黑胶唱片封套配色与字体",
+      "category": "Posters & Typography",
+      "prompt": "Redesign only the vinyl record sleeve in this photograph. Replace the existing black background with dusty pink #D8A7B1 and the white geometric graphics with dark burgundy #541E32. Add the title 'LOST IN TIME' in bold condensed sans-serif typography across the top. Preserve the central circular opening, visible vinyl record, hand, fingernails, wall and original photographic perspective.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0108-1.webp",
+        "images/nb3-0108-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/eyishazyer/status/2131344072560509064",
+        "author": {
+          "name": "Eyisha Zyer",
+          "handle": "eyishazyer",
+          "profile_url": "https://x.com/eyishazyer"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-11",
+      "added": "2026-12-22",
+      "tags": [
+        "typography",
+        "hex-colors",
+        "object-edit",
+        "vinyl",
+        "graphic-design"
+      ]
+    },
+    {
+      "id": "nb3-0109",
+      "title": "Product prototype restyle: olive green #556B2F backpack with leather trim & embroidery",
+      "title_zh": "产品原型精准改款：橄榄绿 #556B2F 背包配棕皮拉链与刺绣标",
+      "category": "Products & Brand",
+      "prompt": "Change the red nylon fabric of this backpack to muted olive green #556B2F. Replace the black zippers and carrying handle with tan leather details. Add a small embroidered cream-colored mountain emblem and the word 'NOMAD' beneath it on the upper front panel. Preserve the original backpack shape, stitching, pockets and camera angle.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0109-1.webp",
+        "images/nb3-0109-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/eyishazyer/status/2131344063752503513",
+        "author": {
+          "name": "Eyisha Zyer",
+          "handle": "eyishazyer",
+          "profile_url": "https://x.com/eyishazyer"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-11",
+      "added": "2026-12-22",
+      "tags": [
+        "product-design",
+        "hex-colors",
+        "object-edit",
+        "embroidery",
+        "leather"
+      ]
+    },
+    {
+      "id": "nb3-0110",
+      "title": "Miniature Swiss railway landscape built strictly inside an open vintage suitcase",
+      "title_zh": "边界锁定微缩造景：复古皮箱内的瑞士高山铁路模型",
+      "category": "Illustration & 3D",
+      "prompt": "Build a miniature Swiss railway landscape inside this open vintage suitcase. Fill the lower compartment with green hills, a small red passenger train, curved railway tracks, miniature pine trees and three wooden alpine houses. Transform the inside of the upright lid into a painted mountain backdrop. Keep every miniature element within the suitcase boundaries. Preserve the original brown leather exterior, metal locks, carrying handle, camera angle and white background. Make it look like a real handcrafted scale model.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0110-1.webp",
+        "images/nb3-0110-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/eyishazyer/status/2131344082450681997",
+        "author": {
+          "name": "Eyisha Zyer",
+          "handle": "eyishazyer",
+          "profile_url": "https://x.com/eyishazyer"
+        }
+      },
+      "likes": 0,
+      "posted": "2026-12-11",
+      "added": "2026-12-22",
+      "tags": [
+        "miniature",
+        "diorama",
+        "object-edit",
+        "scale-model",
+        "railway"
+      ]
     }
   ]
 }

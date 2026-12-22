@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--20-blue) ![Prompts](https://img.shields.io/badge/prompts-98-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--22-blue) ![Prompts](https://img.shields.io/badge/prompts-108-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**98 prompts** · 8 categories · last update **2026-12-20**
+**108 prompts** · 8 categories · last update **2026-12-22**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,14 +20,14 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (16)
-- [Photography & Portraits](#photography--portraits) (24)
-- [Illustration & 3D](#illustration--3d) (16)
-- [Products & Brand](#products--brand) (8)
-- [Layers & Object Editing](#layers--object-editing) (11)
+- [Posters & Typography](#posters--typography) (17)
+- [Photography & Portraits](#photography--portraits) (26)
+- [Illustration & 3D](#illustration--3d) (18)
+- [Products & Brand](#products--brand) (9)
+- [Layers & Object Editing](#layers--object-editing) (13)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (6)
 - [Infographics & Knowledge](#infographics--knowledge) (12)
-- [Characters & Consistency](#characters--consistency) (5)
+- [Characters & Consistency](#characters--consistency) (7)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -636,6 +636,18 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.
 ```
 
+<a id="nb3-0108"></a>
+
+### In-photo vinyl sleeve redesign with dual hex colors and bold condensed title
+
+<img src="images/nb3-0108-1.webp" width="300" alt="In-photo vinyl sleeve redesign with dual hex colors and bold condensed title"> <img src="images/nb3-0108-2.webp" width="300" alt="In-photo vinyl sleeve redesign with dual hex colors and bold condensed title">
+
+by [@eyishazyer](https://x.com/eyishazyer/status/2131344072560509064) on X · 📎 Needs an input image
+
+```text
+Redesign only the vinyl record sleeve in this photograph. Replace the existing black background with dusty pink #D8A7B1 and the white geometric graphics with dark burgundy #541E32. Add the title 'LOST IN TIME' in bold condensed sans-serif typography across the top. Preserve the central circular opening, visible vinyl record, hand, fingernails, wall and original photographic perspective.
+```
+
 ## Photography & Portraits
 
 <a id="nb3-0058"></a>
@@ -722,6 +734,18 @@ by [@ozansihay](https://x.com/ozansihay/status/2130335900798222386) on X · ❤�
 
 ```text
 Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
+```
+
+<a id="nb3-0101"></a>
+
+### Old-world vintage portrait with ceramic teacup and black cat
+
+<img src="images/nb3-0101-1.webp" width="420" alt="Old-world vintage portrait with ceramic teacup and black cat">
+
+by [@AIwithkhan](https://x.com/AIwithkhan/status/2132054810958438754) on X · ❤️ 93 likes (when collected)
+
+```text
+A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.
 ```
 
 <a id="nb3-0086"></a>
@@ -961,6 +985,22 @@ A black retro rangefinder camera hangs across her lap on a black strap, and her 
 Bottom-right panel: A first-person POV shot looking down at baggy blue jeans, black leather boots, and a black retro camera resting on the lap while sitting on a textured concrete surface.
 
 Her left hand, emerging from the ribbed cuff of the pastel pink hoodie with natural unpainted nails, forms a half-heart hand gesture in the center of the frame.
+```
+
+</details>
+
+<a id="nb3-0102"></a>
+
+### European menswear editorial on a spiral marble ramp with 6 hex color codes
+
+<img src="images/nb3-0102-1.webp" width="420" alt="European menswear editorial on a spiral marble ramp with 6 hex color codes">
+
+by [@pictsbyai](https://x.com/pictsbyai/status/2134201569642168781) on X · ❤️ 30 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxed charcoal-black (#1C1B19) leather zip jacket, white dress shirt, deep burgundy (#591A22) tie, slate-gray (#585C60) pleated trousers, and narrow black sunglasses. His short curly dark mullet-taper reaches eyebrow level in front and the nape in back, with a matte natural finish, moderate crown volume, and loose flyaways. Maintaining a closed neutral mouth and relaxed eyebrows, he looks right in near-profile with a serious, confident demeanor, leaning lightly back-left onto his left hip with his torso angled 30 degrees right and hands tucked casually into his jacket pockets. He rests against an aged, ornate dark antique bronze (#36332D) spiral balustrade with bas-relief scrollwork, winged crests, and a polished marble cap rail sweeping across the lower-right foreground and upper ramp. Curved, satin-gloss veined sage-green marble walls (#4B5647) with cream-gray streaks and a bronze tubular handrail wrap around a matte taupe-gray stone ramp floor, rising into a warm off-white (#CFCAC0) matte plaster dome with a carved cornice frieze and a bright circular oculus window upper-right. Moderately directional natural daylight from the oculus and off-frame left falls from 45 degrees top-left, casting soft-edged charcoal shadows beneath the upper ramp and inside the reliefs while catching specular highlights on the leather, cheekbone, collar, and diagonal floor shafts, softened by ceiling bounce within a moody, desaturated split-complementary palette. Shot as a digital European menswear editorial photograph from a slight low angle on a 35mm lens at f/5.6, 1/125s, and ISO 400, it renders deep depth of field, tack-sharp focus on the subject, crisp textures, subtle grain, lifted matte blacks, and warm highlights, framed in a 3:4 vertical aspect ratio.
 ```
 
 </details>
@@ -1510,6 +1550,22 @@ by [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131010870956404897) on X
 A magnificent extraterrestrial imperial capital surrounded by endless golden deserts, towering obsidian pyramids, colossal mechanical statues, sophisticated alien spacecraft hovering above ancient ceremonial avenues, thousands of citizens gathered beneath enormous banners, atmospheric sandstorms, monumental composition, sophisticated production design, cinematic space opera realism.
 ```
 
+<a id="nb3-0103"></a>
+
+### Cryo-white biomechanical autonomous nanobot drone in a clean lab
+
+<img src="images/nb3-0103-1.webp" width="420" alt="Cryo-white biomechanical autonomous nanobot drone in a clean lab">
+
+by [@RockGrokAI](https://x.com/RockGrokAI/status/2133940766506463654) on X · ❤️ 10 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+A sleek autonomous nanobot drone hovering over a glossy white diagnostic pad. High-key futuristic laboratory and precision assembly aesthetic with bright white, pearlescent white (#F8F6F0), pale silver (#C8D0D8), and cool gray surfaces, glossy white floors and ceiling panels, and soft even overhead lighting with delicate atmospheric depth. Fuses smooth organic-molded nano forms and seamless organic-to-mechanical transitions with subtle H. R. Giger-inspired ribbed vertebrae, segmented tubular conduits, and articulated skeletal-mechanical joints. Includes mirror-polished chrome and brushed steel mechanics, articulated robotic arms, pistons, rods, springs, gears, joints, screws, precision rails, conveyor tracks, and tiny motherboards and microchips integrated into organic contours. Icy electric-blue LED accents glowing from small nodes, lenses, and circuitry; subtle nacreous sheen and fine micro-pores in close-up detail. Crisp specular highlights, clean reflections, wet sheen on curved surfaces, natural depth of field, medium-format optical clarity, photorealistic 3D render, cinematic commercial finish, sharp macro detail. Strictly no gold, no warm colors, no black void, no grunge, and no people or specific objects.
+```
+
+</details>
+
 <a id="nb3-0030"></a>
 
 ### A page from an unusual risograph illustration book
@@ -1730,6 +1786,18 @@ generate_image(ToyBubbleDiorama(TOPIC))
 ```
 
 </details>
+
+<a id="nb3-0110"></a>
+
+### Miniature Swiss railway landscape built strictly inside an open vintage suitcase
+
+<img src="images/nb3-0110-1.webp" width="300" alt="Miniature Swiss railway landscape built strictly inside an open vintage suitcase"> <img src="images/nb3-0110-2.webp" width="300" alt="Miniature Swiss railway landscape built strictly inside an open vintage suitcase">
+
+by [@eyishazyer](https://x.com/eyishazyer/status/2131344082450681997) on X · 📎 Needs an input image
+
+```text
+Build a miniature Swiss railway landscape inside this open vintage suitcase. Fill the lower compartment with green hills, a small red passenger train, curved railway tracks, miniature pine trees and three wooden alpine houses. Transform the inside of the upright lid into a painted mountain backdrop. Keep every miniature element within the suitcase boundaries. Preserve the original brown leather exterior, metal locks, carrying handle, camera angle and white background. Make it look like a real handcrafted scale model.
+```
 
 ## Products & Brand
 
@@ -2349,6 +2417,18 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 Professional sports logo for a fictitious Seattle basketball team called the Seattle Sasquatch. A stylized, fierce Bigfoot mascot bursting out from behind a basketball, holding a pine tree. Modern athletic branding, sharp angles, bold clean outlines. Color palette: moss green, cedar brown, and copper. Vector art, athletic typography, isolated on a solid black background.
 ```
 
+<a id="nb3-0109"></a>
+
+### Product prototype restyle: olive green #556B2F backpack with leather trim & embroidery
+
+<img src="images/nb3-0109-1.webp" width="300" alt="Product prototype restyle: olive green #556B2F backpack with leather trim & embroidery"> <img src="images/nb3-0109-2.webp" width="300" alt="Product prototype restyle: olive green #556B2F backpack with leather trim & embroidery">
+
+by [@eyishazyer](https://x.com/eyishazyer/status/2131344063752503513) on X · 📎 Needs an input image
+
+```text
+Change the red nylon fabric of this backpack to muted olive green #556B2F. Replace the black zippers and carrying handle with tan leather details. Add a small embroidered cream-colored mountain emblem and the word 'NOMAD' beneath it on the upper front panel. Preserve the original backpack shape, stitching, pockets and camera angle.
+```
+
 ## Layers & Object Editing
 
 <a id="nb3-0090"></a>
@@ -2426,6 +2506,18 @@ Swap the rotary phone for a banana phone.
 Extend the scene to 16:9.
 ```
 
+<a id="nb3-0106"></a>
+
+### Precision material swap: turn a green frog into translucent amber glass
+
+<img src="images/nb3-0106-1.webp" width="300" alt="Precision material swap: turn a green frog into translucent amber glass"> <img src="images/nb3-0106-2.webp" width="300" alt="Precision material swap: turn a green frog into translucent amber glass">
+
+by [@eyishazyer](https://x.com/eyishazyer/status/2131344054864736613) on X · ❤️ 1 likes (when collected) · 📎 Needs an input image
+
+```text
+Transform only the green frog into a translucent amber glass sculpture. Preserve its exact pose, shape, eyes and position on the branch. Add realistic light refraction through the glass. Keep the branch and blurred woodland background completely unchanged.
+```
+
 <a id="nb3-0015"></a>
 
 ### Recolor a sofa with an exact hex code
@@ -2496,6 +2588,18 @@ by [Google Search Team](https://blog.google/products-and-platforms/products/sear
 
 ```text
 redesign this wall with a modular slat wall storage system holding 2 road bikes, 3 clear storage bins on the top shelf and a workbench
+```
+
+<a id="nb3-0107"></a>
+
+### Turn a bathtub rubber duck into a transparent brass-gear mechanical toy
+
+<img src="images/nb3-0107-1.webp" width="300" alt="Turn a bathtub rubber duck into a transparent brass-gear mechanical toy"> <img src="images/nb3-0107-2.webp" width="300" alt="Turn a bathtub rubber duck into a transparent brass-gear mechanical toy">
+
+by [@eyishazyer](https://x.com/eyishazyer/status/2131344077056626722) on X · 📎 Needs an input image
+
+```text
+Transform the yellow rubber duck into a transparent mechanical toy. Reveal miniature brass gears, springs, rotating mechanisms and a tiny motor inside its transparent body. Keep its orange beak, blue eyes, original silhouette and position in the water. Add realistic reflections and refraction through its transparent shell. Leave the bathtub, water, faucet and surrounding environment unchanged.
 ```
 
 ## Transparent PNG & Cutouts
@@ -2995,6 +3099,44 @@ CAMERA: Shot on a full-frame cinema camera, 85mm f/1.8 lens, razor-sharp focus o
 QUALITY: Hyper-detailed, photorealistic, realistic skin pores and subsurface scattering, individual hair strands, micro-scratches and wear on the armor, sharp textures, 8K UHD, masterpiece.
 
 AVOID: cartoon, anime, illustration, plastic skin, doll face, visor covering the eyes, blurry text, misspelled text, extra fingers, distorted hands, watermark, low resolution, oversaturated.
+```
+
+</details>
+
+<a id="nb3-0104"></a>
+
+### 3D animated holiday movie dual-character turnaround reference sheet
+
+<img src="images/nb3-0104-1.webp" width="420" alt="3D animated holiday movie dual-character turnaround reference sheet">
+
+by [@AdventureGenAI](https://x.com/AdventureGenAI/status/2133573705842201032) on X · ❤️ 2 likes (when collected)
+
+```text
+Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left half: MIA, early 20s, wavy brown hair in a loose bun, forest-green knit sweater, calm warm smile; full body front view, side view and a face close-up. Right half: CLAIRE, her older sister, early 30s, sharp blonde bob, red Christmas sweater with a snowflake pattern, one eyebrow raised in a judgy smirk; full body front view, side view and a face close-up.
+```
+
+<a id="nb3-0105"></a>
+
+### 16:9 photorealistic casting-portfolio character sheet with 6 expressions
+
+<img src="images/nb3-0105-1.webp" width="420" alt="16:9 photorealistic casting-portfolio character sheet with 6 expressions">
+
+by [@HeyAbhishek](https://x.com/HeyAbhishek/status/2134236169638642157) on X · ❤️ 1 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.
+She has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.
+Her honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.
+Her outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.
+Her personality is energetic, approachable, naturally expressive and slightly playful.
+Design the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.
+Include expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.
+Along the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.
+Use a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.
+Maintain identical facial features, hairstyle, clothing and accessories across every photograph.
+Avoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.
 ```
 
 </details>
