@@ -3118,6 +3118,316 @@
         "scale-model",
         "railway"
       ]
+    },
+    {
+      "id": "nb3-0111",
+      "title": "LET IT RAIN: overhead surreal French poster of dancers in umbrella dresses with 5 hex colors",
+      "title_zh": "LET IT RAIN：俯拍红伞裙舞者超现实法式复古海报（五组 HEX 色码 JSON）",
+      "category": "Posters & Typography",
+      "prompt": "{\n  \"title\": \"LET IT RAIN\",\n  \"aspect_ratio\": \"3:4\",\n  \"orientation\": \"Vertical\",\n  \"style\": [\n    \"Surreal conceptual photography\",\n    \"Bold European cultural poster design\",\n    \"Swiss typography\",\n    \"Vintage French advertising aesthetics\",\n    \"Mid-century editorial photography\"\n  ],\n  \"concept\": {\n    \"theme\": \"A sophisticated optical illusion with a humorous second meaning\",\n    \"first_impression\": \"Seven open red umbrellas scattered across a mustard-yellow surface\",\n    \"hidden_meaning\": \"Seven female dancers wearing sculptural umbrella-shaped dresses\"\n  },\n  \"subjects\": {\n    \"count\": 7,\n    \"description\": \"Adult female dancers captured in dynamic movement\",\n    \"costume\": {\n      \"dress\": \"Enormous circular, gently pleated scarlet-red dresses\",\n      \"details\": \"Thin radial seams, realistic fabric tension and sculptural silhouettes\",\n      \"headwear\": \"Tiny raised central hats resembling umbrella tips\",\n      \"stockings\": \"Black stockings\",\n      \"footwear\": \"Polished black dance heels\"\n    },\n    \"visible_details\": [\n      \"Exposed arms\",\n      \"Outstretched legs\",\n      \"Occasional glimpses of faces\",\n      \"Natural hand gestures\",\n      \"Flowing fabric\"\n    ]\n  },\n  \"environment\": {\n    \"background\": \"Highly saturated monochromatic mustard-yellow floor\",\n    \"props\": \"Several oversized elongated glossy cobalt-blue raindrop-shaped objects scattered across the floor\",\n    \"atmosphere\": \"Playful, sophisticated, whimsical and visually unexpected\"\n  },\n  \"composition\": {\n    \"camera_angle\": \"Perfectly overhead, 90-degree bird's-eye view\",\n    \"movement\": \"Dancers rushing in different directions through an invisible rainstorm\",\n    \"arrangement\": [\n      \"Dramatic diagonal movement\",\n      \"Overlapping circular silhouettes\",\n      \"Asymmetrical edge cropping\",\n      \"Balanced negative space\",\n      \"Deliberately irregular spacing\"\n    ]\n  },\n  \"lighting\": {\n    \"type\": \"Strong directional studio lighting\",\n    \"shadows\": \"Long, sharply defined burnt-orange shadows\",\n    \"highlights\": \"Glossy reflections on raindrops and subtle fabric highlights\"\n  },\n  \"color_palette\": {\n    \"scarlet_red\": \"#E32119\",\n    \"mustard_yellow\": \"#F2BC24\",\n    \"cobalt_blue\": \"#1648D8\",\n    \"burnt_orange\": \"#B85016\",\n    \"deep_black\": \"#101010\"\n  },\n  \"typography\": {\n    \"style\": \"Oversized condensed Swiss sans-serif\",\n    \"color\": \"Deep black\",\n    \"layout\": \"Diagonal typography flowing through negative space, echoing the direction of falling rain\",\n    \"hierarchy\": {\n      \"headline\": \"LET IT RAIN\",\n      \"subheadline\": \"An Unexpected Forecast\",\n      \"editorial_text\": \"A little rain never stopped the dance.\"\n    },\n    \"requirements\": [\n      \"Precise spelling\",\n      \"Bold editorial hierarchy\",\n      \"Seamless integration with the composition\",\n      \"Clean and highly legible letterforms\"\n    ]\n  },\n  \"finishing\": [\n    \"Photorealistic materials\",\n    \"Subtle analog film grain\",\n    \"Tactile vintage paper texture\",\n    \"Slightly imperfect ink registration\",\n    \"Rich saturated colors\",\n    \"Premium art direction\"\n  ],\n  \"negative_prompt\": [\n    \"Actual umbrellas\",\n    \"Literal rainfall\",\n    \"Cartoon illustration\",\n    \"Plastic-looking fabric\",\n    \"Excessive CGI\",\n    \"Distorted anatomy\",\n    \"Extra limbs\",\n    \"Incorrect spelling\",\n    \"Cluttered composition\",\n    \"Watermarks\",\n    \"Brand logos\",\n    \"Borders\"\n  ]\n}",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0111-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Just_sharon7/status/2135410392419451222",
+        "author": {
+          "name": "Sharon Riley",
+          "handle": "Just_sharon7",
+          "profile_url": "https://x.com/Just_sharon7"
+        }
+      },
+      "likes": 148,
+      "posted": "2026-12-22",
+      "added": "2026-12-23",
+      "tags": [
+        "poster",
+        "typography",
+        "json",
+        "hex-color",
+        "surreal",
+        "vintage"
+      ]
+    },
+    {
+      "id": "nb3-0112",
+      "title": "Sichuan Chili Oil Wontons: luxury food photography woven through giant serif typography",
+      "title_zh": "红油抄手美食 × 巨型衬线字体立体穿插商业海报（五组 HEX 色码 JSON）",
+      "category": "Products & Brand",
+      "prompt": "{\n  \"project\": \"Food × Typography Editorial Poster\",\n  \"theme\": \"Traditional Chinese Sichuan Cuisine\",\n  \"food\": \"Sichuan Chili Oil Wontons\",\n  \"aspect_ratio\": \"9:16\",\n  \"orientation\": \"Vertical\",\n  \"style\": {\n    \"aesthetic\": \"Premium contemporary Chinese editorial\",\n    \"photography\": \"Ultra-photorealistic commercial food photography\",\n    \"art_direction\": \"Luxury food advertising combined with high-fashion magazine typography\",\n    \"visual_quality\": \"Ultra-detailed, sophisticated, cinematic, print-ready\"\n  },\n  \"color_palette\": {\n    \"chinese_lacquer_red\": \"#A92322\",\n    \"chili_orange\": \"#E65324\",\n    \"jade_green\": \"#267052\",\n    \"sesame_gold\": \"#D3A44D\",\n    \"warm_ivory\": \"#F7F1E6\"\n  },\n  \"background\": {\n    \"color\": \"#F7F1E6\",\n    \"description\": \"Clean warm ivory background with subtle premium paper texture, soft tonal transitions and carefully balanced negative space\"\n  },\n  \"typography\": {\n    \"headline\": {\n      \"text\": \"WONTON\",\n      \"font_style\": \"Luxurious Didone or Bodoni-style serif\",\n      \"color\": \"#A92322\",\n      \"size\": \"Enormous, dominant, oversized\",\n      \"layout\": \"Vertically arranged across the canvas\",\n      \"characteristics\": [\n        \"High contrast between thick and thin strokes\",\n        \"Elegant sharp serifs\",\n        \"Refined letter spacing\",\n        \"Strong editorial hierarchy\",\n        \"Fully recognizable letterforms\"\n      ]\n    },\n    \"upper_label\": {\n      \"text\": \"CHINA • SICHUAN CUISINE\",\n      \"font_style\": \"Small uppercase modern sans-serif\",\n      \"letter_spacing\": \"Wide\",\n      \"position\": \"Top center\"\n    },\n    \"dish_name\": {\n      \"text\": \"Sichuan Chili Oil Wontons\",\n      \"font_style\": \"Elegant italic serif\",\n      \"position\": \"Lower editorial section\"\n    },\n    \"editorial_description\": {\n      \"text\": \"Delicate handmade wontons dressed in fragrant chili oil, fresh garlic and the unmistakable tingle of Sichuan pepper.\",\n      \"font_style\": \"Refined, highly legible editorial serif\",\n      \"position\": \"Below the dish name\"\n    },\n    \"footer\": {\n      \"text\": \"CHILI OIL • GARLIC • SICHUAN PEPPER\",\n      \"font_style\": \"Small uppercase sans-serif with generous tracking\",\n      \"position\": \"Bottom center\"\n    },\n    \"text_accuracy\": \"Render all supplied text exactly as written, with correct spelling, punctuation and capitalization. Do not introduce additional text.\"\n  },\n  \"hero_food\": {\n    \"subject\": \"Traditional handmade Sichuan chili oil wontons\",\n    \"appearance\": [\n      \"Beautifully folded delicate wrappers\",\n      \"Slightly translucent silky dough\",\n      \"Subtly visible filling beneath the wrappers\",\n      \"Natural irregular handmade folds\",\n      \"Glossy ruby-red chili oil coating\",\n      \"Appetizing golden-red highlights\",\n      \"Realistic moisture and delicate surface textures\"\n    ],\n    \"arrangement\": \"Several individual wontons floating in a graceful cascading composition through the giant letterforms\"\n  },\n  \"ingredients\": [\n    {\n      \"name\": \"Chili oil\",\n      \"appearance\": \"Translucent ruby-red liquid with luminous golden reflections\"\n    },\n    {\n      \"name\": \"Scallions\",\n      \"appearance\": \"Finely chopped fresh jade-green rings\"\n    },\n    {\n      \"name\": \"Sesame seeds\",\n      \"appearance\": \"Delicately toasted golden sesame seeds\"\n    },\n    {\n      \"name\": \"Dried red chilies\",\n      \"appearance\": \"Small crushed crimson chili flakes\"\n    },\n    {\n      \"name\": \"Sichuan peppercorns\",\n      \"appearance\": \"Natural aromatic reddish-brown textured peppercorns\"\n    },\n    {\n      \"name\": \"Garlic\",\n      \"appearance\": \"Tiny freshly minced ivory garlic pieces\"\n    }\n  ],\n  \"composition\": {\n    \"layout\": \"Dynamic vertical cascading composition\",\n    \"visual_hierarchy\": \"Giant typography, hero wontons, flowing chili oil, scattered ingredients, refined editorial details\",\n    \"food_typography_interaction\": [\n      \"Position individual wontons partially behind the giant letters\",\n      \"Allow other wontons to overlap the foreground\",\n      \"Rest selected wontons naturally against curved letter edges and elegant serifs\",\n      \"Thread flowing chili oil through the circular openings of both O letters\",\n      \"Alternate food elements between foreground, middle ground and background\",\n      \"Create convincing three-dimensional depth through realistic occlusion and contact shadows\",\n      \"Preserve the readability of every headline letter\"\n    ],\n    \"negative_space\": \"Generous, intentional and carefully balanced\",\n    \"depth\": \"Immersive three-dimensional layering with realistic spatial relationships\"\n  },\n  \"chopsticks\": {\n    \"material\": \"Premium dark natural wood\",\n    \"appearance\": \"Slender, smooth and subtly polished\",\n    \"position\": \"Entering diagonally from the upper-right corner\",\n    \"action\": \"Gently gripping and lifting one perfectly folded wonton above the composition\",\n    \"details\": \"Realistic grip, natural contact pressure and a delicate droplet of chili oil suspended beneath the lifted wonton\"\n  },\n  \"liquid_dynamics\": {\n    \"subject\": \"Flowing Sichuan chili oil\",\n    \"motion\": \"A graceful continuous ribbon of translucent ruby-red chili oil weaving through the typography\",\n    \"interaction\": [\n      \"Pass through circular letter openings\",\n      \"Flow naturally over delicate wonton folds\",\n      \"Wrap around selected letter edges\",\n      \"Break into suspended golden-red droplets\",\n      \"Follow realistic gravity and surface tension\"\n    ],\n    \"texture\": \"Glossy, viscous, translucent and richly saturated\",\n    \"photography_style\": \"High-speed liquid photography with frozen motion\"\n  },\n  \"lighting\": {\n    \"type\": \"Sophisticated directional studio lighting\",\n    \"key_light\": \"Large soft diffused light from the upper left\",\n    \"fill_light\": \"Subtle warm reflected light\",\n    \"rim_light\": \"Delicate backlighting illuminating translucent wrappers and chili oil\",\n    \"shadows\": \"Soft, realistic contact shadows with natural depth\",\n    \"highlights\": \"Controlled appetizing specular reflections\",\n    \"atmosphere\": \"Subtle wisps of rising steam\"\n  },\n  \"camera\": {\n    \"style\": \"Luxury commercial food photography\",\n    \"lens\": \"85mm macro lens\",\n    \"aperture\": \"f/8\",\n    \"perspective\": \"Front-facing editorial composition with subtle three-dimensional perspective\",\n    \"focus\": \"Crisp hero food details and sharp readable typography\",\n    \"motion_capture\": \"High-speed frozen ingredient movement\"\n  },\n  \"rendering\": {\n    \"realism\": \"Extreme photorealism\",\n    \"resolution\": \"Ultra-high resolution, 8K detail\",\n    \"target_dimensions\": \"4320 × 7680 px\",\n    \"texture_quality\": \"Microscopic food surface details\",\n    \"color_grading\": \"Rich, controlled, warm and luxurious\",\n    \"finish\": \"Premium international culinary magazine cover\",\n    \"print_quality\": \"300 DPI target\"\n  },\n  \"negative_prompt\": [\n    \"Cartoonish rendering\",\n    \"Illustrated food\",\n    \"Plastic-looking textures\",\n    \"Artificial food surfaces\",\n    \"Unrealistic liquid physics\",\n    \"Excessive oil splashes\",\n    \"Distorted wontons\",\n    \"Malformed chopsticks\",\n    \"Unreadable typography\",\n    \"Misspelled words\",\n    \"Missing headline letters\",\n    \"Duplicated letters\",\n    \"Random text\",\n    \"Meaningless typography\",\n    \"Decorative dragons\",\n    \"Chinese lanterns\",\n    \"Unnecessary props\",\n    \"Cluttered composition\",\n    \"Excessive decoration\",\n    \"Harsh shadows\",\n    \"Oversaturated colors\",\n    \"Flat lighting\",\n    \"Watermarks\",\n    \"Brand logos\",\n    \"Borders\",\n    \"Low resolution\",\n    \"Blurry details\"\n  ]\n}",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0112-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Just_sharon7/status/2135361995885187102",
+        "author": {
+          "name": "Sharon Riley",
+          "handle": "Just_sharon7",
+          "profile_url": "https://x.com/Just_sharon7"
+        }
+      },
+      "likes": 140,
+      "posted": "2026-12-22",
+      "added": "2026-12-23",
+      "tags": [
+        "food",
+        "typography",
+        "poster",
+        "json",
+        "hex-color",
+        "8k",
+        "commercial"
+      ]
+    },
+    {
+      "id": "nb3-0113",
+      "title": "Hidden-identity shadow diptych: turn a photo's shadow into a symbolic editorial illustration",
+      "title_zh": "「隐藏自我」双联概念海报：保留原图并将影子化为象征性插画",
+      "category": "Layers & Object Editing",
+      "prompt": "Transform the uploaded photograph into a sophisticated conceptual editorial diptych poster in a vertical 3:4 aspect ratio. Divide the composition into two equal horizontal panels, each occupying exactly 50% of the canvas, seamlessly connected without borders, gaps, or dividing lines.\nUpper Panel — Reality\nPreserve the original uploaded photograph, maintaining the subject’s identity, natural proportions, environment, colors, lighting, shadows, and photographic authenticity. Apply subtle cinematic color grading, delicate film grain, and refined editorial composition. Keep this section entirely photographic, without typography or illustrations.\nLower Panel — Hidden Identity\nReimagine the original subject through a poetic, surreal visual metaphor that reveals its hidden personality, potential, dreams, power, or emotional depth.\nRecreate the subject as a sophisticated miniature editorial illustration, retaining its recognizable appearance and original pose. However, transform its shadow into something dramatically different, unexpected, and symbolically meaningful. The shadow should represent a more powerful, imaginative, majestic, or emotionally expressive version of the original subject.\nThe transformed shadow must emerge naturally from the subject, maintaining believable directional lighting and visual continuity.\nUse a warm ivory textured paper background, delicate charcoal illustrations, muted natural colors inspired by the original photograph, subtle geometric shapes, fine architectural lines, understated botanical elements, and generous negative space.\nAdd an elegant two-to-four-word conceptual title in thin, high-contrast luxury serif typography in the upper-left corner of the lower panel, accompanied by a small, widely spaced uppercase subtitle that complements the visual metaphor.\nCreate a premium contemporary gallery aesthetic with poetic storytelling, minimalist art direction, subtle vintage print textures, and sophisticated visual symbolism.\nAvoid ordinary reflections, identical shadows, repetitive compositions, excessive decoration, cartoonish illustrations, overly saturated colors, watermarks, and unnecessary text.\nThe lower panel must communicate a completely new conceptual meaning while remaining visually connected to the original photograph",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0113-1.webp",
+        "images/nb3-0113-2.webp",
+        "images/nb3-0113-3.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Just_sharon7/status/2134872087714013275",
+        "author": {
+          "name": "Sharon Riley",
+          "handle": "Just_sharon7",
+          "profile_url": "https://x.com/Just_sharon7"
+        }
+      },
+      "likes": 87,
+      "posted": "2026-12-21",
+      "added": "2026-12-23",
+      "tags": [
+        "diptych",
+        "editing",
+        "poster",
+        "shadow",
+        "illustration",
+        "surreal"
+      ]
+    },
+    {
+      "id": "nb3-0114",
+      "title": "FREEDOM bold sans-serif double-exposure text masking portrait poster",
+      "title_zh": "FREEDOM 粗体无衬线文字双曝光蓝天人像海报",
+      "category": "Posters & Typography",
+      "prompt": "A high-quality digital graphic featuring the word FREEDOM in large, bold, sans-serif capital letters. The letters act as a frame or mask, with a detailed portrait of a young man with curly dark hair and a hopeful expression looking upward visible inside the text. Inside the letters behind him is a bright blue sky with soft white clouds and small birds flying. The entire text is set against a solid deep teal background. The letters have a subtle drop shadow creating a 3D effect. Typography poster, double exposure text masking effect, warm sunlight on his face, ultra detailed, editorial poster design, vertical 4:5 format.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0114-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Ozayrr_irl/status/2134167223115960450",
+        "author": {
+          "name": "Ozair AI",
+          "handle": "Ozayrr_irl",
+          "profile_url": "https://x.com/Ozayrr_irl"
+        }
+      },
+      "likes": 65,
+      "posted": "2026-12-19",
+      "added": "2026-12-23",
+      "tags": [
+        "typography",
+        "poster",
+        "double-exposure",
+        "masking"
+      ]
+    },
+    {
+      "id": "nb3-0115",
+      "title": "Alpine resort terrace luxury winter menswear editorial with hard directional sunlight",
+      "title_zh": "阿尔卑斯雪山度假露台黑大衣冬装时尚大片（85mm 硬朗侧光）",
+      "category": "Photography & Portraits",
+      "prompt": "A man in a belted jet-black wool overcoat with an upturned collar and black leather gloves stands slightly right of center in a three-quarter profile facing left, his short-to-medium dark brown wavy hair falling to mid-ear and the nape in a messy, matte-finished textured cut with natural flyaways and no defined part. His brows are furrowed, his eyes squint slightly as he looks off to the left, and his mouth is neutral and slightly parted in a serious, confident expression, while his gloved left hand is raised to his chest, gripping the coat collar. He stands on a pristine outdoor alpine resort terrace beside a brushed stainless steel spa pool with rippling water and a clear glass railing framed in thin brushed metal, backed by a dense midground forest of dark green pines and rust-brown autumn larches rising into a steep, snow-dusted rocky mountain slope. Bright, highly directional natural sunlight from a 45-degree front-left angle sculpts his face and clothing with hard, warm light, casting deep black, sharply defined shadows across the back of his coat and the terrace while creating specular highlights on his cheekbone, nose, leather glove, and steel railing, balanced by subtle cool ambient fill from the snow and sky against a moderately saturated, high-contrast palette of jet black, deep forest green, rust brown, slate gray, and snow white. Captured as a realistic editorial digital photograph at eye level with an 85mm lens at f/4, ISO 100, and 1/1000s, the image features tack-sharp focus on the subject, a medium depth of field softly defocusing the alpine backdrop, crisp matte wool and glossy leather textures, and luxury winter fashion campaign styling with deep blacks and muted earth-tone grading, framed in a 3:4 vertical aspect ratio.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0115-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/pictsbyai/status/2134926345012703379",
+        "author": {
+          "name": "Picts by AI",
+          "handle": "pictsbyai",
+          "profile_url": "https://x.com/pictsbyai"
+        }
+      },
+      "likes": 48,
+      "posted": "2026-12-21",
+      "added": "2026-12-23",
+      "tags": [
+        "fashion",
+        "editorial",
+        "portrait",
+        "alpine",
+        "winter",
+        "85mm"
+      ]
+    },
+    {
+      "id": "nb3-0116",
+      "title": "Semi-realistic elf ranger on a frosty wooden pier in winter fog",
+      "title_zh": "冬晨迷雾木码头上的精灵游侠半写实全身插画",
+      "category": "Illustration & 3D",
+      "prompt": "Semirealism; stylized features, and rich saturated color.\n\nFull-length shot of a stunning beautiful ranger elf woman with blue eyes and pale skin, standing near the end of a weathered wooden pier on a foggy winter morning, turned in three-quarter view as she looks out across the still gray water with a calm, watchful expression. She has windswept dark chestnut hair tucked loosely behind her ears, rosy cold-touched cheeks, and a faint wisp of breath visible in the chilly morning air. Slung neatly across her shoulder by a wide leather strap is one worn brown leather bow case with silver buckles, alongside a compact leather quiver resting at her hip. She wears a tailored, fitted olive-brown matte waxed canvas coat reaching down to her knees, open, with a structured high collar, a dark charcoal knit scarf, fitted dark leather gloves, fitted dark slate trousers, and matte dark brown leather very-high-heeled boots. The frost-dusted wooden planks of the pier stretch beneath her boots toward two weathered wooden mooring bollards wrapped in damp hemp rope, with three dark timber pilings rising from the cold gray lake water just off the edge. Thick silver-blue winter fog blankets the water and partially hides a distant line of snow-dusted pine trees and a single dark rowboat anchored far out in the mist. Soft, diffused pale morning light filters through the overcast fog, catching the matte waxed texture of her jacket, the frost along the pier planks, and muted silvery reflections on the flat water. Eye-level view.\n\nDo not render common AI rendering artifacts so the image feels deliberately composed, cleanly rendered, and consistent with its intended style. No speckled microtextures. No unwanted stippling, gritty mottling, tiny flecks, and image noise. Preserving intended detail. Give objects understandable shapes and coherent construction. Fix melted edges, merged parts, and ambiguous anatomy. Control and reduce the excessive gloss or waxy smoothing that can obscure objects. Make lighting purposeful. Establish clear light sources, consistent shadows and highlights, and controlled reflections. Use bloom, rim lighting, and atmospheric effects selectively. Concentrate sharpness, contrast, and detail around the focal point.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0116-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Alaryn_Heart/status/2134249171104284824",
+        "author": {
+          "name": "Lex ღ Hart",
+          "handle": "Alaryn_Heart",
+          "profile_url": "https://x.com/Alaryn_Heart"
+        }
+      },
+      "likes": 16,
+      "posted": "2026-12-19",
+      "added": "2026-12-23",
+      "tags": [
+        "illustration",
+        "fantasy",
+        "semi-realism",
+        "winter",
+        "character"
+      ]
+    },
+    {
+      "id": "nb3-0117",
+      "title": "4 days that changed history in 1950s–60s atomic-age mid-century modern illustration (2x2)",
+      "title_zh": "改变历史的 4 天：1950s–60s 原子时代中世纪现代风商业插画（2×2）",
+      "category": "Illustration & 3D",
+      "prompt": "2xs grid, 16:9, do this for 4 days that changed history: TOPIC=[...]\n\nCreate one vintage mid-century modern illustration about TOPIC.\n\nPreserve the visual DNA of 1950s–60s atomic-age commercial illustration:\n\n- flat geometric shapes\n- angular stylized subjects\n- elongated tapered proportions\n- asymmetrical decorative composition\n- boomerang curves\n- diamonds\n- wedges\n- starbursts\n- thin rods\n- floating abstract wall panels\n- elegant negative space\n- limited retro color palette\n- strong silhouette\n- no realism\n- no conventional shading\n\nPHASE 1 — SUBJECT INFERENCE\n\nInfer 1–3 visually iconic subjects from TOPIC.\n\nThey may be:\n\npeople\nanimals\nmachines\nfoods\nbuildings\nplants\ntools\nvehicles\nobjects\nsymbols\nabstract concepts\n\nDo not force characters.\n\nPHASE 2 — GEOMETRIC REDUCTION\n\nTranslate every subject into a small vocabulary of:\n\ntriangles\ndiamonds\novals\ntapered columns\nsharp wedges\ncurved boomerangs\ncircles\nrectangles\nasymmetrical polygons\n\nPreserve recognition through silhouette and signature features,\nnot detail.\n\nPHASE 3 — SUPPORTING PROPS\n\nInfer topic-specific objects.\n\nExamples:\n\nmusic\n→ instruments / records / stands / speakers\n\nscience\n→ flasks / microscopes / diagrams / apparatus\n\ncooking\n→ pans / bowls / utensils / ingredients\n\narchitecture\n→ drafting tools / models / plans / chairs\n\nspace\n→ telescope / planet / satellite / orbit motif\n\ngardening\n→ pots / shears / leaves / watering can\n\nsports\n→ equipment / scoreboard / footwear / trophy\n\nInfer equivalent props for any other topic.\n\nPHASE 4 — ATOMIC MODERNIZATION\n\nTranslate the selected props into mid-century stylized forms.\n\nStraight objects may become tapered.\nCurves may become boomerang-like.\nPatterns may become diamonds.\nLights may become starbursts.\nCircular systems may become orbital motifs.\nFurniture may become thin-legged asymmetrical structures.\n\nDo not add motifs randomly.\n\nPHASE 5 — COMPOSITION\n\nConstruct a decorative vertical still-life or compact narrative scene.\n\nUse:\none dominant central mass\n+\n1–3 tall vertical elements\n+\nsmall lower objects\n+\none or two abstract background panels\n\nMaintain strong asymmetrical balance.\n\nPHASE 6 — COLOR\n\nUse a restrained mid-century palette.\n\nPrefer:\nmustard\nochre\nturquoise\nteal\ncream\nolive\nrust\nburgundy\nblack\n\nAdapt hues slightly to TOPIC while preserving vintage harmony.\n\nNo gradients.\nNo glossy surfaces.\nNo realistic lighting.\nNo photographic textures.\n\nThe result should feel like a forgotten 1958 advertising illustration,\nmagazine spot art, cocktail-era poster, or atomic-modern decorative print.\n\nDo not hard-code cats, cocktails, bottles, bar furniture,\nmustard backgrounds, or bow ties.\n\nPreserve the STYLE.\nReinvent all semantic elements from TOPIC.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0117-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/Gdgtify/status/2135032293647679712",
+        "author": {
+          "name": "Gadgetify",
+          "handle": "Gdgtify",
+          "profile_url": "https://x.com/Gdgtify"
+        }
+      },
+      "likes": 5,
+      "posted": "2026-12-21",
+      "added": "2026-12-23",
+      "tags": [
+        "mid-century",
+        "atomic-age",
+        "illustration",
+        "2x2",
+        "history",
+        "retro"
+      ]
+    },
+    {
+      "id": "nb3-0118",
+      "title": "Winter Solstice Song Brocade silk textile and Song-painting negative-space calligraphy posters",
+      "title_zh": "中国二十四节气「冬至」× 宋锦织造 × 宋画留白东方文字海报",
+      "category": "Posters & Typography",
+      "prompt": "中國二十四節氣 × Song Brocade 宋錦藝術 × 宋畫留白 × 東方文字藝術。\n\n中國傳統節氣：冬至。\n\n以陰極陽生、寒中有暖為創作意境，自由選擇三種具有冬至代表性與東方美感的自然物象或民俗元素。\n\n以素色絲絹為底，將冬至文字與時令物象共同織入局部錦紋，使文字筆畫與自然紋樣相互延伸，形成疏密有致的東方構圖。\n\n保留宋錦細密的經緯結構、含蓄的絲線光澤與雅致設色，利用大片未施紋樣的素絹形成留白。\n\n自由設計文字形態、錦紋分布及節氣色盤，具有宋式美學的清雅、節慶的溫情與獨立藝術封面的設計感。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0118-1.webp",
+        "images/nb3-0118-2.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DeepBlueX0/status/2135305090336788579",
+        "author": {
+          "name": "DeepBlue深藍",
+          "handle": "DeepBlueX0",
+          "profile_url": "https://x.com/DeepBlueX0"
+        }
+      },
+      "likes": 5,
+      "posted": "2026-12-22",
+      "added": "2026-12-23",
+      "tags": [
+        "chinese",
+        "typography",
+        "brocade",
+        "poster",
+        "solar-term",
+        "song-aesthetic"
+      ]
+    },
+    {
+      "id": "nb3-0119",
+      "title": "Candid smartphone snapshot of barefoot surfers walking through freak Christmas snow at Bondi Beach",
+      "title_zh": "悉尼邦迪海滩圣诞暴雪赤脚冲浪者手机纪实抓拍",
+      "category": "Photography & Portraits",
+      "prompt": "Raw vertical phone snapshot from a bystander standing at eye level at Bondi Beach, Sydney, from low on the beach looking south towards the distinctive Bondi Icebergs ocean pools and white clubhouse at the far headland. Grey surf on the left, snow blanketing the beach down to the wet sand. Two barefoot surfers in black wetsuits carrying white shortboards walking towards the water, a few metres away. Friends building a snowman further back. Christmas morning during freak heavy snowfall. Thick uneven fresh snow on the ground with churned footprints, melting slush, flakes blowing across the scene at different depths. Flat overcast daylight, natural colours, ordinary unposed people. Realistic everyday phone exposure, deep focus. No overlays, no phone visible.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0119-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/jerrod_lew/status/2134614537340879318",
+        "author": {
+          "name": "Jerrod Lew",
+          "handle": "jerrod_lew",
+          "profile_url": "https://x.com/jerrod_lew"
+        }
+      },
+      "likes": 5,
+      "posted": "2026-12-20",
+      "added": "2026-12-23",
+      "tags": [
+        "candid",
+        "smartphone",
+        "surreal",
+        "snow",
+        "beach",
+        "documentary"
+      ]
+    },
+    {
+      "id": "nb3-0120",
+      "title": "3D animated short development board: dual character sheet + 8 rendered storyboard frames",
+      "title_zh": "原创 3D 动画短片《失落的风铃》双角色设定表与 8 格电影分镜开发板",
+      "category": "Characters & Consistency",
+      "prompt": "Create a single vertical 9:16 professional 3D animation development board for an original emotional animated short film titled “The Lost Wind Chime.” The output must be ONE combined image containing two sections: a 3D character design sheet and a cinematic storyboard with 8 fully rendered frames. Create completely original characters with unique facial features, silhouettes and personalities. VISUAL STYLE: High-end theatrical 3D animated feature film quality. Stylized character proportions, beautifully sculpted facial features, expressive eyes, detailed hair strands, realistic fabric textures, individually groomed animal fur, physically accurate materials, soft global illumination, subtle subsurface scattering, cinematic depth of field and warm volumetric sunlight. Combine the charm of stylized animated characters with richly detailed, believable environments. The entire board should feel like an authentic production document from a world-class animation studio. LAYOUT: Clean vertical composition with a warm off-white background, subtle production annotations, red storyboard borders, blue camera movement arrows, small handwritten notes and carefully organized color palettes. SECTION A: CHARACTER DESIGN SHEET. CHARACTER 1: THE GIRL. A cheerful but slightly lonely 10-year-old girl with an expressive face, soft rounded cheeks, warm brown eyes, subtle freckles and short black hair tied into a messy ponytail. A few loose strands of hair frame her face. She wears an oversized pastel yellow summer dress, small brown crossbody satchel, white ankle socks, brown shoes and a tiny sunflower hair clip. Her personality should feel curious, gentle, innocent and emotionally expressive. Show her in front view, side profile, three-quarter view, full-body standing pose, curious expression, genuine laughter, gentle emotional smile, kneeling pose reaching toward a kitten and holding a glass wind chime. CHARACTER 2: THE KITTEN. An adorable tiny fluffy gray-and-white kitten with slightly oversized green eyes, a small pink nose, delicate whiskers, soft rounded paws and beautifully groomed fur. Distinctive gray ears, white muzzle, white chest and a gray tail with a white tip. The kitten should feel curious, slightly timid, playful and comforting. Show the kitten in front view, side profile, three-quarter view, sitting pose, playful jumping pose, curious head tilt, reaching forward with one paw and sleeping peacefully. Include small material studies, facial expressions and pastel color swatches. HERO OBJECT: A delicate transparent Japanese glass wind chime decorated with hand-painted blue flowers, a small internal clapper and a pale blue rectangular paper strip hanging underneath. Show accurate glass reflections, refraction and sunlight passing through it. SECTION B: CINEMATIC STORYBOARD. Create 8 beautifully rendered cinematic 3D animation frames arranged in a clean two-column grid. Every frame should look like a finished frame from a premium animated feature film. Maintain identical character designs, clothing, fur patterns, proportions and environmental details throughout. FRAME 1: A cinematic wide shot of a little girl standing on an old wooden countryside porch, looking up at a beautiful glass wind chime. A tiny kitten is partially visible behind nearby flowers. Golden summer sunlight passes through the glass. FRAME 2: A low-angle close-up of the tiny kitten peeking through sunflowers, watching the girl with curious eyes. FRAME 3: An extreme close-up of the wind chime gently swaying in the breeze. Sunlight refracts through the glass, creating moving patterns of light. FRAME 4: The girl kneels beside the kitten and gently lowers the wind chime toward it. The kitten cautiously raises one paw. FRAME 5: An adorable close-up of the kitten playfully tapping the hanging paper strip while the girl watches with delight. FRAME 6: The girl laughs softly as the kitten climbs into her lap and gently presses its face against her hand. FRAME 7: The wind chime hangs from the porch again. The girl sits peacefully with the kitten sleeping in her lap. Warm sunlight illuminates their hair and fur. FRAME 8: A breathtaking cinematic wide shot of the girl and kitten sitting together on the wooden porch overlooking green countryside hills beneath a glowing golden sunset. The wind chime hangs in the foreground. ENVIRONMENT: A peaceful Japanese countryside during summer. Traditional wooden house, weathered porch, lush green grass, blooming sunflowers, distant mountains, soft blue skies, fluffy clouds, floating dust particles and warm afternoon sunlight. CAMERA AND LIGHTING: Cinematic composition, realistic lens perspective, soft shadows, natural bounce lighting, atmospheric depth, delicate rim lighting and beautiful foreground elements. Include small camera directions, lens information, timing notes and movement arrows outside each storyboard frame. FINAL GOAL: Create an emotionally engaging, visually stunning 3D animated film development board that captures childhood innocence, an unexpected friendship and the warmth of a summer afternoon. Keep every character and environment perfectly consistent across the entire image.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0120-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/HeyAbhishek/status/2134624156025286661",
+        "author": {
+          "name": "Abhishek",
+          "handle": "HeyAbhishek",
+          "profile_url": "https://x.com/HeyAbhishek"
+        }
+      },
+      "likes": 4,
+      "posted": "2026-12-20",
+      "added": "2026-12-23",
+      "tags": [
+        "3d",
+        "character-sheet",
+        "storyboard",
+        "consistency",
+        "animation"
+      ]
     }
   ]
 }
