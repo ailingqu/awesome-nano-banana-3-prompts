@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--23-blue) ![Prompts](https://img.shields.io/badge/prompts-118-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-120-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**118 prompts** · 8 categories · last update **2026-12-23**
+**120 prompts** · 8 categories · last update **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Products & Brand](#products--brand) (10)
 - [Layers & Object Editing](#layers--object-editing) (14)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (6)
-- [Infographics & Knowledge](#infographics--knowledge) (12)
+- [Infographics & Knowledge](#infographics--knowledge) (14)
 - [Characters & Consistency](#characters--consistency) (8)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -3556,6 +3556,30 @@ by [Google Search Team](https://blog.google/products-and-platforms/products/sear
 
 ```text
 I was at a concert last night and was seated at the very top back row of the balcony but I could hear the violin perfectly. how do curved wooden ceilings bounce sound that far back? create a photorealistic image to help me understand how this works
+```
+
+<a id="nb3-0121"></a>
+
+### Five steps to expense reimbursement for new employees
+
+<img src="images/nb3-0121-1.webp" width="420" alt="Five steps to expense reimbursement for new employees">
+
+by [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#7229d310-f56a-405a-bbf1-12208e6d91b4) on note
+
+```text
+画像を作ってください。会社の経費精算の流れを、新入社員に配る横長の図解にしてください。手順は「1.領収書をもらう　2.精算システムに入力　3.上長が承認　4.経理が確認　5.給与と一緒に振込」の5つで、各手順に小さな絵と一言の注意（例：宛名は会社名、締めは毎月25日）を付けてください。日本語の文字は一字も間違えずに。
+```
+
+<a id="nb3-0122"></a>
+
+### Six months of stationery shop sales in a bar chart
+
+<img src="images/nb3-0122-1.webp" width="420" alt="Six months of stationery shop sales in a bar chart">
+
+by [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#a31bc78a-2db4-42b4-83c3-f23473059042) on note
+
+```text
+画像を作ってください。別の新しい画像です。小さな文房具店の上半期の売上を、朝礼で見せる1枚の図にしてください。数字は4月 128万円、5月 142万円、6月 97万円、7月 156万円、8月 133万円、9月 171万円です。棒グラフにして、各棒の上に金額を書き、合計と一番良かった月を大きく書いてください。棒の高さは数字の大きさに正確に合わせてください。
 ```
 
 ## Characters & Consistency

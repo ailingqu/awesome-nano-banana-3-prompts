@@ -3428,6 +3428,64 @@
         "consistency",
         "animation"
       ]
+    },
+    {
+      "id": "nb3-0121",
+      "title": "Five steps to expense reimbursement for new employees",
+      "title_zh": "新员工费用报销五步图解",
+      "category": "Infographics & Knowledge",
+      "prompt": "画像を作ってください。会社の経費精算の流れを、新入社員に配る横長の図解にしてください。手順は「1.領収書をもらう　2.精算システムに入力　3.上長が承認　4.経理が確認　5.給与と一緒に振込」の5つで、各手順に小さな絵と一言の注意（例：宛名は会社名、締めは毎月25日）を付けてください。日本語の文字は一字も間違えずに。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0121-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/clever_poppy42/n/n37ce31c949d4#7229d310-f56a-405a-bbf1-12208e6d91b4",
+        "author": {
+          "name": "ainow",
+          "handle": "clever_poppy42",
+          "profile_url": "https://note.com/clever_poppy42"
+        },
+        "article_likes": 34
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-24",
+      "tags": [
+        "workflow",
+        "infographic",
+        "japanese-typography"
+      ]
+    },
+    {
+      "id": "nb3-0122",
+      "title": "Six months of stationery shop sales in a bar chart",
+      "title_zh": "文具店半年销售图表与单月峰值标注",
+      "category": "Infographics & Knowledge",
+      "prompt": "画像を作ってください。別の新しい画像です。小さな文房具店の上半期の売上を、朝礼で見せる1枚の図にしてください。数字は4月 128万円、5月 142万円、6月 97万円、7月 156万円、8月 133万円、9月 171万円です。棒グラフにして、各棒の上に金額を書き、合計と一番良かった月を大きく書いてください。棒の高さは数字の大きさに正確に合わせてください。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0122-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/clever_poppy42/n/n37ce31c949d4#a31bc78a-2db4-42b4-83c3-f23473059042",
+        "author": {
+          "name": "ainow",
+          "handle": "clever_poppy42",
+          "profile_url": "https://note.com/clever_poppy42"
+        },
+        "article_likes": 34
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-24",
+      "tags": [
+        "bar-chart",
+        "data-visualization",
+        "japanese-typography"
+      ]
     }
   ]
 }

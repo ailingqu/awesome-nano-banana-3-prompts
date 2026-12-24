@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--23-blue) ![Prompts](https://img.shields.io/badge/prompts-118-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-120-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **118 条提示词** · 8 个分类 · 最近更新 **2026-12-23**
+共 **120 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@
 - [产品与品牌](#产品与品牌) (10)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (14)
 - [透明 PNG 与抠图](#透明-png-与抠图) (6)
-- [信息图与知识类](#信息图与知识类) (12)
+- [信息图与知识类](#信息图与知识类) (14)
 - [角色与一致性](#角色与一致性) (8)
 - [怎么用](#怎么用)
 
@@ -3556,6 +3556,30 @@ Generate a graphic of all the search queries in this video. Use a light blue and
 
 ```text
 I was at a concert last night and was seated at the very top back row of the balcony but I could hear the violin perfectly. how do curved wooden ceilings bounce sound that far back? create a photorealistic image to help me understand how this works
+```
+
+<a id="nb3-0121"></a>
+
+### 新员工费用报销五步图解
+
+<img src="images/nb3-0121-1.webp" width="420" alt="新员工费用报销五步图解">
+
+作者 [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#7229d310-f56a-405a-bbf1-12208e6d91b4) 来自 note
+
+```text
+画像を作ってください。会社の経費精算の流れを、新入社員に配る横長の図解にしてください。手順は「1.領収書をもらう　2.精算システムに入力　3.上長が承認　4.経理が確認　5.給与と一緒に振込」の5つで、各手順に小さな絵と一言の注意（例：宛名は会社名、締めは毎月25日）を付けてください。日本語の文字は一字も間違えずに。
+```
+
+<a id="nb3-0122"></a>
+
+### 文具店半年销售图表与单月峰值标注
+
+<img src="images/nb3-0122-1.webp" width="420" alt="文具店半年销售图表与单月峰值标注">
+
+作者 [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#a31bc78a-2db4-42b4-83c3-f23473059042) 来自 note
+
+```text
+画像を作ってください。別の新しい画像です。小さな文房具店の上半期の売上を、朝礼で見せる1枚の図にしてください。数字は4月 128万円、5月 142万円、6月 97万円、7月 156万円、8月 133万円、9月 171万円です。棒グラフにして、各棒の上に金額を書き、合計と一番良かった月を大きく書いてください。棒の高さは数字の大きさに正確に合わせてください。
 ```
 
 ## 角色与一致性
