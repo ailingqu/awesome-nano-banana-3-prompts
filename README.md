@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-125-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-127-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**125 prompts** · 8 categories · last update **2026-12-24**
+**127 prompts** · 8 categories · last update **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (20)
 - [Photography & Portraits](#photography--portraits) (28)
-- [Illustration & 3D](#illustration--3d) (20)
+- [Illustration & 3D](#illustration--3d) (22)
 - [Products & Brand](#products--brand) (10)
 - [Layers & Object Editing](#layers--object-editing) (17)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (8)
@@ -2166,6 +2166,31 @@ by [@eyishazyer](https://x.com/eyishazyer/status/2131344082450681997) on X · �
 
 ```text
 Build a miniature Swiss railway landscape inside this open vintage suitcase. Fill the lower compartment with green hills, a small red passenger train, curved railway tracks, miniature pine trees and three wooden alpine houses. Transform the inside of the upright lid into a painted mountain backdrop. Keep every miniature element within the suitcase boundaries. Preserve the original brown leather exterior, metal locks, carrying handle, camera angle and white background. Make it look like a real handcrafted scale model.
+```
+
+<a id="nb3-0128"></a>
+
+### Turn a pet photo into a watercolor Christmas card
+
+<img src="images/nb3-0128-1.webp" width="420" alt="Turn a pet photo into a watercolor Christmas card">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) on note · 📎 Needs an input image
+
+```text
+（ペットの写真を添付して）
+サンタの帽子をかぶって、暖炉とクリスマスツリーがある温かい部屋でくつろぐ水彩画イラスト風で作成して。
+```
+
+<a id="nb3-0129"></a>
+
+### Japanese New Year sticker pack with the @beadedpatch style
+
+<img src="images/nb3-0129-1.webp" width="420" alt="Japanese New Year sticker pack with the @beadedpatch style">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#109408c7-d19e-42ed-a13e-df66a71e1d9c) on note
+
+```text
+@Style のステッカーパックを鏡もち、だるま、初日の出、門松のお正月モチーフと「Happy New Year」の文字を使用して作成して
 ```
 
 ## Products & Brand

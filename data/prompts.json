@@ -3631,6 +3631,64 @@
         "mascot",
         "new-year"
       ]
+    },
+    {
+      "id": "nb3-0128",
+      "title": "Turn a pet photo into a watercolor Christmas card",
+      "title_zh": "把宠物照片变成壁炉旁的水彩圣诞贺卡",
+      "category": "Illustration & 3D",
+      "prompt": "（ペットの写真を添付して）\nサンタの帽子をかぶって、暖炉とクリスマスツリーがある温かい部屋でくつろぐ水彩画イラスト風で作成して。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0128-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 260
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-24",
+      "tags": [
+        "watercolor",
+        "pet",
+        "holiday-card"
+      ]
+    },
+    {
+      "id": "nb3-0129",
+      "title": "Japanese New Year sticker pack with the @beadedpatch style",
+      "title_zh": "用 @beadedpatch 串珠刺绣风格制作日式新年贴纸包",
+      "category": "Illustration & 3D",
+      "prompt": "@Style のステッカーパックを鏡もち、だるま、初日の出、門松のお正月モチーフと「Happy New Year」の文字を使用して作成して",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0129-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/n087053bd9ba7#109408c7-d19e-42ed-a13e-df66a71e1d9c",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 260
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-24",
+      "tags": [
+        "beadwork",
+        "sticker-pack",
+        "style-preset"
+      ]
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-125-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-127-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **125 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
+共 **127 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (20)
 - [摄影与人像](#摄影与人像) (28)
-- [插画与 3D](#插画与-3d) (20)
+- [插画与 3D](#插画与-3d) (22)
 - [产品与品牌](#产品与品牌) (10)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
 - [透明 PNG 与抠图](#透明-png-与抠图) (8)
@@ -2166,6 +2166,31 @@ generate_image(ToyBubbleDiorama(TOPIC))
 
 ```text
 Build a miniature Swiss railway landscape inside this open vintage suitcase. Fill the lower compartment with green hills, a small red passenger train, curved railway tracks, miniature pine trees and three wooden alpine houses. Transform the inside of the upright lid into a painted mountain backdrop. Keep every miniature element within the suitcase boundaries. Preserve the original brown leather exterior, metal locks, carrying handle, camera angle and white background. Make it look like a real handcrafted scale model.
+```
+
+<a id="nb3-0128"></a>
+
+### 把宠物照片变成壁炉旁的水彩圣诞贺卡
+
+<img src="images/nb3-0128-1.webp" width="420" alt="把宠物照片变成壁炉旁的水彩圣诞贺卡">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) 来自 note · 📎 需要上传参考图
+
+```text
+（ペットの写真を添付して）
+サンタの帽子をかぶって、暖炉とクリスマスツリーがある温かい部屋でくつろぐ水彩画イラスト風で作成して。
+```
+
+<a id="nb3-0129"></a>
+
+### 用 @beadedpatch 串珠刺绣风格制作日式新年贴纸包
+
+<img src="images/nb3-0129-1.webp" width="420" alt="用 @beadedpatch 串珠刺绣风格制作日式新年贴纸包">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#109408c7-d19e-42ed-a13e-df66a71e1d9c) 来自 note
+
+```text
+@Style のステッカーパックを鏡もち、だるま、初日の出、門松のお正月モチーフと「Happy New Year」の文字を使用して作成して
 ```
 
 ## 产品与品牌
