@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-127-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-128-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **127 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
+共 **128 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -23,7 +23,7 @@
 - [海报与字体排版](#海报与字体排版) (20)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (22)
-- [产品与品牌](#产品与品牌) (10)
+- [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
 - [透明 PNG 与抠图](#透明-png-与抠图) (8)
 - [信息图与知识类](#信息图与知识类) (14)
@@ -3027,6 +3027,19 @@ Professional sports logo for a fictitious Seattle basketball team called the Sea
 
 ```text
 Change the red nylon fabric of this backpack to muted olive green #556B2F. Replace the black zippers and carrying handle with tan leather details. Add a small embroidered cream-colored mountain emblem and the word 'NOMAD' beneath it on the upper front panel. Preserve the original backpack shape, stitching, pockets and camera angle.
+```
+
+<a id="nb3-0130"></a>
+
+### 调用已保存的 @accessory 风格重拍项链商品图
+
+<img src="images/nb3-0130-1.webp" width="420" alt="调用已保存的 @accessory 风格重拍项链商品图">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#f6f1378e-8685-4821-8682-585856779c07) 来自 note · 📎 需要上传参考图
+
+```text
+このネックレスの写真を、
+@accessory の雰囲気の商品写真にして。
 ```
 
 ## 图层拆分与局部编辑

@@ -3689,6 +3689,35 @@
         "sticker-pack",
         "style-preset"
       ]
+    },
+    {
+      "id": "nb3-0130",
+      "title": "Restyle a necklace photo with the saved @accessory preset",
+      "title_zh": "调用已保存的 @accessory 风格重拍项链商品图",
+      "category": "Products & Brand",
+      "prompt": "このネックレスの写真を、\n@accessory の雰囲気の商品写真にして。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0130-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/nc1568ff857f6#f6f1378e-8685-4821-8682-585856779c07",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 465
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-24",
+      "tags": [
+        "product-photography",
+        "jewelry",
+        "custom-style"
+      ]
     }
   ]
 }
