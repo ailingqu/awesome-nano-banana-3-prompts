@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-123-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-125-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **123 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
+共 **125 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (20)
 - [产品与品牌](#产品与品牌) (10)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
-- [透明 PNG 与抠图](#透明-png-与抠图) (6)
+- [透明 PNG 与抠图](#透明-png-与抠图) (8)
 - [信息图与知识类](#信息图与知识类) (14)
 - [角色与一致性](#角色与一致性) (8)
 - [怎么用](#怎么用)
@@ -3361,6 +3361,30 @@ Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in e
 
 ```text
 A die-cut sticker of a rocket launching
+```
+
+<a id="nb3-0126"></a>
+
+### 用 @fruitstickers 制作乒乓球社徽并展示上衣效果
+
+<img src="images/nb3-0126-1.webp" width="420" alt="用 @fruitstickers 制作乒乓球社徽并展示上衣效果">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#d1e12946-ec7a-4ffc-a5ec-0902bb68ebe5) 来自 note
+
+```text
+@fruitstickers を使って、卓球サークルのロゴを 1 つ作成して。背景は透明にして。
+```
+
+<a id="nb3-0127"></a>
+
+### 2027 羊年贺卡的吉祥小羊贴图
+
+<img src="images/nb3-0127-1.webp" width="420" alt="2027 羊年贺卡的吉祥小羊贴图">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#9a3cb96c-5619-4f5b-8ae0-c2ed8fe2f102) 来自 note
+
+```text
+2027 年の干支・未（ひつじ）をモチーフにした、縁起の良いキャラクターイラストを 1 つつくって。背景は透過（透明）にしてください。
 ```
 
 ## 信息图与知识类

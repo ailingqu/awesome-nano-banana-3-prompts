@@ -3573,6 +3573,64 @@
         "infographic",
         "before-and-after"
       ]
+    },
+    {
+      "id": "nb3-0126",
+      "title": "Table tennis club badge and T-shirt mockup with @fruitstickers",
+      "title_zh": "用 @fruitstickers 制作乒乓球社徽并展示上衣效果",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "@fruitstickers を使って、卓球サークルのロゴを 1 つ作成して。背景は透明にして。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0126-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/nc1568ff857f6#d1e12946-ec7a-4ffc-a5ec-0902bb68ebe5",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 465
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-24",
+      "tags": [
+        "cutout",
+        "club-badge",
+        "style-preset"
+      ]
+    },
+    {
+      "id": "nb3-0127",
+      "title": "Year of the Sheep mascot for a 2027 New Year card",
+      "title_zh": "2027 羊年贺卡的吉祥小羊贴图",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "2027 年の干支・未（ひつじ）をモチーフにした、縁起の良いキャラクターイラストを 1 つつくって。背景は透過（透明）にしてください。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0127-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/n087053bd9ba7#9a3cb96c-5619-4f5b-8ae0-c2ed8fe2f102",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 260
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-24",
+      "tags": [
+        "transparent-background",
+        "mascot",
+        "new-year"
+      ]
     }
   ]
 }

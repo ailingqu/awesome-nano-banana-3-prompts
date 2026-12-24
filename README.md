@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-123-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-125-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**123 prompts** · 8 categories · last update **2026-12-24**
+**125 prompts** · 8 categories · last update **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (20)
 - [Products & Brand](#products--brand) (10)
 - [Layers & Object Editing](#layers--object-editing) (17)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (6)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (8)
 - [Infographics & Knowledge](#infographics--knowledge) (14)
 - [Characters & Consistency](#characters--consistency) (8)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -3361,6 +3361,30 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 
 ```text
 A die-cut sticker of a rocket launching
+```
+
+<a id="nb3-0126"></a>
+
+### Table tennis club badge and T-shirt mockup with @fruitstickers
+
+<img src="images/nb3-0126-1.webp" width="420" alt="Table tennis club badge and T-shirt mockup with @fruitstickers">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#d1e12946-ec7a-4ffc-a5ec-0902bb68ebe5) on note
+
+```text
+@fruitstickers を使って、卓球サークルのロゴを 1 つ作成して。背景は透明にして。
+```
+
+<a id="nb3-0127"></a>
+
+### Year of the Sheep mascot for a 2027 New Year card
+
+<img src="images/nb3-0127-1.webp" width="420" alt="Year of the Sheep mascot for a 2027 New Year card">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#9a3cb96c-5619-4f5b-8ae0-c2ed8fe2f102) on note
+
+```text
+2027 年の干支・未（ひつじ）をモチーフにした、縁起の良いキャラクターイラストを 1 つつくって。背景は透過（透明）にしてください。
 ```
 
 ## Infographics & Knowledge
