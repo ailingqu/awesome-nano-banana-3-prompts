@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-120-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-123-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **120 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
+共 **123 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (20)
 - [产品与品牌](#产品与品牌) (10)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (14)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
 - [透明 PNG 与抠图](#透明-png-与抠图) (6)
 - [信息图与知识类](#信息图与知识类) (14)
 - [角色与一致性](#角色与一致性) (8)
@@ -3202,6 +3202,45 @@ redesign this wall with a modular slat wall storage system holding 2 road bikes,
 
 ```text
 Transform the yellow rubber duck into a transparent mechanical toy. Reveal miniature brass gears, springs, rotating mechanisms and a tiny motor inside its transparent body. Keep its orange beak, blue eyes, original silhouette and position in the water. Add realistic reflections and refraction through its transparent shell. Leave the bathtub, water, faucet and surrounding environment unchanged.
+```
+
+<a id="nb3-0123"></a>
+
+### 搬家实景改造为浅蓝沙发北欧客厅
+
+<img src="images/nb3-0123-1.webp" width="420" alt="搬家实景改造为浅蓝沙发北欧客厅">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#6e84495f-866f-4e15-bd01-4859e50d0ebb) 来自 note · 📎 需要上传参考图
+
+```text
+引っ越しをしました！
+家具を新調しようと思っているんだけど、この部屋のインテリアを、北欧風にして。
+ソファの色は淡いブルーで。
+```
+
+<a id="nb3-0124"></a>
+
+### 秋日拿铁海报换色并在碟边添加两根肉桂棒
+
+<img src="images/nb3-0124-1.webp" width="420" alt="秋日拿铁海报换色并在碟边添加两根肉桂棒">
+
+作者 [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#3e265547-d30b-45d9-a52d-75f3adcedcb1) 来自 note · 📎 需要上传参考图
+
+```text
+このデザインのレイアウトや文字はそのままで、白い背景部分を温かみのある濃い茶色に変えて、文字は読みやすいようにクリーム色にして。
+あと、ソーサーの右側にシナモンスティックを 2 本添えて。
+```
+
+<a id="nb3-0125"></a>
+
+### 仅替换流程图第三步的提示文字
+
+<img src="images/nb3-0125-1.webp" width="420" alt="仅替换流程图第三步的提示文字">
+
+作者 [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#2e2493d5-b245-403b-a002-dc9327d871ac) 来自 note · 📎 需要上传参考图
+
+```text
+画像を作ってください。この図解のうち、手順3の注意書きだけを「※差し戻されたら理由を見て再申請」に変えてください。それ以外の文字・絵・色・配置は一切変えないでください。
 ```
 
 ## 透明 PNG 与抠图

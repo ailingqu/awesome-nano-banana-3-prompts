@@ -3486,6 +3486,93 @@
         "data-visualization",
         "japanese-typography"
       ]
+    },
+    {
+      "id": "nb3-0123",
+      "title": "A Scandinavian living room with a pale blue sofa",
+      "title_zh": "搬家实景改造为浅蓝沙发北欧客厅",
+      "category": "Layers & Object Editing",
+      "prompt": "引っ越しをしました！\n家具を新調しようと思っているんだけど、この部屋のインテリアを、北欧風にして。\nソファの色は淡いブルーで。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0123-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/nc1568ff857f6#6e84495f-866f-4e15-bd01-4859e50d0ebb",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 465
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-24",
+      "tags": [
+        "interior-design",
+        "room-makeover",
+        "object-editing"
+      ]
+    },
+    {
+      "id": "nb3-0124",
+      "title": "Recolor a latte poster and add two cinnamon sticks",
+      "title_zh": "秋日拿铁海报换色并在碟边添加两根肉桂棒",
+      "category": "Layers & Object Editing",
+      "prompt": "このデザインのレイアウトや文字はそのままで、白い背景部分を温かみのある濃い茶色に変えて、文字は読みやすいようにクリーム色にして。\nあと、ソーサーの右側にシナモンスティックを 2 本添えて。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0124-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/google_gemini/n/nc1568ff857f6#3e265547-d30b-45d9-a52d-75f3adcedcb1",
+        "author": {
+          "name": "Gemini - Google の AI",
+          "handle": "google_gemini",
+          "profile_url": "https://note.com/google_gemini"
+        },
+        "article_likes": 465
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-24",
+      "tags": [
+        "poster",
+        "recoloring",
+        "object-editing"
+      ]
+    },
+    {
+      "id": "nb3-0125",
+      "title": "Replace a single note in step three of a process diagram",
+      "title_zh": "仅替换流程图第三步的提示文字",
+      "category": "Layers & Object Editing",
+      "prompt": "画像を作ってください。この図解のうち、手順3の注意書きだけを「※差し戻されたら理由を見て再申請」に変えてください。それ以外の文字・絵・色・配置は一切変えないでください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0125-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/clever_poppy42/n/n37ce31c949d4#2e2493d5-b245-403b-a002-dc9327d871ac",
+        "author": {
+          "name": "ainow",
+          "handle": "clever_poppy42",
+          "profile_url": "https://note.com/clever_poppy42"
+        },
+        "article_likes": 34
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-24",
+      "tags": [
+        "text-editing",
+        "infographic",
+        "before-and-after"
+      ]
     }
   ]
 }

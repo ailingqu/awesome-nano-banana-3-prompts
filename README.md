@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-120-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-123-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**120 prompts** · 8 categories · last update **2026-12-24**
+**123 prompts** · 8 categories · last update **2026-12-24**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (20)
 - [Products & Brand](#products--brand) (10)
-- [Layers & Object Editing](#layers--object-editing) (14)
+- [Layers & Object Editing](#layers--object-editing) (17)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (6)
 - [Infographics & Knowledge](#infographics--knowledge) (14)
 - [Characters & Consistency](#characters--consistency) (8)
@@ -3202,6 +3202,45 @@ by [@eyishazyer](https://x.com/eyishazyer/status/2131344077056626722) on X · �
 
 ```text
 Transform the yellow rubber duck into a transparent mechanical toy. Reveal miniature brass gears, springs, rotating mechanisms and a tiny motor inside its transparent body. Keep its orange beak, blue eyes, original silhouette and position in the water. Add realistic reflections and refraction through its transparent shell. Leave the bathtub, water, faucet and surrounding environment unchanged.
+```
+
+<a id="nb3-0123"></a>
+
+### A Scandinavian living room with a pale blue sofa
+
+<img src="images/nb3-0123-1.webp" width="420" alt="A Scandinavian living room with a pale blue sofa">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#6e84495f-866f-4e15-bd01-4859e50d0ebb) on note · 📎 Needs an input image
+
+```text
+引っ越しをしました！
+家具を新調しようと思っているんだけど、この部屋のインテリアを、北欧風にして。
+ソファの色は淡いブルーで。
+```
+
+<a id="nb3-0124"></a>
+
+### Recolor a latte poster and add two cinnamon sticks
+
+<img src="images/nb3-0124-1.webp" width="420" alt="Recolor a latte poster and add two cinnamon sticks">
+
+by [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#3e265547-d30b-45d9-a52d-75f3adcedcb1) on note · 📎 Needs an input image
+
+```text
+このデザインのレイアウトや文字はそのままで、白い背景部分を温かみのある濃い茶色に変えて、文字は読みやすいようにクリーム色にして。
+あと、ソーサーの右側にシナモンスティックを 2 本添えて。
+```
+
+<a id="nb3-0125"></a>
+
+### Replace a single note in step three of a process diagram
+
+<img src="images/nb3-0125-1.webp" width="420" alt="Replace a single note in step three of a process diagram">
+
+by [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#2e2493d5-b245-403b-a002-dc9327d871ac) on note · 📎 Needs an input image
+
+```text
+画像を作ってください。この図解のうち、手順3の注意書きだけを「※差し戻されたら理由を見て再申請」に変えてください。それ以外の文字・絵・色・配置は一切変えないでください。
 ```
 
 ## Transparent PNG & Cutouts
