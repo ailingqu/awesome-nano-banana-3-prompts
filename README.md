@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-134-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-135-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**134 prompts** · 8 categories · last update **2026-12-25**
+**135 prompts** · 8 categories · last update **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (20)
+- [Posters & Typography](#posters--typography) (21)
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (22)
 - [Products & Brand](#products--brand) (11)
@@ -802,6 +802,18 @@ by [@eyishazyer](https://x.com/eyishazyer/status/2131344072560509064) on X · �
 
 ```text
 Redesign only the vinyl record sleeve in this photograph. Replace the existing black background with dusty pink #D8A7B1 and the white geometric graphics with dark burgundy #541E32. Add the title 'LOST IN TIME' in bold condensed sans-serif typography across the top. Preserve the central circular opening, visible vinyl record, hand, fingernails, wall and original photographic perspective.
+```
+
+<a id="nb3-0137"></a>
+
+### Pudding poster with black Mincho type on #FFD93D yellow
+
+<img src="images/nb3-0137-1.webp" width="420" alt="Pudding poster with black Mincho type on #FFD93D yellow">
+
+by [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#27b60444-5083-4cd4-a481-059c2c4c44e3) on note
+
+```text
+背景色は#FFD93Dの黄色で統一し、黒い明朝体の太字で『期間限定』と大きく書かれたスイーツ店のポスター。中央にプリンの写真。グラフィックデザイン風のポスター
 ```
 
 ## Photography & Portraits

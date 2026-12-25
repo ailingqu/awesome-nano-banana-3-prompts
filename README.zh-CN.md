@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-134-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-135-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **134 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
+共 **135 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (20)
+- [海报与字体排版](#海报与字体排版) (21)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (22)
 - [产品与品牌](#产品与品牌) (11)
@@ -802,6 +802,18 @@ Generate a winter issue cover for VIBE magazine based on the style guide. The co
 
 ```text
 Redesign only the vinyl record sleeve in this photograph. Replace the existing black background with dusty pink #D8A7B1 and the white geometric graphics with dark burgundy #541E32. Add the title 'LOST IN TIME' in bold condensed sans-serif typography across the top. Preserve the central circular opening, visible vinyl record, hand, fingernails, wall and original photographic perspective.
+```
+
+<a id="nb3-0137"></a>
+
+### 布丁海报配黑色明朝体与 #FFD93D 黄色背景
+
+<img src="images/nb3-0137-1.webp" width="420" alt="布丁海报配黑色明朝体与 #FFD93D 黄色背景">
+
+作者 [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#27b60444-5083-4cd4-a481-059c2c4c44e3) 来自 note
+
+```text
+背景色は#FFD93Dの黄色で統一し、黒い明朝体の太字で『期間限定』と大きく書かれたスイーツ店のポスター。中央にプリンの写真。グラフィックデザイン風のポスター
 ```
 
 ## 摄影与人像

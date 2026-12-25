@@ -3899,6 +3899,36 @@
         "text-editing",
         "hex-color"
       ]
+    },
+    {
+      "id": "nb3-0137",
+      "title": "Pudding poster with black Mincho type on #FFD93D yellow",
+      "title_zh": "布丁海报配黑色明朝体与 #FFD93D 黄色背景",
+      "category": "Posters & Typography",
+      "prompt": "背景色は#FFD93Dの黄色で統一し、黒い明朝体の太字で『期間限定』と大きく書かれたスイーツ店のポスター。中央にプリンの写真。グラフィックデザイン風のポスター",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0137-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/real_robin5057/n/ndfab16ce046f#27b60444-5083-4cd4-a481-059c2c4c44e3",
+        "author": {
+          "name": "【AIラボ】便利なAIを紹介",
+          "handle": "real_robin5057",
+          "profile_url": "https://note.com/real_robin5057"
+        },
+        "article_likes": 36
+      },
+      "likes": null,
+      "posted": "2026-12-13",
+      "added": "2026-12-25",
+      "tags": [
+        "poster",
+        "japanese-typography",
+        "hex-color",
+        "dessert"
+      ]
     }
   ]
 }
