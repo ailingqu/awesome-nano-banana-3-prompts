@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-131-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-134-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**131 prompts** · 8 categories · last update **2026-12-25**
+**134 prompts** · 8 categories · last update **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (22)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (17)
+- [Layers & Object Editing](#layers--object-editing) (20)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (8)
@@ -3279,6 +3279,42 @@ by [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#2e2493d5-b245-403b-a0
 
 ```text
 画像を作ってください。この図解のうち、手順3の注意書きだけを「※差し戻されたら理由を見て再申請」に変えてください。それ以外の文字・絵・色・配置は一切変えないでください。
+```
+
+<a id="nb3-0134"></a>
+
+### Change the vertical lettering on a wooden café sign to OPEN
+
+<img src="images/nb3-0134-1.webp" width="300" alt="Change the vertical lettering on a wooden café sign to OPEN"> <img src="images/nb3-0134-2.webp" width="300" alt="Change the vertical lettering on a wooden café sign to OPEN">
+
+by [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#e3732857-cddd-4fd6-bd45-8fb27d7dff6e) on note · 📎 Needs an input image
+
+```text
+この画像の看板の文字だけを英語の『OPEN』に変えてください。レイアウトや文字の大きさ、背景は変えないでください
+```
+
+<a id="nb3-0135"></a>
+
+### Swap a white mug for an iced latte in an emerald glass
+
+<img src="images/nb3-0135-1.webp" width="300" alt="Swap a white mug for an iced latte in an emerald glass"> <img src="images/nb3-0135-2.webp" width="300" alt="Swap a white mug for an iced latte in an emerald glass">
+
+by [職人魂！](https://note.com/chic_sage5875/n/nb69099e60127#859fc018-8093-484d-b778-fe0b1bcb3561) on note · 📎 Needs an input image
+
+```text
+テーブルの質感、光の角度、クロワッサンの位置は一切変えずに、白いマグカップだけを『深いエメラルドグリーン（#047857）のガラス製グラスに入ったアイスラテ』に差し替えて
+```
+
+<a id="nb3-0136"></a>
+
+### Change a scarf to #2E7D32 and switch a bakery sign to CLOSED
+
+<img src="images/nb3-0136-1.webp" width="300" alt="Change a scarf to #2E7D32 and switch a bakery sign to CLOSED"> <img src="images/nb3-0136-2.webp" width="300" alt="Change a scarf to #2E7D32 and switch a bakery sign to CLOSED">
+
+by [凪](https://note.com/naginotes/n/nd17a1ee7cfc6#5110792a-cbd8-4bf1-98c3-77ffbda49fac) on note · 📎 Needs an input image
+
+```text
+1枚目の柴犬のポーズ、表情、背景のパン屋さんの建物は一切変えずに、赤いスカーフの色だけをHEXカラーコード「#2E7D32」の深い緑色に変更し、右上の青い看板の文字を「CLOSED」に変えてください。
 ```
 
 ## Transparent PNG & Cutouts

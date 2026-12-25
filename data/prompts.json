@@ -3809,6 +3809,96 @@
         "christmas",
         "cat"
       ]
+    },
+    {
+      "id": "nb3-0134",
+      "title": "Change the vertical lettering on a wooden café sign to OPEN",
+      "title_zh": "将咖啡店木牌上的竖排文字换成 OPEN",
+      "category": "Layers & Object Editing",
+      "prompt": "この画像の看板の文字だけを英語の『OPEN』に変えてください。レイアウトや文字の大きさ、背景は変えないでください",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0134-1.webp",
+        "images/nb3-0134-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/real_robin5057/n/ndfab16ce046f#e3732857-cddd-4fd6-bd45-8fb27d7dff6e",
+        "author": {
+          "name": "【AIラボ】便利なAIを紹介",
+          "handle": "real_robin5057",
+          "profile_url": "https://note.com/real_robin5057"
+        },
+        "article_likes": 36
+      },
+      "likes": null,
+      "posted": "2026-12-13",
+      "added": "2026-12-25",
+      "tags": [
+        "localization",
+        "text-editing",
+        "storefront"
+      ]
+    },
+    {
+      "id": "nb3-0135",
+      "title": "Swap a white mug for an iced latte in an emerald glass",
+      "title_zh": "把早餐白瓷杯换成装着冰拿铁的 #047857 绿色玻璃杯",
+      "category": "Layers & Object Editing",
+      "prompt": "テーブルの質感、光の角度、クロワッサンの位置は一切変えずに、白いマグカップだけを『深いエメラルドグリーン（#047857）のガラス製グラスに入ったアイスラテ』に差し替えて",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0135-1.webp",
+        "images/nb3-0135-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/chic_sage5875/n/nb69099e60127#859fc018-8093-484d-b778-fe0b1bcb3561",
+        "author": {
+          "name": "職人魂！",
+          "handle": "chic_sage5875",
+          "profile_url": "https://note.com/chic_sage5875"
+        },
+        "article_likes": 19
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-25",
+      "tags": [
+        "object-replacement",
+        "glass",
+        "hex-color"
+      ]
+    },
+    {
+      "id": "nb3-0136",
+      "title": "Change a scarf to #2E7D32 and switch a bakery sign to CLOSED",
+      "title_zh": "面包店门前的柴犬围巾改为 #2E7D32，招牌换成 CLOSED",
+      "category": "Layers & Object Editing",
+      "prompt": "1枚目の柴犬のポーズ、表情、背景のパン屋さんの建物は一切変えずに、赤いスカーフの色だけをHEXカラーコード「#2E7D32」の深い緑色に変更し、右上の青い看板の文字を「CLOSED」に変えてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0136-1.webp",
+        "images/nb3-0136-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/naginotes/n/nd17a1ee7cfc6#5110792a-cbd8-4bf1-98c3-77ffbda49fac",
+        "author": {
+          "name": "凪",
+          "handle": "naginotes",
+          "profile_url": "https://note.com/naginotes"
+        },
+        "article_likes": 14
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-25",
+      "tags": [
+        "object-editing",
+        "text-editing",
+        "hex-color"
+      ]
     }
   ]
 }

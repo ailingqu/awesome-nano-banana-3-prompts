@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-131-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-134-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **131 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
+共 **134 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (22)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (20)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (8)
@@ -3279,6 +3279,42 @@ Transform the yellow rubber duck into a transparent mechanical toy. Reveal minia
 
 ```text
 画像を作ってください。この図解のうち、手順3の注意書きだけを「※差し戻されたら理由を見て再申請」に変えてください。それ以外の文字・絵・色・配置は一切変えないでください。
+```
+
+<a id="nb3-0134"></a>
+
+### 将咖啡店木牌上的竖排文字换成 OPEN
+
+<img src="images/nb3-0134-1.webp" width="300" alt="将咖啡店木牌上的竖排文字换成 OPEN"> <img src="images/nb3-0134-2.webp" width="300" alt="将咖啡店木牌上的竖排文字换成 OPEN">
+
+作者 [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#e3732857-cddd-4fd6-bd45-8fb27d7dff6e) 来自 note · 📎 需要上传参考图
+
+```text
+この画像の看板の文字だけを英語の『OPEN』に変えてください。レイアウトや文字の大きさ、背景は変えないでください
+```
+
+<a id="nb3-0135"></a>
+
+### 把早餐白瓷杯换成装着冰拿铁的 #047857 绿色玻璃杯
+
+<img src="images/nb3-0135-1.webp" width="300" alt="把早餐白瓷杯换成装着冰拿铁的 #047857 绿色玻璃杯"> <img src="images/nb3-0135-2.webp" width="300" alt="把早餐白瓷杯换成装着冰拿铁的 #047857 绿色玻璃杯">
+
+作者 [職人魂！](https://note.com/chic_sage5875/n/nb69099e60127#859fc018-8093-484d-b778-fe0b1bcb3561) 来自 note · 📎 需要上传参考图
+
+```text
+テーブルの質感、光の角度、クロワッサンの位置は一切変えずに、白いマグカップだけを『深いエメラルドグリーン（#047857）のガラス製グラスに入ったアイスラテ』に差し替えて
+```
+
+<a id="nb3-0136"></a>
+
+### 面包店门前的柴犬围巾改为 #2E7D32，招牌换成 CLOSED
+
+<img src="images/nb3-0136-1.webp" width="300" alt="面包店门前的柴犬围巾改为 #2E7D32，招牌换成 CLOSED"> <img src="images/nb3-0136-2.webp" width="300" alt="面包店门前的柴犬围巾改为 #2E7D32，招牌换成 CLOSED">
+
+作者 [凪](https://note.com/naginotes/n/nd17a1ee7cfc6#5110792a-cbd8-4bf1-98c3-77ffbda49fac) 来自 note · 📎 需要上传参考图
+
+```text
+1枚目の柴犬のポーズ、表情、背景のパン屋さんの建物は一切変えずに、赤いスカーフの色だけをHEXカラーコード「#2E7D32」の深い緑色に変更し、右上の青い看板の文字を「CLOSED」に変えてください。
 ```
 
 ## 透明 PNG 与抠图
