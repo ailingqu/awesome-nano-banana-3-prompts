@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-129-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-131-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **129 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
+共 **131 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (22)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
-- [透明 PNG 与抠图](#透明-png-与抠图) (8)
+- [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (8)
 - [怎么用](#怎么用)
@@ -3423,6 +3423,30 @@ A die-cut sticker of a rocket launching
 
 ```text
 2027 年の干支・未（ひつじ）をモチーフにした、縁起の良いキャラクターイラストを 1 つつくって。背景は透過（透明）にしてください。
+```
+
+<a id="nb3-0132"></a>
+
+### 从野餐插画中单独抠出戴棕色贝雷帽的小狗
+
+<img src="images/nb3-0132-1.webp" width="420" alt="从野餐插画中单独抠出戴棕色贝雷帽的小狗">
+
+作者 [Makari｜AIイラスト](https://note.com/makari_5108010/n/nb16619fdf6fb#1b430df8-af70-4444-be4f-3cc991ce7e33) 来自 note · 📎 需要上传参考图
+
+```text
+画像中央にいる、茶色のベレー帽と緑色のベストを身につけた犬のキャラクターだけ切り抜いてください。
+```
+
+<a id="nb3-0133"></a>
+
+### 戴圣诞帽的白猫贴纸，透明背景与白色描边
+
+<img src="images/nb3-0133-1.webp" width="420" alt="戴圣诞帽的白猫贴纸，透明背景与白色描边">
+
+作者 [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#4a0cd210-fa86-4240-97e9-5e34780e8b75) 来自 note
+
+```text
+サンタの帽子をかぶった白い猫のステッカーを、透過背景で作ってください。外周に白い枠線を付けてください
 ```
 
 ## 信息图与知识类

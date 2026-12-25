@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-129-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-131-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**129 prompts** · 8 categories · last update **2026-12-25**
+**131 prompts** · 8 categories · last update **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (22)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (17)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (8)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (8)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -3423,6 +3423,30 @@ by [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#9a3cb
 
 ```text
 2027 年の干支・未（ひつじ）をモチーフにした、縁起の良いキャラクターイラストを 1 つつくって。背景は透過（透明）にしてください。
+```
+
+<a id="nb3-0132"></a>
+
+### Isolate the dog in a brown beret from a picnic illustration
+
+<img src="images/nb3-0132-1.webp" width="420" alt="Isolate the dog in a brown beret from a picnic illustration">
+
+by [Makari｜AIイラスト](https://note.com/makari_5108010/n/nb16619fdf6fb#1b430df8-af70-4444-be4f-3cc991ce7e33) on note · 📎 Needs an input image
+
+```text
+画像中央にいる、茶色のベレー帽と緑色のベストを身につけた犬のキャラクターだけ切り抜いてください。
+```
+
+<a id="nb3-0133"></a>
+
+### White cat in a Santa hat on a transparent background
+
+<img src="images/nb3-0133-1.webp" width="420" alt="White cat in a Santa hat on a transparent background">
+
+by [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab16ce046f#4a0cd210-fa86-4240-97e9-5e34780e8b75) on note
+
+```text
+サンタの帽子をかぶった白い猫のステッカーを、透過背景で作ってください。外周に白い枠線を付けてください
 ```
 
 ## Infographics & Knowledge

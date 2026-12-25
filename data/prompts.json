@@ -3750,6 +3750,65 @@
         "japanese-typography",
         "multiple-outputs"
       ]
+    },
+    {
+      "id": "nb3-0132",
+      "title": "Isolate the dog in a brown beret from a picnic illustration",
+      "title_zh": "从野餐插画中单独抠出戴棕色贝雷帽的小狗",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "画像中央にいる、茶色のベレー帽と緑色のベストを身につけた犬のキャラクターだけ切り抜いてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0132-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/makari_5108010/n/nb16619fdf6fb#1b430df8-af70-4444-be4f-3cc991ce7e33",
+        "author": {
+          "name": "Makari｜AIイラスト",
+          "handle": "makari_5108010",
+          "profile_url": "https://note.com/makari_5108010"
+        },
+        "article_likes": 289
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-25",
+      "tags": [
+        "cutout",
+        "object-isolation",
+        "illustration"
+      ]
+    },
+    {
+      "id": "nb3-0133",
+      "title": "White cat in a Santa hat on a transparent background",
+      "title_zh": "戴圣诞帽的白猫贴纸，透明背景与白色描边",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "サンタの帽子をかぶった白い猫のステッカーを、透過背景で作ってください。外周に白い枠線を付けてください",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0133-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/real_robin5057/n/ndfab16ce046f#4a0cd210-fa86-4240-97e9-5e34780e8b75",
+        "author": {
+          "name": "【AIラボ】便利なAIを紹介",
+          "handle": "real_robin5057",
+          "profile_url": "https://note.com/real_robin5057"
+        },
+        "article_likes": 36
+      },
+      "likes": null,
+      "posted": "2026-12-13",
+      "added": "2026-12-25",
+      "tags": [
+        "transparent-png",
+        "sticker",
+        "christmas",
+        "cat"
+      ]
     }
   ]
 }
