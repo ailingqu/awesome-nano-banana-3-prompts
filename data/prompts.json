@@ -3718,6 +3718,38 @@
         "jewelry",
         "custom-style"
       ]
+    },
+    {
+      "id": "nb3-0131",
+      "title": "Four layouts for a Japanese content workflow with a polar bear guide",
+      "title_zh": "北极熊带路的日文内容制作流程图，四种版式",
+      "category": "Infographics & Knowledge",
+      "prompt": "「AIを活用したコンテンツ制作の流れ」というタイトルで、日本語の図解画像を4枚生成してください。\n\n掲載内容とキャラクターデザインは共通にし、配色やレイアウトが異なる4種類のデザインを、それぞれ独立した画像として出力してください。\n\n【掲載内容】\n\nSTEP1：企画・アイデア出し\nテーマや伝えたいことを考える\n\nSTEP2：文章・構成の作成\nAIを活用して文章や構成を整える\n\nSTEP3：画像・動画の制作\nコンテンツに合った素材を作る\n\nSTEP4：SNS・noteへの投稿\n完成したコンテンツを発信する\n\n【キャラクター】\n\n・白くて丸っこい、ゆるキャラ風のしろくま\n・大きな丸い顔と小さな耳\n・短い手足、ころんとした体型\n・小さな黒い丸目、ほんのりピンク色の頬\n・首元にグリーンのスカーフを巻いている\n・各ステップに同じキャラクターを登場させる\n\n【各ステップのイラスト】\n\n・STEP1：ノートと鉛筆を持ってアイデアを考えている\n・STEP2：ノートパソコンで文章を作成している\n・STEP3：タブレットとペンでイラストを制作している\n・STEP4：スマートフォンを持って嬉しそうに投稿している\n\n【デザイン】\n\n・横長16:9\n・白を基調とした背景\n・シンプルでかわいいフラットイラスト\n・淡すぎず、視認性のよい配色\n・仕事の資料にも使えるデザイン\n・日本語の文字は正確に表示する\n・文字の大きさや余白にメリハリをつける\n・不要な装飾や飾り線は入れない\n・スマートフォンでも読みやすい構成",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0131-1.webp",
+        "images/nb3-0131-2.webp",
+        "images/nb3-0131-3.webp",
+        "images/nb3-0131-4.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/makari_5108010/n/nb16619fdf6fb#70a0917d-acd0-452a-8454-84f64cced8ed",
+        "author": {
+          "name": "Makari｜AIイラスト",
+          "handle": "makari_5108010",
+          "profile_url": "https://note.com/makari_5108010"
+        },
+        "article_likes": 289
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-25",
+      "tags": [
+        "infographic",
+        "japanese-typography",
+        "multiple-outputs"
+      ]
     }
   ]
 }

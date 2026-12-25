@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-128-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-129-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **128 条提示词** · 8 个分类 · 最近更新 **2026-12-24**
+共 **129 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (17)
 - [透明 PNG 与抠图](#透明-png-与抠图) (8)
-- [信息图与知识类](#信息图与知识类) (14)
+- [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (8)
 - [怎么用](#怎么用)
 
@@ -3681,6 +3681,62 @@ I was at a concert last night and was seated at the very top back row of the bal
 
 ```text
 画像を作ってください。別の新しい画像です。小さな文房具店の上半期の売上を、朝礼で見せる1枚の図にしてください。数字は4月 128万円、5月 142万円、6月 97万円、7月 156万円、8月 133万円、9月 171万円です。棒グラフにして、各棒の上に金額を書き、合計と一番良かった月を大きく書いてください。棒の高さは数字の大きさに正確に合わせてください。
+```
+
+<a id="nb3-0131"></a>
+
+### 北极熊带路的日文内容制作流程图，四种版式
+
+<img src="images/nb3-0131-1.webp" width="300" alt="北极熊带路的日文内容制作流程图，四种版式"> <img src="images/nb3-0131-2.webp" width="300" alt="北极熊带路的日文内容制作流程图，四种版式">
+
+作者 [Makari｜AIイラスト](https://note.com/makari_5108010/n/nb16619fdf6fb#70a0917d-acd0-452a-8454-84f64cced8ed) 来自 note
+
+```text
+「AIを活用したコンテンツ制作の流れ」というタイトルで、日本語の図解画像を4枚生成してください。
+
+掲載内容とキャラクターデザインは共通にし、配色やレイアウトが異なる4種類のデザインを、それぞれ独立した画像として出力してください。
+
+【掲載内容】
+
+STEP1：企画・アイデア出し
+テーマや伝えたいことを考える
+
+STEP2：文章・構成の作成
+AIを活用して文章や構成を整える
+
+STEP3：画像・動画の制作
+コンテンツに合った素材を作る
+
+STEP4：SNS・noteへの投稿
+完成したコンテンツを発信する
+
+【キャラクター】
+
+・白くて丸っこい、ゆるキャラ風のしろくま
+・大きな丸い顔と小さな耳
+・短い手足、ころんとした体型
+・小さな黒い丸目、ほんのりピンク色の頬
+・首元にグリーンのスカーフを巻いている
+・各ステップに同じキャラクターを登場させる
+
+【各ステップのイラスト】
+
+・STEP1：ノートと鉛筆を持ってアイデアを考えている
+・STEP2：ノートパソコンで文章を作成している
+・STEP3：タブレットとペンでイラストを制作している
+・STEP4：スマートフォンを持って嬉しそうに投稿している
+
+【デザイン】
+
+・横長16:9
+・白を基調とした背景
+・シンプルでかわいいフラットイラスト
+・淡すぎず、視認性のよい配色
+・仕事の資料にも使えるデザイン
+・日本語の文字は正確に表示する
+・文字の大きさや余白にメリハリをつける
+・不要な装飾や飾り線は入れない
+・スマートフォンでも読みやすい構成
 ```
 
 ## 角色与一致性

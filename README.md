@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--24-blue) ![Prompts](https://img.shields.io/badge/prompts-128-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-129-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**128 prompts** · 8 categories · last update **2026-12-24**
+**129 prompts** · 8 categories · last update **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (17)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (8)
-- [Infographics & Knowledge](#infographics--knowledge) (14)
+- [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (8)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -3681,6 +3681,62 @@ by [ainow](https://note.com/clever_poppy42/n/n37ce31c949d4#a31bc78a-2db4-42b4-83
 
 ```text
 画像を作ってください。別の新しい画像です。小さな文房具店の上半期の売上を、朝礼で見せる1枚の図にしてください。数字は4月 128万円、5月 142万円、6月 97万円、7月 156万円、8月 133万円、9月 171万円です。棒グラフにして、各棒の上に金額を書き、合計と一番良かった月を大きく書いてください。棒の高さは数字の大きさに正確に合わせてください。
+```
+
+<a id="nb3-0131"></a>
+
+### Four layouts for a Japanese content workflow with a polar bear guide
+
+<img src="images/nb3-0131-1.webp" width="300" alt="Four layouts for a Japanese content workflow with a polar bear guide"> <img src="images/nb3-0131-2.webp" width="300" alt="Four layouts for a Japanese content workflow with a polar bear guide">
+
+by [Makari｜AIイラスト](https://note.com/makari_5108010/n/nb16619fdf6fb#70a0917d-acd0-452a-8454-84f64cced8ed) on note
+
+```text
+「AIを活用したコンテンツ制作の流れ」というタイトルで、日本語の図解画像を4枚生成してください。
+
+掲載内容とキャラクターデザインは共通にし、配色やレイアウトが異なる4種類のデザインを、それぞれ独立した画像として出力してください。
+
+【掲載内容】
+
+STEP1：企画・アイデア出し
+テーマや伝えたいことを考える
+
+STEP2：文章・構成の作成
+AIを活用して文章や構成を整える
+
+STEP3：画像・動画の制作
+コンテンツに合った素材を作る
+
+STEP4：SNS・noteへの投稿
+完成したコンテンツを発信する
+
+【キャラクター】
+
+・白くて丸っこい、ゆるキャラ風のしろくま
+・大きな丸い顔と小さな耳
+・短い手足、ころんとした体型
+・小さな黒い丸目、ほんのりピンク色の頬
+・首元にグリーンのスカーフを巻いている
+・各ステップに同じキャラクターを登場させる
+
+【各ステップのイラスト】
+
+・STEP1：ノートと鉛筆を持ってアイデアを考えている
+・STEP2：ノートパソコンで文章を作成している
+・STEP3：タブレットとペンでイラストを制作している
+・STEP4：スマートフォンを持って嬉しそうに投稿している
+
+【デザイン】
+
+・横長16:9
+・白を基調とした背景
+・シンプルでかわいいフラットイラスト
+・淡すぎず、視認性のよい配色
+・仕事の資料にも使えるデザイン
+・日本語の文字は正確に表示する
+・文字の大きさや余白にメリハリをつける
+・不要な装飾や飾り線は入れない
+・スマートフォンでも読みやすい構成
 ```
 
 ## Characters & Consistency
