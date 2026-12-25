@@ -3929,6 +3929,91 @@
         "hex-color",
         "dessert"
       ]
+    },
+    {
+      "id": "nb3-0138",
+      "title": "Shiba Inu at a sunset café with a handwritten Japanese menu",
+      "title_zh": "黄昏咖啡馆里的柴犬、手写日文菜单与深绿陶杯",
+      "category": "Illustration & 3D",
+      "prompt": "夕暮れのレトロな日本風カフェのカウンター席で、ノートPCを開いて作業する柴犬のイラスト。手前の木製テーブルには正確なHEXカラーコード「#1B4D3E」（深緑）の陶器マグカップとクロワッサンが載ったお皿を置き、奥の壁の黒板メニューには「本日のおすすめ：深煎りブレンド 480円」と正確な日本語の手書き風文字を入れる。窓の外には夕焼けの街並みが広がっている。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0138-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/naginotes/n/nd17a1ee7cfc6#c9a30ee8-7501-4b28-8730-551d21de3aef",
+        "author": {
+          "name": "凪",
+          "handle": "naginotes",
+          "profile_url": "https://note.com/naginotes"
+        },
+        "article_likes": 14
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-25",
+      "tags": [
+        "illustration",
+        "japanese-typography",
+        "hex-color"
+      ]
+    },
+    {
+      "id": "nb3-0139",
+      "title": "Four dancers under a full moon in a stippled storybook illustration",
+      "title_zh": "满月下四人环舞的粉彩点绘故事书插画",
+      "category": "Illustration & 3D",
+      "prompt": "Four elegant adult women dancing hand in hand beneath a luminous full moon, romantic vintage storybook illustration, fine stardust stippling, soft pastel painting, delicate airbrush blending, graceful simplified facial features, subtle rosy cheeks, flowing hair, silver, ivory and dusty-blue evening gowns adorned with pearls and delicate embroidery.\n\nFine pigment stippling follows the tonal structure of the painted forms, powdery pastel skin, softly blended contours, delicate pearlescent highlights concentrated on jewelry and embroidered fabrics.\n\nDeep midnight indigo sky with scattered tiny stars, soft moonlit glow, muted harmonious colors, graceful circular movement, overlapping foreground figures, spacious upper composition, dreamy and poetic atmosphere.\n\nA small deep-blue dot followed by ultra-thin white text “DeepBlue” in the bottom-left corner. --ar 3:4",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0139-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/DeepBlueX0/status/2136307474101915789",
+        "author": {
+          "name": "DeepBlue深藍",
+          "handle": "DeepBlueX0",
+          "profile_url": "https://x.com/DeepBlueX0"
+        }
+      },
+      "likes": 1,
+      "posted": "2026-12-25",
+      "added": "2026-12-25",
+      "tags": [
+        "storybook",
+        "pastel",
+        "moonlight"
+      ]
+    },
+    {
+      "id": "nb3-0140",
+      "title": "A squishy toy imagined by Jeffrey Emanuel’s daughter",
+      "title_zh": "Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具",
+      "category": "Illustration & 3D",
+      "prompt": "Now make me a squishy that has:\n1) The head of a zebra\n2) the body of a monkey\n3) the legs of a kangaroo",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0140-1.webp"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/doodlestein/status/2131893436005372209",
+        "author": {
+          "name": "Jeffrey Emanuel",
+          "handle": "doodlestein",
+          "profile_url": "https://x.com/doodlestein"
+        }
+      },
+      "likes": 23,
+      "posted": "2026-12-12",
+      "added": "2026-12-25",
+      "tags": [
+        "toy",
+        "hybrid-animals",
+        "3d"
+      ]
     }
   ]
 }

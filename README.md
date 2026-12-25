@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-135-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-138-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**135 prompts** · 8 categories · last update **2026-12-25**
+**138 prompts** · 8 categories · last update **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (21)
 - [Photography & Portraits](#photography--portraits) (28)
-- [Illustration & 3D](#illustration--3d) (22)
+- [Illustration & 3D](#illustration--3d) (25)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (20)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
@@ -1750,6 +1750,21 @@ by [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131010870956404897) on X
 A magnificent extraterrestrial imperial capital surrounded by endless golden deserts, towering obsidian pyramids, colossal mechanical statues, sophisticated alien spacecraft hovering above ancient ceremonial avenues, thousands of citizens gathered beneath enormous banners, atmospheric sandstorms, monumental composition, sophisticated production design, cinematic space opera realism.
 ```
 
+<a id="nb3-0140"></a>
+
+### A squishy toy imagined by Jeffrey Emanuel’s daughter
+
+<img src="images/nb3-0140-1.webp" width="420" alt="A squishy toy imagined by Jeffrey Emanuel’s daughter">
+
+by [@doodlestein](https://x.com/doodlestein/status/2131893436005372209) on X · ❤️ 23 likes (when collected)
+
+```text
+Now make me a squishy that has:
+1) The head of a zebra
+2) the body of a monkey
+3) the legs of a kangaroo
+```
+
 <a id="nb3-0116"></a>
 
 ### Semi-realistic elf ranger on a frosty wooden pier in winter fog
@@ -2077,6 +2092,28 @@ t      :: "____________"          ← the only thing you ever write
 
 </details>
 
+<a id="nb3-0139"></a>
+
+### Four dancers under a full moon in a stippled storybook illustration
+
+<img src="images/nb3-0139-1.webp" width="420" alt="Four dancers under a full moon in a stippled storybook illustration">
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0/status/2136307474101915789) on X · ❤️ 1 likes (when collected)
+
+<details><summary>Prompt</summary>
+
+```text
+Four elegant adult women dancing hand in hand beneath a luminous full moon, romantic vintage storybook illustration, fine stardust stippling, soft pastel painting, delicate airbrush blending, graceful simplified facial features, subtle rosy cheeks, flowing hair, silver, ivory and dusty-blue evening gowns adorned with pearls and delicate embroidery.
+
+Fine pigment stippling follows the tonal structure of the painted forms, powdery pastel skin, softly blended contours, delicate pearlescent highlights concentrated on jewelry and embroidered fabrics.
+
+Deep midnight indigo sky with scattered tiny stars, soft moonlit glow, muted harmonious colors, graceful circular movement, overlapping foreground figures, spacious upper composition, dreamy and poetic atmosphere.
+
+A small deep-blue dot followed by ultra-thin white text “DeepBlue” in the bottom-left corner. --ar 3:4
+```
+
+</details>
+
 <a id="nb3-0008"></a>
 
 ### Observatory inside a crystal geode (8K)
@@ -2203,6 +2240,18 @@ by [Gemini - Google の AI](https://note.com/google_gemini/n/n087053bd9ba7#10940
 
 ```text
 @Style のステッカーパックを鏡もち、だるま、初日の出、門松のお正月モチーフと「Happy New Year」の文字を使用して作成して
+```
+
+<a id="nb3-0138"></a>
+
+### Shiba Inu at a sunset café with a handwritten Japanese menu
+
+<img src="images/nb3-0138-1.webp" width="420" alt="Shiba Inu at a sunset café with a handwritten Japanese menu">
+
+by [凪](https://note.com/naginotes/n/nd17a1ee7cfc6#c9a30ee8-7501-4b28-8730-551d21de3aef) on note
+
+```text
+夕暮れのレトロな日本風カフェのカウンター席で、ノートPCを開いて作業する柴犬のイラスト。手前の木製テーブルには正確なHEXカラーコード「#1B4D3E」（深緑）の陶器マグカップとクロワッサンが載ったお皿を置き、奥の壁の黒板メニューには「本日のおすすめ：深煎りブレンド 480円」と正確な日本語の手書き風文字を入れる。窓の外には夕焼けの街並みが広がっている。
 ```
 
 ## Products & Brand

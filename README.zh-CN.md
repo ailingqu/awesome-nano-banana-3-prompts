@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-135-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-138-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **135 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
+共 **138 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (21)
 - [摄影与人像](#摄影与人像) (28)
-- [插画与 3D](#插画与-3d) (22)
+- [插画与 3D](#插画与-3d) (25)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (20)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
@@ -1750,6 +1750,21 @@ PALETTE: molten gold, silver, ivory, pale grey.
 A magnificent extraterrestrial imperial capital surrounded by endless golden deserts, towering obsidian pyramids, colossal mechanical statues, sophisticated alien spacecraft hovering above ancient ceremonial avenues, thousands of citizens gathered beneath enormous banners, atmospheric sandstorms, monumental composition, sophisticated production design, cinematic space opera realism.
 ```
 
+<a id="nb3-0140"></a>
+
+### Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具
+
+<img src="images/nb3-0140-1.webp" width="420" alt="Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具">
+
+作者 [@doodlestein](https://x.com/doodlestein/status/2131893436005372209) 来自 X · ❤️ 23 赞（收录时）
+
+```text
+Now make me a squishy that has:
+1) The head of a zebra
+2) the body of a monkey
+3) the legs of a kangaroo
+```
+
 <a id="nb3-0116"></a>
 
 ### 冬晨迷雾木码头上的精灵游侠半写实全身插画
@@ -2077,6 +2092,28 @@ t      :: "____________"          ← the only thing you ever write
 
 </details>
 
+<a id="nb3-0139"></a>
+
+### 满月下四人环舞的粉彩点绘故事书插画
+
+<img src="images/nb3-0139-1.webp" width="420" alt="满月下四人环舞的粉彩点绘故事书插画">
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0/status/2136307474101915789) 来自 X · ❤️ 1 赞（收录时）
+
+<details><summary>提示词</summary>
+
+```text
+Four elegant adult women dancing hand in hand beneath a luminous full moon, romantic vintage storybook illustration, fine stardust stippling, soft pastel painting, delicate airbrush blending, graceful simplified facial features, subtle rosy cheeks, flowing hair, silver, ivory and dusty-blue evening gowns adorned with pearls and delicate embroidery.
+
+Fine pigment stippling follows the tonal structure of the painted forms, powdery pastel skin, softly blended contours, delicate pearlescent highlights concentrated on jewelry and embroidered fabrics.
+
+Deep midnight indigo sky with scattered tiny stars, soft moonlit glow, muted harmonious colors, graceful circular movement, overlapping foreground figures, spacious upper composition, dreamy and poetic atmosphere.
+
+A small deep-blue dot followed by ultra-thin white text “DeepBlue” in the bottom-left corner. --ar 3:4
+```
+
+</details>
+
 <a id="nb3-0008"></a>
 
 ### 晶洞里的天文台（8K）
@@ -2203,6 +2240,18 @@ Build a miniature Swiss railway landscape inside this open vintage suitcase. Fil
 
 ```text
 @Style のステッカーパックを鏡もち、だるま、初日の出、門松のお正月モチーフと「Happy New Year」の文字を使用して作成して
+```
+
+<a id="nb3-0138"></a>
+
+### 黄昏咖啡馆里的柴犬、手写日文菜单与深绿陶杯
+
+<img src="images/nb3-0138-1.webp" width="420" alt="黄昏咖啡馆里的柴犬、手写日文菜单与深绿陶杯">
+
+作者 [凪](https://note.com/naginotes/n/nd17a1ee7cfc6#c9a30ee8-7501-4b28-8730-551d21de3aef) 来自 note
+
+```text
+夕暮れのレトロな日本風カフェのカウンター席で、ノートPCを開いて作業する柴犬のイラスト。手前の木製テーブルには正確なHEXカラーコード「#1B4D3E」（深緑）の陶器マグカップとクロワッサンが載ったお皿を置き、奥の壁の黒板メニューには「本日のおすすめ：深煎りブレンド 480円」と正確な日本語の手書き風文字を入れる。窓の外には夕焼けの街並みが広がっている。
 ```
 
 ## 产品与品牌
