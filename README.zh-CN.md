@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-143-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-146-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **143 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
+共 **146 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (22)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
-- [角色与一致性](#角色与一致性) (8)
+- [角色与一致性](#角色与一致性) (11)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -4140,6 +4140,50 @@ Avoid excessive retouching, artificial perfection, CGI aesthetics, text and wate
 
 ```text
 Generate an image of a woman wearing white pants, a navy blue shirt, a cropped trench coat, and black boots. She's carrying a black bag. The outline of the woman is cropped against a piece of cardstock with a giant paperclip attached at the top.
+```
+
+<a id="nb3-0146"></a>
+
+### 用预存的 @notecat_manga 风格重绘路灯下的猫
+
+<img src="images/nb3-0146-1.webp" width="300" alt="用预存的 @notecat_manga 风格重绘路灯下的猫"> <img src="images/nb3-0146-2.webp" width="300" alt="用预存的 @notecat_manga 风格重绘路灯下的猫">
+
+作者 [たる＠もう師走！ハリキッてコツコツゆるりと駆け抜けます🎵](https://note.com/taruneko2610/n/ne1cea34ce455#93c26a63-5de2-482d-a8d5-31d14aa0e638) 来自 note · 📎 需要上传参考图
+
+```text
+この画像に、@notecat_mangaスタイルを適用して！
+```
+
+<a id="nb3-0147"></a>
+
+### 让参考角色在旧书店的午后阳光下修复怀表
+
+<img src="images/nb3-0147-1.webp" width="420" alt="让参考角色在旧书店的午后阳光下修复怀表">
+
+作者 [モノウサギ](https://note.com/monousagi/n/nced2ed21002c#3a801eae-de59-4e2d-a310-8fdc9df17a0a) 来自 note · 📎 需要上传参考图
+
+```text
+古書店での日常
+
+参照画像のキャラクターが、自身の営む古書店のカウンターで、古い懐中時計を修復しているシーンを生成してください。
+
+窓から午後の柔らかな日差しが入り、周囲には古書や骨董品が並んでいます。彼女は真剣な表情で作業に集中しています。
+
+元画像のキャラクターデザイン、髪型、髪飾り、衣装、画風を維持してください。
+
+斜め横から見た構図で、横長のイラストにしてください。
+```
+
+<a id="nb3-0148"></a>
+
+### 同一只爱心脸颊小青蛙在咖啡馆读书的两版插画
+
+<img src="images/nb3-0148-1.webp" width="420" alt="同一只爱心脸颊小青蛙在咖啡馆读书的两版插画">
+
+作者 [ハル | AI活用沼](https://note.com/haru_ai_numa/n/n8374f91aedb7#53b5ac10-b15e-4bf7-badb-b09258c6ca99) 来自 note · 📎 需要上传参考图
+
+```text
+このキャラクターがカフェで本を読んでいる画像を生成して。顔や色、体形、絵柄の特徴は参照画像に合わせて
 ```
 
 ## 怎么用

@@ -4160,6 +4160,94 @@
         "bakery",
         "illustration"
       ]
+    },
+    {
+      "id": "nb3-0146",
+      "title": "Apply a saved @notecat_manga style to a cat on a lamplit park path",
+      "title_zh": "用预存的 @notecat_manga 风格重绘路灯下的猫",
+      "category": "Characters & Consistency",
+      "prompt": "この画像に、@notecat_mangaスタイルを適用して！",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0146-1.webp",
+        "images/nb3-0146-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "たる＠もう師走！ハリキッてコツコツゆるりと駆け抜けます🎵",
+          "handle": "taruneko2610",
+          "profile_url": "https://note.com/taruneko2610"
+        },
+        "url": "https://note.com/taruneko2610/n/ne1cea34ce455#93c26a63-5de2-482d-a8d5-31d14aa0e638",
+        "article_likes": 7
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-26",
+      "tags": [
+        "style-reference",
+        "cat",
+        "night"
+      ]
+    },
+    {
+      "id": "nb3-0147",
+      "title": "The same character repairing a pocket watch in a secondhand bookshop",
+      "title_zh": "让参考角色在旧书店的午后阳光下修复怀表",
+      "category": "Characters & Consistency",
+      "prompt": "古書店での日常\n\n参照画像のキャラクターが、自身の営む古書店のカウンターで、古い懐中時計を修復しているシーンを生成してください。\n\n窓から午後の柔らかな日差しが入り、周囲には古書や骨董品が並んでいます。彼女は真剣な表情で作業に集中しています。\n\n元画像のキャラクターデザイン、髪型、髪飾り、衣装、画風を維持してください。\n\n斜め横から見た構図で、横長のイラストにしてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0147-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "モノウサギ",
+          "handle": "monousagi",
+          "profile_url": "https://note.com/monousagi"
+        },
+        "url": "https://note.com/monousagi/n/nced2ed21002c#3a801eae-de59-4e2d-a310-8fdc9df17a0a",
+        "article_likes": 5
+      },
+      "likes": null,
+      "posted": "2026-12-18",
+      "added": "2026-12-26",
+      "tags": [
+        "character-reference",
+        "bookshop",
+        "scene"
+      ]
+    },
+    {
+      "id": "nb3-0148",
+      "title": "Two café reading scenes based on the same frog character",
+      "title_zh": "同一只爱心脸颊小青蛙在咖啡馆读书的两版插画",
+      "category": "Characters & Consistency",
+      "prompt": "このキャラクターがカフェで本を読んでいる画像を生成して。顔や色、体形、絵柄の特徴は参照画像に合わせて",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0148-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "ハル | AI活用沼",
+          "handle": "haru_ai_numa",
+          "profile_url": "https://note.com/haru_ai_numa"
+        },
+        "url": "https://note.com/haru_ai_numa/n/n8374f91aedb7#53b5ac10-b15e-4bf7-badb-b09258c6ca99",
+        "article_likes": 3
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-26",
+      "tags": [
+        "reference-image",
+        "frog",
+        "variations"
+      ]
     }
   ]
 }

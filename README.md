@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-143-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-146-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**143 prompts** · 8 categories · last update **2026-12-26**
+**146 prompts** · 8 categories · last update **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (22)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
-- [Characters & Consistency](#characters--consistency) (8)
+- [Characters & Consistency](#characters--consistency) (11)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4140,6 +4140,50 @@ by [Katie Nguyen (Google)](https://cloud.google.com/blog/topics/developers-pract
 
 ```text
 Generate an image of a woman wearing white pants, a navy blue shirt, a cropped trench coat, and black boots. She's carrying a black bag. The outline of the woman is cropped against a piece of cardstock with a giant paperclip attached at the top.
+```
+
+<a id="nb3-0146"></a>
+
+### Apply a saved @notecat_manga style to a cat on a lamplit park path
+
+<img src="images/nb3-0146-1.webp" width="300" alt="Apply a saved @notecat_manga style to a cat on a lamplit park path"> <img src="images/nb3-0146-2.webp" width="300" alt="Apply a saved @notecat_manga style to a cat on a lamplit park path">
+
+by [たる＠もう師走！ハリキッてコツコツゆるりと駆け抜けます🎵](https://note.com/taruneko2610/n/ne1cea34ce455#93c26a63-5de2-482d-a8d5-31d14aa0e638) on note · 📎 Needs an input image
+
+```text
+この画像に、@notecat_mangaスタイルを適用して！
+```
+
+<a id="nb3-0147"></a>
+
+### The same character repairing a pocket watch in a secondhand bookshop
+
+<img src="images/nb3-0147-1.webp" width="420" alt="The same character repairing a pocket watch in a secondhand bookshop">
+
+by [モノウサギ](https://note.com/monousagi/n/nced2ed21002c#3a801eae-de59-4e2d-a310-8fdc9df17a0a) on note · 📎 Needs an input image
+
+```text
+古書店での日常
+
+参照画像のキャラクターが、自身の営む古書店のカウンターで、古い懐中時計を修復しているシーンを生成してください。
+
+窓から午後の柔らかな日差しが入り、周囲には古書や骨董品が並んでいます。彼女は真剣な表情で作業に集中しています。
+
+元画像のキャラクターデザイン、髪型、髪飾り、衣装、画風を維持してください。
+
+斜め横から見た構図で、横長のイラストにしてください。
+```
+
+<a id="nb3-0148"></a>
+
+### Two café reading scenes based on the same frog character
+
+<img src="images/nb3-0148-1.webp" width="420" alt="Two café reading scenes based on the same frog character">
+
+by [ハル | AI活用沼](https://note.com/haru_ai_numa/n/n8374f91aedb7#53b5ac10-b15e-4bf7-badb-b09258c6ca99) on note · 📎 Needs an input image
+
+```text
+このキャラクターがカフェで本を読んでいる画像を生成して。顔や色、体形、絵柄の特徴は参照画像に合わせて
 ```
 
 ## How to use these prompts
