@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-146-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-148-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **146 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
+共 **148 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (21)
+- [海报与字体排版](#海报与字体排版) (23)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (28)
 - [产品与品牌](#产品与品牌) (11)
@@ -814,6 +814,40 @@ Redesign only the vinyl record sleeve in this photograph. Replace the existing b
 
 ```text
 背景色は#FFD93Dの黄色で統一し、黒い明朝体の太字で『期間限定』と大きく書かれたスイーツ店のポスター。中央にプリンの写真。グラフィックデザイン風のポスター
+```
+
+<a id="nb3-0149"></a>
+
+### 圣诞促销横幅中的北欧剪纸松林与两只红鸟
+
+<img src="images/nb3-0149-1.webp" width="420" alt="圣诞促销横幅中的北欧剪纸松林与两只红鸟">
+
+作者 [いなほ｜Webデザイナー](https://note.com/inaho_designer/n/n4e63f805d8c3#568decee-5ac4-48bb-be8f-d058a17fd60e) 来自 note
+
+```text
+北欧雑貨店のクリスマスセールのバナー。横長16:9。北欧のテキスタイルのような、素朴で暖かいテイスト。
+【主役】色紙をハサミで切って貼ったようなイラスト。形の違う大きなモミの木を5本、画面の左から中央に重ねて並べる。木の中は葉、線、三角、木の実など、一本ずつ違う単純な模様で埋める。一番大きな木の上は画面の外にはみ出す。木の間に赤い小鳥を2羽。切り口は少し不揃いに。
+【文字のデザイン】右側に、同じ色紙をハサミで切ったような太い手作りの文字で「CHRIST」「MAS」「SALE」を3行、左揃えで1つの塊に組む。1文字ずつ幅と角度が少し違う。「MAS」のAは小さなモミの木の形にする。文字の塊は画面の3分の1ほど。
+【小さな文字】文字の塊の下に、左端をそろえて「MAX 50% OFF」を太くはっきり読める大きさで、その下に小さく「12.18 – 12.25」。
+【配色】背景は淡く澄んだ水色 #D6E9EE の無地。木は深い緑 #12523F、青 #1F4E8C、白。小鳥と木の実は赤 #D8321F。文字は深い緑で、「SALE」だけ赤。
+【避けること】ベージュ、茶色、金色、くすんだ色、雪の結晶、家、トナカイ、サンタ、背景に散らばった飾り、立体的な影、指定以外の文字。
+```
+
+<a id="nb3-0150"></a>
+
+### 深绿底圣诞促销横幅，浅紫字母拼出星星与杉树
+
+<img src="images/nb3-0150-1.webp" width="420" alt="深绿底圣诞促销横幅，浅紫字母拼出星星与杉树">
+
+作者 [いなほ｜Webデザイナー](https://note.com/inaho_designer/n/n4e63f805d8c3#d3ff6f4c-3706-47fb-b7b9-ab815edad697) 来自 note
+
+```text
+文字そのものが主役の、クリスマスセールのバナー。横長16:9。既成のフォントは使わず、レタリング作家が一から描いた文字にする。
+【文字の作り方】「CHRISTMAS」「SALE」の2行を、画面の端から端まで、パズルのようにすき間なく詰め込む。1文字ずつ幅も高さも変えて、となりの文字のへこみに次の文字がはまり込む。太い扁平な形で、線の端は少しふくらむ。Aの穴は小さなモミの木の形、Rの穴は星の形にする。文字の一部は画面の外に少しはみ出すが、「CHRISTMAS SALE」と正しく読めること。
+【小さな文字】文字と文字の間の狭い空間に、小さく「MAX 50% OFF」と「12.18 – 12.25」を一つずつ。
+【配色】2色だけ。背景は濃い緑 #0B4A32 を画面の7割、文字は淡いライラック #CDB4E8。
+【仕上げ】シルクスクリーン印刷のような、平らで澄んだ色面。
+【避けること】赤、ベージュ、茶色がかった色、金色、影、立体表現、文字のまわりの飾り、指定以外の文字。
 ```
 
 ## 摄影与人像
