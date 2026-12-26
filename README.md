@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-138-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-140-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**138 prompts** · 8 categories · last update **2026-12-25**
+**140 prompts** · 8 categories · last update **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (25)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (20)
+- [Layers & Object Editing](#layers--object-editing) (22)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (8)
@@ -3376,6 +3376,30 @@ by [凪](https://note.com/naginotes/n/nd17a1ee7cfc6#5110792a-cbd8-4bf1-98c3-77ff
 
 ```text
 1枚目の柴犬のポーズ、表情、背景のパン屋さんの建物は一切変えずに、赤いスカーフの色だけをHEXカラーコード「#2E7D32」の深い緑色に変更し、右上の青い看板の文字を「CLOSED」に変えてください。
+```
+
+<a id="nb3-0141"></a>
+
+### Remove a white sheep from a watercolor New Year card
+
+<img src="images/nb3-0141-1.webp" width="300" alt="Remove a white sheep from a watercolor New Year card"> <img src="images/nb3-0141-2.webp" width="300" alt="Remove a white sheep from a watercolor New Year card">
+
+by [素晴木あい](https://note.com/subarasikiai/n/n10428778db45#ee321854-40fa-406c-b88a-b7c57c50d0cc) on note · 📎 Needs an input image
+
+```text
+小さな白い羊のイラストを削除して、ふんわりとしたカラーを背景にぼかして
+```
+
+<a id="nb3-0142"></a>
+
+### Replace a speech bubble and add surprise lines to a manga panel
+
+<img src="images/nb3-0142-1.webp" width="420" alt="Replace a speech bubble and add surprise lines to a manga panel">
+
+by [素晴木あい](https://note.com/subarasikiai/n/n10428778db45#c922b2bf-3332-4595-8645-010dc83f90bc) on note · 📎 Needs an input image
+
+```text
+吹き出し内を『えっ、やり直しがいらない！』と変更、驚きを表現する集中線
 ```
 
 ## Transparent PNG & Cutouts

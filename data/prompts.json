@@ -4014,6 +4014,65 @@
         "hybrid-animals",
         "3d"
       ]
+    },
+    {
+      "id": "nb3-0141",
+      "title": "Remove a white sheep from a watercolor New Year card",
+      "title_zh": "从水彩新年贺卡中移除白色小羊并柔化背景",
+      "category": "Layers & Object Editing",
+      "prompt": "小さな白い羊のイラストを削除して、ふんわりとしたカラーを背景にぼかして",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0141-1.webp",
+        "images/nb3-0141-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "素晴木あい",
+          "handle": "subarasikiai",
+          "profile_url": "https://note.com/subarasikiai"
+        },
+        "url": "https://note.com/subarasikiai/n/n10428778db45#ee321854-40fa-406c-b88a-b7c57c50d0cc",
+        "article_likes": 276
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-26",
+      "tags": [
+        "inpainting",
+        "watercolor",
+        "new-year"
+      ]
+    },
+    {
+      "id": "nb3-0142",
+      "title": "Replace a speech bubble and add surprise lines to a manga panel",
+      "title_zh": "替换漫画气泡中的日文台词，添加表现惊讶的集中线",
+      "category": "Layers & Object Editing",
+      "prompt": "吹き出し内を『えっ、やり直しがいらない！』と変更、驚きを表現する集中線",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0142-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "素晴木あい",
+          "handle": "subarasikiai",
+          "profile_url": "https://note.com/subarasikiai"
+        },
+        "url": "https://note.com/subarasikiai/n/n10428778db45#c922b2bf-3332-4595-8645-010dc83f90bc",
+        "article_likes": 276
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-26",
+      "tags": [
+        "manga",
+        "lettering",
+        "localized-edit"
+      ]
     }
   ]
 }

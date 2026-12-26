@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--25-blue) ![Prompts](https://img.shields.io/badge/prompts-138-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-140-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **138 条提示词** · 8 个分类 · 最近更新 **2026-12-25**
+共 **140 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (25)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (20)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (22)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (8)
@@ -3376,6 +3376,30 @@ Transform the yellow rubber duck into a transparent mechanical toy. Reveal minia
 
 ```text
 1枚目の柴犬のポーズ、表情、背景のパン屋さんの建物は一切変えずに、赤いスカーフの色だけをHEXカラーコード「#2E7D32」の深い緑色に変更し、右上の青い看板の文字を「CLOSED」に変えてください。
+```
+
+<a id="nb3-0141"></a>
+
+### 从水彩新年贺卡中移除白色小羊并柔化背景
+
+<img src="images/nb3-0141-1.webp" width="300" alt="从水彩新年贺卡中移除白色小羊并柔化背景"> <img src="images/nb3-0141-2.webp" width="300" alt="从水彩新年贺卡中移除白色小羊并柔化背景">
+
+作者 [素晴木あい](https://note.com/subarasikiai/n/n10428778db45#ee321854-40fa-406c-b88a-b7c57c50d0cc) 来自 note · 📎 需要上传参考图
+
+```text
+小さな白い羊のイラストを削除して、ふんわりとしたカラーを背景にぼかして
+```
+
+<a id="nb3-0142"></a>
+
+### 替换漫画气泡中的日文台词，添加表现惊讶的集中线
+
+<img src="images/nb3-0142-1.webp" width="420" alt="替换漫画气泡中的日文台词，添加表现惊讶的集中线">
+
+作者 [素晴木あい](https://note.com/subarasikiai/n/n10428778db45#c922b2bf-3332-4595-8645-010dc83f90bc) 来自 note · 📎 需要上传参考图
+
+```text
+吹き出し内を『えっ、やり直しがいらない！』と変更、驚きを表現する集中線
 ```
 
 ## 透明 PNG 与抠图
