@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-140-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-143-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **140 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
+共 **143 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (21)
 - [摄影与人像](#摄影与人像) (28)
-- [插画与 3D](#插画与-3d) (25)
+- [插画与 3D](#插画与-3d) (28)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (22)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
@@ -2252,6 +2252,51 @@ Build a miniature Swiss railway landscape inside this open vintage suitcase. Fil
 
 ```text
 夕暮れのレトロな日本風カフェのカウンター席で、ノートPCを開いて作業する柴犬のイラスト。手前の木製テーブルには正確なHEXカラーコード「#1B4D3E」（深緑）の陶器マグカップとクロワッサンが載ったお皿を置き、奥の壁の黒板メニューには「本日のおすすめ：深煎りブレンド 480円」と正確な日本語の手書き風文字を入れる。窓の外には夕焼けの街並みが広がっている。
+```
+
+<a id="nb3-0143"></a>
+
+### 戴墨镜的毛绒香蕉怪兽抱着红色数字 3
+
+<img src="images/nb3-0143-1.webp" width="420" alt="戴墨镜的毛绒香蕉怪兽抱着红色数字 3">
+
+作者 [AI FREAK - 最新のAIツールをご紹介](https://note.com/ai_freak/n/n3fb7d6bdc19a#f60fa9f8-3265-441c-ac7e-f57747b188cb) 来自 note
+
+```text
+黄色い背景のスタジオで、サングラスをかけたもふもふの毛のバナナのモンスターが、赤い数字の「3」を抱えて座っている写真。
+```
+
+<a id="nb3-0144"></a>
+
+### 把《三个砌砖匠》的故事画成一页日文六格漫画
+
+<img src="images/nb3-0144-1.webp" width="420" alt="把《三个砌砖匠》的故事画成一页日文六格漫画">
+
+作者 [なぎ太｜りかのせんせい](https://note.com/science_nagi/n/n25570714f3c1#8a4f1e74-164c-4b34-a425-f599ce45a609) 来自 note
+
+```text
+ソースの『3人のレンガ職人』の物語をもとに、1ページ（4〜6コマ）の漫画を作成してください。
+・セリフはすべて自然な日本語にし、文字が崩れないようにしてください。
+・職人A（疲れた顔）、職人B（穏やかな笑顔）、職人C（キラキラした目）の表情の違いと、コマをまたいだキャラクターの一貫性を大切にしてください。
+・旅人の「心の中で何と結びつけているかで、毎日は全く違ったものになる」という核心の言葉と、数十年後に完成した美しい教会の余韻が伝わるコマ割りにしてください。
+```
+
+<a id="nb3-0145"></a>
+
+### 蛋糕店橱窗前指向草莓蛋糕的女孩，赛璐璐动画风格
+
+<img src="images/nb3-0145-1.webp" width="420" alt="蛋糕店橱窗前指向草莓蛋糕的女孩，赛璐璐动画风格">
+
+作者 [reni](https://note.com/alive_mango4490/n/ndc4ed20035af#49da217d-1a42-4624-842e-1cfef01ff1ef) 来自 note
+
+```text
+A friend's perspective: a bob-haired girl smiling happily at the viewer, pointing to a shortcake through a cake shop's display case. Anime key visual.
+
+Anime-style cel shading
+
+Clean line art
+
+Sharp anime-style shading
 ```
 
 ## 产品与品牌
