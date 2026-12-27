@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-156-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-157-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **156 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
+共 **157 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (26)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
-- [角色与一致性](#角色与一致性) (11)
+- [角色与一致性](#角色与一致性) (12)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -4326,6 +4326,18 @@ Generate an image of a woman wearing white pants, a navy blue shirt, a cropped t
 
 ```text
 このキャラクターがカフェで本を読んでいる画像を生成して。顔や色、体形、絵柄の特徴は参照画像に合わせて
+```
+
+<a id="nb3-0159"></a>
+
+### 保留宇航员和猫的角色特征，换上侦探装走进伦敦雾夜
+
+<img src="images/nb3-0159-1.webp" width="420" alt="保留宇航员和猫的角色特征，换上侦探装走进伦敦雾夜">
+
+作者 [npaka](https://note.com/npaka/n/n01371ef3df28#b3f3fd92-5e68-49b0-b039-d177a71f7b57) 来自 note · 📎 需要上传参考图
+
+```text
+この画像の2体のキャラクター（ピンクのツインテールで黄色い触角が付いた宇宙服の女の子と、額に茶色の3本縞があり目を閉じたベージュの丸い猫キャラクター）の顔立ち・髪型・特徴・画風を完全に一貫させたまま、衣装を『クラシックな探偵スタイル』に着せ替えて別シーンに展開してください。女の子はベージュのトレンチコートと鹿撃ち帽（黄色い触角が帽子の上から出る仕様）を着て虫眼鏡を持ち、猫キャラクターは小さな探偵帽と赤いチェックのマフラーを巻いています。舞台は霧がかかった夜のロンドンの石畳の通り（温かいガス灯と赤い電話ボックスがある）にしてください。
 ```
 
 ## 怎么用

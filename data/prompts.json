@@ -4543,6 +4543,35 @@
         "landscape",
         "cat"
       ]
+    },
+    {
+      "id": "nb3-0159",
+      "title": "Recast an astronaut and her cat as detectives on a foggy London street",
+      "title_zh": "保留宇航员和猫的角色特征，换上侦探装走进伦敦雾夜",
+      "category": "Characters & Consistency",
+      "prompt": "この画像の2体のキャラクター（ピンクのツインテールで黄色い触角が付いた宇宙服の女の子と、額に茶色の3本縞があり目を閉じたベージュの丸い猫キャラクター）の顔立ち・髪型・特徴・画風を完全に一貫させたまま、衣装を『クラシックな探偵スタイル』に着せ替えて別シーンに展開してください。女の子はベージュのトレンチコートと鹿撃ち帽（黄色い触角が帽子の上から出る仕様）を着て虫眼鏡を持ち、猫キャラクターは小さな探偵帽と赤いチェックのマフラーを巻いています。舞台は霧がかかった夜のロンドンの石畳の通り（温かいガス灯と赤い電話ボックスがある）にしてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0159-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "npaka",
+          "handle": "npaka",
+          "profile_url": "https://note.com/npaka"
+        },
+        "url": "https://note.com/npaka/n/n01371ef3df28#b3f3fd92-5e68-49b0-b039-d177a71f7b57",
+        "article_likes": 32
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-27",
+      "tags": [
+        "character-consistency",
+        "costume",
+        "scene-change"
+      ]
     }
   ]
 }

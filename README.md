@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-156-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-157-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**156 prompts** · 8 categories · last update **2026-12-27**
+**157 prompts** · 8 categories · last update **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (26)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
-- [Characters & Consistency](#characters--consistency) (11)
+- [Characters & Consistency](#characters--consistency) (12)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4326,6 +4326,18 @@ by [ハル | AI活用沼](https://note.com/haru_ai_numa/n/n8374f91aedb7#53b5ac10
 
 ```text
 このキャラクターがカフェで本を読んでいる画像を生成して。顔や色、体形、絵柄の特徴は参照画像に合わせて
+```
+
+<a id="nb3-0159"></a>
+
+### Recast an astronaut and her cat as detectives on a foggy London street
+
+<img src="images/nb3-0159-1.webp" width="420" alt="Recast an astronaut and her cat as detectives on a foggy London street">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#b3f3fd92-5e68-49b0-b039-d177a71f7b57) on note · 📎 Needs an input image
+
+```text
+この画像の2体のキャラクター（ピンクのツインテールで黄色い触角が付いた宇宙服の女の子と、額に茶色の3本縞があり目を閉じたベージュの丸い猫キャラクター）の顔立ち・髪型・特徴・画風を完全に一貫させたまま、衣装を『クラシックな探偵スタイル』に着せ替えて別シーンに展開してください。女の子はベージュのトレンチコートと鹿撃ち帽（黄色い触角が帽子の上から出る仕様）を着て虫眼鏡を持ち、猫キャラクターは小さな探偵帽と赤いチェックのマフラーを巻いています。舞台は霧がかかった夜のロンドンの石畳の通り（温かいガス灯と赤い電話ボックスがある）にしてください。
 ```
 
 ## How to use these prompts
