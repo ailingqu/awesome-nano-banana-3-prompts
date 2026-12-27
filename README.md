@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-148-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-152-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**148 prompts** · 8 categories · last update **2026-12-26**
+**152 prompts** · 8 categories · last update **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (28)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (22)
+- [Layers & Object Editing](#layers--object-editing) (26)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (11)
@@ -3479,6 +3479,66 @@ by [素晴木あい](https://note.com/subarasikiai/n/n10428778db45#c922b2bf-3332
 
 ```text
 吹き出し内を『えっ、やり直しがいらない！』と変更、驚きを表現する集中線
+```
+
+<a id="nb3-0151"></a>
+
+### Space café illustration split into four layers, shown side by side
+
+<img src="images/nb3-0151-1.webp" width="420" alt="Space café illustration split into four layers, shown side by side">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#64bd2a2d-7c7a-4a94-aa24-e95bc5ff333a) on note · 📎 Needs an input image
+
+<details><summary>Prompt</summary>
+
+```text
+Decompose this flat illustration into 4 separate full-canvas raster layers in back-to-front order, preserving exact canvas dimensions and pixel alignment across all layers:
+
+・Layer 0: An opaque, cleanly inpainted cafe background plate (window, wall, SPACE CAFE sign, empty wooden table and empty chairs) with both characters, the cake, plate, fork, and mug completely removed.
+
+・Layer 1: A full-canvas transparent RGBA PNG isolating only the girl in the white spacesuit on the left.
+
+・Layer 2: A full-canvas transparent RGBA PNG isolating only the beige cat character on the right.
+
+・Layer 3: A full-canvas transparent RGBA PNG isolating only the strawberry shortcake on its plate, fork, and white ceramic mug on the table. Return each layer as a separate image in order from Layer 0 to Layer 3.
+```
+
+</details>
+
+<a id="nb3-0152"></a>
+
+### Recolor a bow tie, spacesuit and mug using three hex codes
+
+<img src="images/nb3-0152-1.webp" width="300" alt="Recolor a bow tie, spacesuit and mug using three hex codes"> <img src="images/nb3-0152-2.webp" width="300" alt="Recolor a bow tie, spacesuit and mug using three hex codes">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#c1eb5708-01ec-4cde-a9a7-deab86168583) on note · 📎 Needs an input image
+
+```text
+左の女の子の赤い蝶ネクタイを正確なHEXカラーコード #00BFA5（鮮やかなティールグリーン）に、白い宇宙服のスーツ本体部分を #263238（ダークチャコール、ヘルメット部分は白のまま）に、テーブル上の白いマグカップを #FF6B6B（コーラルピンク）に変更してください。元のシワ・陰影・光沢・線画のテイストは完全に維持し、髪色や猫キャラクター、背景、看板は一切変更しないでください。
+```
+
+<a id="nb3-0153"></a>
+
+### Use red marks to place star sunglasses and a tiny crown
+
+<img src="images/nb3-0153-1.webp" width="300" alt="Use red marks to place star sunglasses and a tiny crown"> <img src="images/nb3-0153-2.webp" width="300" alt="Use red marks to place star sunglasses and a tiny crown">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#77680703-cbd3-42b2-9b11-2833ec2c15ac) on note · 📎 Needs an input image
+
+```text
+画像内に赤い線で描き込まれた指示に従って編集してください。左の赤い丸で囲まれた女の子の目元に黄色いフレームの星型サングラスをかけ、右の赤い矢印と丸で示された猫の頭の上に小さな金色の王冠をちょこんと乗せてください。編集後、赤い丸や赤い矢印などの指示線はすべて完全に消去し、それ以外の構図・背景・看板・テーブルの上のものは元のまま維持してください。
+```
+
+<a id="nb3-0154"></a>
+
+### Extend a 4:3 café scene to 21:9 with window seats and a pastry counter
+
+<img src="images/nb3-0154-1.webp" width="420" alt="Extend a 4:3 café scene to 21:9 with window seats and a pastry counter">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#92c00711-97ed-4390-86b9-d4bfd5228fdc) on note · 📎 Needs an input image
+
+```text
+この4:3のイラストを横長21:9のパノラマ構図に自然に拡張（アウトペインティング）してください。中央の2体のキャラクター、テーブル、ケーキ、マグカップ、壁の『SPACE CAFE』看板はそのまま厳密に維持し、左側には開放的な大きな窓と観葉植物・別の木製カフェ席を、右側にはエスプレッソマシンやケーキのショーケースが並ぶおしゃれなカフェカウンターを同じ画風とライティングで自然に描き足してください。
 ```
 
 ## Transparent PNG & Cutouts

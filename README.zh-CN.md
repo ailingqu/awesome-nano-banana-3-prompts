@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--26-blue) ![Prompts](https://img.shields.io/badge/prompts-148-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-152-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **148 条提示词** · 8 个分类 · 最近更新 **2026-12-26**
+共 **152 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (28)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (22)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (26)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (11)
@@ -3479,6 +3479,66 @@ Transform the yellow rubber duck into a transparent mechanical toy. Reveal minia
 
 ```text
 吹き出し内を『えっ、やり直しがいらない！』と変更、驚きを表現する集中線
+```
+
+<a id="nb3-0151"></a>
+
+### 太空咖啡馆插画的四层拆分预览
+
+<img src="images/nb3-0151-1.webp" width="420" alt="太空咖啡馆插画的四层拆分预览">
+
+作者 [npaka](https://note.com/npaka/n/n01371ef3df28#64bd2a2d-7c7a-4a94-aa24-e95bc5ff333a) 来自 note · 📎 需要上传参考图
+
+<details><summary>提示词</summary>
+
+```text
+Decompose this flat illustration into 4 separate full-canvas raster layers in back-to-front order, preserving exact canvas dimensions and pixel alignment across all layers:
+
+・Layer 0: An opaque, cleanly inpainted cafe background plate (window, wall, SPACE CAFE sign, empty wooden table and empty chairs) with both characters, the cake, plate, fork, and mug completely removed.
+
+・Layer 1: A full-canvas transparent RGBA PNG isolating only the girl in the white spacesuit on the left.
+
+・Layer 2: A full-canvas transparent RGBA PNG isolating only the beige cat character on the right.
+
+・Layer 3: A full-canvas transparent RGBA PNG isolating only the strawberry shortcake on its plate, fork, and white ceramic mug on the table. Return each layer as a separate image in order from Layer 0 to Layer 3.
+```
+
+</details>
+
+<a id="nb3-0152"></a>
+
+### 用三个 HEX 色值分别替换领结、宇航服和杯子的颜色
+
+<img src="images/nb3-0152-1.webp" width="300" alt="用三个 HEX 色值分别替换领结、宇航服和杯子的颜色"> <img src="images/nb3-0152-2.webp" width="300" alt="用三个 HEX 色值分别替换领结、宇航服和杯子的颜色">
+
+作者 [npaka](https://note.com/npaka/n/n01371ef3df28#c1eb5708-01ec-4cde-a9a7-deab86168583) 来自 note · 📎 需要上传参考图
+
+```text
+左の女の子の赤い蝶ネクタイを正確なHEXカラーコード #00BFA5（鮮やかなティールグリーン）に、白い宇宙服のスーツ本体部分を #263238（ダークチャコール、ヘルメット部分は白のまま）に、テーブル上の白いマグカップを #FF6B6B（コーラルピンク）に変更してください。元のシワ・陰影・光沢・線画のテイストは完全に維持し、髪色や猫キャラクター、背景、看板は一切変更しないでください。
+```
+
+<a id="nb3-0153"></a>
+
+### 按红笔标注添加星形墨镜和小金冠，再去掉标注
+
+<img src="images/nb3-0153-1.webp" width="300" alt="按红笔标注添加星形墨镜和小金冠，再去掉标注"> <img src="images/nb3-0153-2.webp" width="300" alt="按红笔标注添加星形墨镜和小金冠，再去掉标注">
+
+作者 [npaka](https://note.com/npaka/n/n01371ef3df28#77680703-cbd3-42b2-9b11-2833ec2c15ac) 来自 note · 📎 需要上传参考图
+
+```text
+画像内に赤い線で描き込まれた指示に従って編集してください。左の赤い丸で囲まれた女の子の目元に黄色いフレームの星型サングラスをかけ、右の赤い矢印と丸で示された猫の頭の上に小さな金色の王冠をちょこんと乗せてください。編集後、赤い丸や赤い矢印などの指示線はすべて完全に消去し、それ以外の構図・背景・看板・テーブルの上のものは元のまま維持してください。
+```
+
+<a id="nb3-0154"></a>
+
+### 把 4:3 咖啡馆扩成 21:9，补出窗边座位与甜点柜台
+
+<img src="images/nb3-0154-1.webp" width="420" alt="把 4:3 咖啡馆扩成 21:9，补出窗边座位与甜点柜台">
+
+作者 [npaka](https://note.com/npaka/n/n01371ef3df28#92c00711-97ed-4390-86b9-d4bfd5228fdc) 来自 note · 📎 需要上传参考图
+
+```text
+この4:3のイラストを横長21:9のパノラマ構図に自然に拡張（アウトペインティング）してください。中央の2体のキャラクター、テーブル、ケーキ、マグカップ、壁の『SPACE CAFE』看板はそのまま厳密に維持し、左側には開放的な大きな窓と観葉植物・別の木製カフェ席を、右側にはエスプレッソマシンやケーキのショーケースが並ぶおしゃれなカフェカウンターを同じ画風とライティングで自然に描き足してください。
 ```
 
 ## 透明 PNG 与抠图
