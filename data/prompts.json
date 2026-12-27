@@ -4426,6 +4426,123 @@
         "panorama",
         "illustration"
       ]
+    },
+    {
+      "id": "nb3-0155",
+      "title": "A miniature café with a PVC astronaut figurine and a felt cat",
+      "title_zh": "把咖啡馆插画变成微缩场景，搭配 PVC 宇航员和羊毛毡猫",
+      "category": "Illustration & 3D",
+      "prompt": "このイラストの構図・ポーズ・キャラクターデザイン・テーブル上のケーキとマグカップ・壁の『SPACE CAFE』看板を完全に維持したまま、2Dアニメイラストから『精巧なミニチュア・ジオラマ写真』のスタイルに変換してください。女の子は滑らかな塗装済みPVCフィギュア質感、猫キャラクターはふわふわの羊毛フェルト質感、テーブルと椅子は本物のミニチュア木工模型、ケーキは精巧なミニチュアフードとして表現し、一眼レフのマクロレンズで撮影したような浅い被写界深度（背景ボケ）とリアルな自然光のライティングにしてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0155-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "npaka",
+          "handle": "npaka",
+          "profile_url": "https://note.com/npaka"
+        },
+        "url": "https://note.com/npaka/n/n01371ef3df28#0c3f0f67-3f1d-4a92-b2a0-800f76e26aa4",
+        "article_likes": 32
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-27",
+      "tags": [
+        "miniature",
+        "diorama",
+        "felt",
+        "style-transfer"
+      ]
+    },
+    {
+      "id": "nb3-0156",
+      "title": "A spacecraft approaching a vast station in orbit around Jupiter",
+      "title_zh": "飞船驶向木星轨道上的巨型空间站",
+      "category": "Illustration & 3D",
+      "prompt": "木星の軌道上にある巨大なステーションに宇宙艇が入って行く場面。SF風に。コントラストは強く。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0156-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "Ijin（維人）",
+          "handle": "lively_crane5180",
+          "profile_url": "https://note.com/lively_crane5180"
+        },
+        "url": "https://note.com/lively_crane5180/n/nb48f18c3b00c",
+        "article_likes": 23
+      },
+      "likes": null,
+      "posted": "2026-12-13",
+      "added": "2026-12-27",
+      "tags": [
+        "sci-fi",
+        "space",
+        "jupiter"
+      ]
+    },
+    {
+      "id": "nb3-0157",
+      "title": "Two bananas trading a Japanese pun in speech bubbles",
+      "title_zh": "两根香蕉用日文对话气泡说谐音梗",
+      "category": "Illustration & 3D",
+      "prompt": "では、nanobanana3を使って画像生成お願いします。バナナ同士の会話シーン。A「バナナさんなの？」B「そんなバナナ！」",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0157-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "荒尾ナユタ",
+          "handle": "nayuta_arao",
+          "profile_url": "https://note.com/nayuta_arao"
+        },
+        "url": "https://note.com/nayuta_arao/n/n6733ba5f93a0",
+        "article_likes": 2
+      },
+      "likes": null,
+      "posted": "2026-12-14",
+      "added": "2026-12-27",
+      "tags": [
+        "comic",
+        "speech-bubbles",
+        "japanese"
+      ]
+    },
+    {
+      "id": "nb3-0158",
+      "title": "A cat on a cobbled hill above a harbor at dusk, in watercolor",
+      "title_zh": "黄昏港镇的石板坡道上，一只猫望向海湾的水彩画",
+      "category": "Illustration & 3D",
+      "prompt": "夕暮れの港町の石畳の坂道、猫が一匹座っている、水彩画風",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0158-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "don / digiCats",
+          "handle": "dondonudonjp",
+          "profile_url": "https://note.com/dondonudonjp"
+        },
+        "url": "https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-4b0f-a132-c37401201535",
+        "article_likes": 3
+      },
+      "likes": null,
+      "posted": "2026-12-19",
+      "added": "2026-12-27",
+      "tags": [
+        "watercolor",
+        "landscape",
+        "cat"
+      ]
     }
   ]
 }

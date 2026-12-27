@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-152-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-156-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**152 prompts** · 8 categories · last update **2026-12-27**
+**156 prompts** · 8 categories · last update **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (23)
 - [Photography & Portraits](#photography--portraits) (28)
-- [Illustration & 3D](#illustration--3d) (28)
+- [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (26)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
@@ -2331,6 +2331,54 @@ Anime-style cel shading
 Clean line art
 
 Sharp anime-style shading
+```
+
+<a id="nb3-0155"></a>
+
+### A miniature café with a PVC astronaut figurine and a felt cat
+
+<img src="images/nb3-0155-1.webp" width="420" alt="A miniature café with a PVC astronaut figurine and a felt cat">
+
+by [npaka](https://note.com/npaka/n/n01371ef3df28#0c3f0f67-3f1d-4a92-b2a0-800f76e26aa4) on note · 📎 Needs an input image
+
+```text
+このイラストの構図・ポーズ・キャラクターデザイン・テーブル上のケーキとマグカップ・壁の『SPACE CAFE』看板を完全に維持したまま、2Dアニメイラストから『精巧なミニチュア・ジオラマ写真』のスタイルに変換してください。女の子は滑らかな塗装済みPVCフィギュア質感、猫キャラクターはふわふわの羊毛フェルト質感、テーブルと椅子は本物のミニチュア木工模型、ケーキは精巧なミニチュアフードとして表現し、一眼レフのマクロレンズで撮影したような浅い被写界深度（背景ボケ）とリアルな自然光のライティングにしてください。
+```
+
+<a id="nb3-0156"></a>
+
+### A spacecraft approaching a vast station in orbit around Jupiter
+
+<img src="images/nb3-0156-1.webp" width="420" alt="A spacecraft approaching a vast station in orbit around Jupiter">
+
+by [Ijin（維人）](https://note.com/lively_crane5180/n/nb48f18c3b00c) on note
+
+```text
+木星の軌道上にある巨大なステーションに宇宙艇が入って行く場面。SF風に。コントラストは強く。
+```
+
+<a id="nb3-0157"></a>
+
+### Two bananas trading a Japanese pun in speech bubbles
+
+<img src="images/nb3-0157-1.webp" width="420" alt="Two bananas trading a Japanese pun in speech bubbles">
+
+by [荒尾ナユタ](https://note.com/nayuta_arao/n/n6733ba5f93a0) on note
+
+```text
+では、nanobanana3を使って画像生成お願いします。バナナ同士の会話シーン。A「バナナさんなの？」B「そんなバナナ！」
+```
+
+<a id="nb3-0158"></a>
+
+### A cat on a cobbled hill above a harbor at dusk, in watercolor
+
+<img src="images/nb3-0158-1.webp" width="420" alt="A cat on a cobbled hill above a harbor at dusk, in watercolor">
+
+by [don / digiCats](https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-4b0f-a132-c37401201535) on note
+
+```text
+夕暮れの港町の石畳の坂道、猫が一匹座っている、水彩画風
 ```
 
 ## Products & Brand
