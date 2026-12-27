@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-157-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-158-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **157 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
+共 **158 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (23)
+- [海报与字体排版](#海报与字体排版) (24)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
@@ -848,6 +848,18 @@ Redesign only the vinyl record sleeve in this photograph. Replace the existing b
 【配色】2色だけ。背景は濃い緑 #0B4A32 を画面の7割、文字は淡いライラック #CDB4E8。
 【仕上げ】シルクスクリーン印刷のような、平らで澄んだ色面。
 【避けること】赤、ベージュ、茶色がかった色、金色、影、立体表現、文字のまわりの飾り、指定以外の文字。
+```
+
+<a id="nb3-0160"></a>
+
+### 只把小羊贺卡右下角的日期改成「令和九年 元旦」
+
+<img src="images/nb3-0160-1.webp" width="420" alt="只把小羊贺卡右下角的日期改成「令和九年 元旦」">
+
+作者 [あい｜AI見習い](https://note.com/minarai_ai/n/nbc1b480df148#14f53bfa-1578-45c3-8282-0d48599c4978) 来自 note · 📎 需要上传参考图
+
+```text
+右下の文字を「令和九年 元旦」に変えて。ほかはそのまま
 ```
 
 ## 摄影与人像

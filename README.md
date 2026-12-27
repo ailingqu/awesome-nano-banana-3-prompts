@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-157-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-158-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**157 prompts** · 8 categories · last update **2026-12-27**
+**158 prompts** · 8 categories · last update **2026-12-27**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (23)
+- [Posters & Typography](#posters--typography) (24)
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
@@ -848,6 +848,18 @@ by [いなほ｜Webデザイナー](https://note.com/inaho_designer/n/n4e63f805d
 【配色】2色だけ。背景は濃い緑 #0B4A32 を画面の7割、文字は淡いライラック #CDB4E8。
 【仕上げ】シルクスクリーン印刷のような、平らで澄んだ色面。
 【避けること】赤、ベージュ、茶色がかった色、金色、影、立体表現、文字のまわりの飾り、指定以外の文字。
+```
+
+<a id="nb3-0160"></a>
+
+### Change just the date on a sheep New Year card to 令和九年 元旦
+
+<img src="images/nb3-0160-1.webp" width="420" alt="Change just the date on a sheep New Year card to 令和九年 元旦">
+
+by [あい｜AI見習い](https://note.com/minarai_ai/n/nbc1b480df148#14f53bfa-1578-45c3-8282-0d48599c4978) on note · 📎 Needs an input image
+
+```text
+右下の文字を「令和九年 元旦」に変えて。ほかはそのまま
 ```
 
 ## Photography & Portraits

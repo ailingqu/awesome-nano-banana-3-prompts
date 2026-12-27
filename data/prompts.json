@@ -4572,6 +4572,36 @@
         "costume",
         "scene-change"
       ]
+    },
+    {
+      "id": "nb3-0160",
+      "title": "Change just the date on a sheep New Year card to 令和九年 元旦",
+      "title_zh": "只把小羊贺卡右下角的日期改成「令和九年 元旦」",
+      "category": "Posters & Typography",
+      "prompt": "右下の文字を「令和九年 元旦」に変えて。ほかはそのまま",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0160-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "あい｜AI見習い",
+          "handle": "minarai_ai",
+          "profile_url": "https://note.com/minarai_ai"
+        },
+        "url": "https://note.com/minarai_ai/n/nbc1b480df148#14f53bfa-1578-45c3-8282-0d48599c4978",
+        "article_likes": 0
+      },
+      "likes": null,
+      "posted": "2026-12-25",
+      "added": "2026-12-27",
+      "tags": [
+        "typography",
+        "japanese",
+        "text-edit",
+        "new-year"
+      ]
     }
   ]
 }
