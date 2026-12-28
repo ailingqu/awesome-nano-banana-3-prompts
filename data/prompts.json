@@ -4747,6 +4747,63 @@
         "redesign",
         "japandi"
       ]
+    },
+    {
+      "id": "nb3-0166",
+      "title": "A transparent cutout of a glass perfume bottle with amber liquid",
+      "title_zh": "透明背景的玻璃香水瓶，保留瓶身折射与琥珀色液体",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "ガラスの透明感と琥珀色の液体を維持したまま、完全な透明背景（透過PNG）で生成して",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0166-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "職人魂！",
+          "handle": "chic_sage5875",
+          "profile_url": "https://note.com/chic_sage5875"
+        },
+        "url": "https://note.com/chic_sage5875/n/nb69099e60127#857b6ed0-6960-44da-ad4c-23ff9987a1d5",
+        "article_likes": 19
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-28",
+      "tags": [
+        "glass",
+        "cutout",
+        "transparency"
+      ]
+    },
+    {
+      "id": "nb3-0167",
+      "title": "Four fitness stickers with white outlines on a transparent background",
+      "title_zh": "四枚白边健身贴纸，透明背景与 2×2 排列",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a dumbbell, a water bottle, a running shoe, and a heart with a pulse line. Flat vector style with soft gradients and a thick white sticker outline. Fully transparent background, PNG with alpha channel.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0167-1.webp"
+      ],
+      "source": {
+        "platform": "PromptsLove",
+        "author": {
+          "name": "Ramanpal Singh",
+          "handle": "ramanpal-singh",
+          "profile_url": "https://promptslove.com/blog/author/ramanpal-singh/"
+        },
+        "url": "https://promptslove.com/blog/nano-banana-3-review/#block-153"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-28",
+      "tags": [
+        "fitness",
+        "stickers",
+        "transparency"
+      ]
     }
   ]
 }

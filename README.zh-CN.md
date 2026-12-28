@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-163-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-165-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **163 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
+共 **165 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (31)
-- [透明 PNG 与抠图](#透明-png-与抠图) (10)
+- [透明 PNG 与抠图](#透明-png-与抠图) (12)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (12)
 - [怎么用](#怎么用)
@@ -3827,6 +3827,30 @@ A die-cut sticker of a rocket launching
 
 ```text
 サンタの帽子をかぶった白い猫のステッカーを、透過背景で作ってください。外周に白い枠線を付けてください
+```
+
+<a id="nb3-0166"></a>
+
+### 透明背景的玻璃香水瓶，保留瓶身折射与琥珀色液体
+
+<img src="images/nb3-0166-1.webp" width="420" alt="透明背景的玻璃香水瓶，保留瓶身折射与琥珀色液体">
+
+作者 [職人魂！](https://note.com/chic_sage5875/n/nb69099e60127#857b6ed0-6960-44da-ad4c-23ff9987a1d5) 来自 note
+
+```text
+ガラスの透明感と琥珀色の液体を維持したまま、完全な透明背景（透過PNG）で生成して
+```
+
+<a id="nb3-0167"></a>
+
+### 四枚白边健身贴纸，透明背景与 2×2 排列
+
+<img src="images/nb3-0167-1.webp" width="420" alt="四枚白边健身贴纸，透明背景与 2×2 排列">
+
+作者 [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-153) 来自 PromptsLove
+
+```text
+Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a dumbbell, a water bottle, a running shoe, and a heart with a pulse line. Flat vector style with soft gradients and a thick white sticker outline. Fully transparent background, PNG with alpha channel.
 ```
 
 ## 信息图与知识类

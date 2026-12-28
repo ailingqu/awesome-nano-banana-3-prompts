@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-163-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-165-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**163 prompts** · 8 categories · last update **2026-12-28**
+**165 prompts** · 8 categories · last update **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (31)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (12)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -3827,6 +3827,30 @@ by [【AIラボ】便利なAIを紹介](https://note.com/real_robin5057/n/ndfab1
 
 ```text
 サンタの帽子をかぶった白い猫のステッカーを、透過背景で作ってください。外周に白い枠線を付けてください
+```
+
+<a id="nb3-0166"></a>
+
+### A transparent cutout of a glass perfume bottle with amber liquid
+
+<img src="images/nb3-0166-1.webp" width="420" alt="A transparent cutout of a glass perfume bottle with amber liquid">
+
+by [職人魂！](https://note.com/chic_sage5875/n/nb69099e60127#857b6ed0-6960-44da-ad4c-23ff9987a1d5) on note
+
+```text
+ガラスの透明感と琥珀色の液体を維持したまま、完全な透明背景（透過PNG）で生成して
+```
+
+<a id="nb3-0167"></a>
+
+### Four fitness stickers with white outlines on a transparent background
+
+<img src="images/nb3-0167-1.webp" width="420" alt="Four fitness stickers with white outlines on a transparent background">
+
+by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-153) on PromptsLove
+
+```text
+Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a dumbbell, a water bottle, a running shoe, and a heart with a pulse line. Flat vector style with soft gradients and a thick white sticker outline. Fully transparent background, PNG with alpha channel.
 ```
 
 ## Infographics & Knowledge
