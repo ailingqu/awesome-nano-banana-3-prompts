@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-158-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-163-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **158 条提示词** · 8 个分类 · 最近更新 **2026-12-27**
+共 **163 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (26)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (31)
 - [透明 PNG 与抠图](#透明-png-与抠图) (10)
 - [信息图与知识类](#信息图与知识类) (15)
 - [角色与一致性](#角色与一致性) (12)
@@ -3599,6 +3599,66 @@ Decompose this flat illustration into 4 separate full-canvas raster layers in ba
 
 ```text
 この4:3のイラストを横長21:9のパノラマ構図に自然に拡張（アウトペインティング）してください。中央の2体のキャラクター、テーブル、ケーキ、マグカップ、壁の『SPACE CAFE』看板はそのまま厳密に維持し、左側には開放的な大きな窓と観葉植物・別の木製カフェ席を、右側にはエスプレッソマシンやケーキのショーケースが並ぶおしゃれなカフェカウンターを同じ画風とライティングで自然に描き足してください。
+```
+
+<a id="nb3-0161"></a>
+
+### 把蓝杯移到木盘右侧，保持杯柄朝向和盘面木纹
+
+<img src="images/nb3-0161-1.webp" width="300" alt="把蓝杯移到木盘右侧，保持杯柄朝向和盘面木纹"> <img src="images/nb3-0161-2.webp" width="300" alt="把蓝杯移到木盘右侧，保持杯柄朝向和盘面木纹">
+
+作者 [ハル | AI活用沼](https://note.com/haru_ai_numa/n/nd4a83191fa40#5d6dd1cb-8be2-44be-b36e-79a25abcdf60) 来自 note · 📎 需要上传参考图
+
+```text
+マグカップをお皿の右側に移動してください。マグカップの取っ手の向き、形と色、木のお皿の位置と質感、背景は変えないでください。
+```
+
+<a id="nb3-0162"></a>
+
+### 只把跑鞋后跟提环改成电光蓝 #2563EB
+
+<img src="images/nb3-0162-1.webp" width="300" alt="只把跑鞋后跟提环改成电光蓝 #2563EB"> <img src="images/nb3-0162-2.webp" width="300" alt="只把跑鞋后跟提环改成电光蓝 #2563EB">
+
+作者 [Gaurav Tiwari](https://gauravtiwari.org/nano-banana-3/#recoloring-one-part-with-select) 来自 Gaurav Tiwari · 📎 需要上传参考图
+
+```text
+Recolor this heel loop to electric blue #2563EB
+```
+
+<a id="nb3-0163"></a>
+
+### 将书桌上的白咖啡杯换成一杯橙汁
+
+<img src="images/nb3-0163-1.webp" width="420" alt="将书桌上的白咖啡杯换成一杯橙汁">
+
+作者 [yliu23647](https://yari.lol/nano-banana-3-test/#s2) 来自 亚里的博客 · 📎 需要上传参考图
+
+```text
+把桌上的白色咖啡杯换成一只透明玻璃杯，杯里装着橙汁。除了这只杯子，画面里其他所有东西都保持完全不变。
+```
+
+<a id="nb3-0164"></a>
+
+### 将陶瓷台灯底座从珊瑚色改为钴蓝色，保留午后光影
+
+<img src="images/nb3-0164-1.webp" width="300" alt="将陶瓷台灯底座从珊瑚色改为钴蓝色，保留午后光影"> <img src="images/nb3-0164-2.webp" width="300" alt="将陶瓷台灯底座从珊瑚色改为钴蓝色，保留午后光影">
+
+作者 [Vasu Deo Sankrityayan](https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-2-edit-one-object-while-preserving-the-scene) 来自 Analytics Vidhya · 📎 需要上传参考图
+
+```text
+Change only the ceramic lamp base from coral to cobalt blue. Preserve the lamp shade, fern, picture, furniture, composition, lighting and shadows. Keep the image anonymous, without names, organizations, contact details or signatures.
+```
+
+<a id="nb3-0165"></a>
+
+### 保留客厅视角与挂画，用浅橡木和亚麻重做日式北欧混搭软装
+
+<img src="images/nb3-0165-1.webp" width="420" alt="保留客厅视角与挂画，用浅橡木和亚麻重做日式北欧混搭软装">
+
+作者 [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-101) 来自 PromptsLove · 📎 需要上传参考图
+
+```text
+Redesign this living room in a warm Japandi style: light oak furniture, a beige linen sofa, a round paper lantern floor lamp, a low oak coffee table, a wool rug, and a few indoor plants. Keep the room layout, windows, curtains, walls, and camera angle exactly the same.
 ```
 
 ## 透明 PNG 与抠图

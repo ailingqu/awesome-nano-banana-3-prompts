@@ -4602,6 +4602,151 @@
         "text-edit",
         "new-year"
       ]
+    },
+    {
+      "id": "nb3-0161",
+      "title": "Move a blue mug to the right of a wooden plate without flipping the handle",
+      "title_zh": "把蓝杯移到木盘右侧，保持杯柄朝向和盘面木纹",
+      "category": "Layers & Object Editing",
+      "prompt": "マグカップをお皿の右側に移動してください。マグカップの取っ手の向き、形と色、木のお皿の位置と質感、背景は変えないでください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0161-1.webp",
+        "images/nb3-0161-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "ハル | AI活用沼",
+          "handle": "haru_ai_numa",
+          "profile_url": "https://note.com/haru_ai_numa"
+        },
+        "url": "https://note.com/haru_ai_numa/n/nd4a83191fa40#5d6dd1cb-8be2-44be-b36e-79a25abcdf60",
+        "article_likes": 1
+      },
+      "likes": null,
+      "posted": "2026-12-25",
+      "added": "2026-12-28",
+      "tags": [
+        "object-edit",
+        "watercolor",
+        "placement"
+      ]
+    },
+    {
+      "id": "nb3-0162",
+      "title": "Recolor only the heel loop of a running shoe to electric blue",
+      "title_zh": "只把跑鞋后跟提环改成电光蓝 #2563EB",
+      "category": "Layers & Object Editing",
+      "prompt": "Recolor this heel loop to electric blue #2563EB",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0162-1.webp",
+        "images/nb3-0162-2.webp"
+      ],
+      "source": {
+        "platform": "Gaurav Tiwari",
+        "author": {
+          "name": "Gaurav Tiwari",
+          "handle": "gauravtiwari",
+          "profile_url": "https://gauravtiwari.org/"
+        },
+        "url": "https://gauravtiwari.org/nano-banana-3/#recoloring-one-part-with-select"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-28",
+      "tags": [
+        "object-edit",
+        "hex-color",
+        "running-shoe"
+      ]
+    },
+    {
+      "id": "nb3-0163",
+      "title": "Swap a white coffee mug for a glass of orange juice on a desk",
+      "title_zh": "将书桌上的白咖啡杯换成一杯橙汁",
+      "category": "Layers & Object Editing",
+      "prompt": "把桌上的白色咖啡杯换成一只透明玻璃杯，杯里装着橙汁。除了这只杯子，画面里其他所有东西都保持完全不变。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0163-1.webp"
+      ],
+      "source": {
+        "platform": "亚里的博客",
+        "author": {
+          "name": "yliu23647",
+          "handle": "yliu23647",
+          "profile_url": "https://yari.lol/about/"
+        },
+        "url": "https://yari.lol/nano-banana-3-test/#s2"
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-28",
+      "tags": [
+        "object-edit",
+        "still-life",
+        "replacement"
+      ]
+    },
+    {
+      "id": "nb3-0164",
+      "title": "Change a ceramic lamp base from coral to cobalt blue in afternoon light",
+      "title_zh": "将陶瓷台灯底座从珊瑚色改为钴蓝色，保留午后光影",
+      "category": "Layers & Object Editing",
+      "prompt": "Change only the ceramic lamp base from coral to cobalt blue. Preserve the lamp shade, fern, picture, furniture, composition, lighting and shadows. Keep the image anonymous, without names, organizations, contact details or signatures.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0164-1.webp",
+        "images/nb3-0164-2.webp"
+      ],
+      "source": {
+        "platform": "Analytics Vidhya",
+        "author": {
+          "name": "Vasu Deo Sankrityayan",
+          "handle": "vasudeo321",
+          "profile_url": "https://www.analyticsvidhya.com/blog/author/vasudeo321/"
+        },
+        "url": "https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-2-edit-one-object-while-preserving-the-scene"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-28",
+      "tags": [
+        "object-edit",
+        "interior",
+        "recolor",
+        "lighting"
+      ]
+    },
+    {
+      "id": "nb3-0165",
+      "title": "Restyle a living room with light oak and linen while keeping the camera angle",
+      "title_zh": "保留客厅视角与挂画，用浅橡木和亚麻重做日式北欧混搭软装",
+      "category": "Layers & Object Editing",
+      "prompt": "Redesign this living room in a warm Japandi style: light oak furniture, a beige linen sofa, a round paper lantern floor lamp, a low oak coffee table, a wool rug, and a few indoor plants. Keep the room layout, windows, curtains, walls, and camera angle exactly the same.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0165-1.webp"
+      ],
+      "source": {
+        "platform": "PromptsLove",
+        "author": {
+          "name": "Ramanpal Singh",
+          "handle": "ramanpal-singh",
+          "profile_url": "https://promptslove.com/blog/author/ramanpal-singh/"
+        },
+        "url": "https://promptslove.com/blog/nano-banana-3-review/#block-101"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-28",
+      "tags": [
+        "interior",
+        "redesign",
+        "japandi"
+      ]
     }
   ]
 }

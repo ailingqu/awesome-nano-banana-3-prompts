@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27-blue) ![Prompts](https://img.shields.io/badge/prompts-158-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-163-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**158 prompts** · 8 categories · last update **2026-12-27**
+**163 prompts** · 8 categories · last update **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (26)
+- [Layers & Object Editing](#layers--object-editing) (31)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (10)
 - [Infographics & Knowledge](#infographics--knowledge) (15)
 - [Characters & Consistency](#characters--consistency) (12)
@@ -3599,6 +3599,66 @@ by [npaka](https://note.com/npaka/n/n01371ef3df28#92c00711-97ed-4390-86b9-d4bfd5
 
 ```text
 この4:3のイラストを横長21:9のパノラマ構図に自然に拡張（アウトペインティング）してください。中央の2体のキャラクター、テーブル、ケーキ、マグカップ、壁の『SPACE CAFE』看板はそのまま厳密に維持し、左側には開放的な大きな窓と観葉植物・別の木製カフェ席を、右側にはエスプレッソマシンやケーキのショーケースが並ぶおしゃれなカフェカウンターを同じ画風とライティングで自然に描き足してください。
+```
+
+<a id="nb3-0161"></a>
+
+### Move a blue mug to the right of a wooden plate without flipping the handle
+
+<img src="images/nb3-0161-1.webp" width="300" alt="Move a blue mug to the right of a wooden plate without flipping the handle"> <img src="images/nb3-0161-2.webp" width="300" alt="Move a blue mug to the right of a wooden plate without flipping the handle">
+
+by [ハル | AI活用沼](https://note.com/haru_ai_numa/n/nd4a83191fa40#5d6dd1cb-8be2-44be-b36e-79a25abcdf60) on note · 📎 Needs an input image
+
+```text
+マグカップをお皿の右側に移動してください。マグカップの取っ手の向き、形と色、木のお皿の位置と質感、背景は変えないでください。
+```
+
+<a id="nb3-0162"></a>
+
+### Recolor only the heel loop of a running shoe to electric blue
+
+<img src="images/nb3-0162-1.webp" width="300" alt="Recolor only the heel loop of a running shoe to electric blue"> <img src="images/nb3-0162-2.webp" width="300" alt="Recolor only the heel loop of a running shoe to electric blue">
+
+by [Gaurav Tiwari](https://gauravtiwari.org/nano-banana-3/#recoloring-one-part-with-select) on Gaurav Tiwari · 📎 Needs an input image
+
+```text
+Recolor this heel loop to electric blue #2563EB
+```
+
+<a id="nb3-0163"></a>
+
+### Swap a white coffee mug for a glass of orange juice on a desk
+
+<img src="images/nb3-0163-1.webp" width="420" alt="Swap a white coffee mug for a glass of orange juice on a desk">
+
+by [yliu23647](https://yari.lol/nano-banana-3-test/#s2) on 亚里的博客 · 📎 Needs an input image
+
+```text
+把桌上的白色咖啡杯换成一只透明玻璃杯，杯里装着橙汁。除了这只杯子，画面里其他所有东西都保持完全不变。
+```
+
+<a id="nb3-0164"></a>
+
+### Change a ceramic lamp base from coral to cobalt blue in afternoon light
+
+<img src="images/nb3-0164-1.webp" width="300" alt="Change a ceramic lamp base from coral to cobalt blue in afternoon light"> <img src="images/nb3-0164-2.webp" width="300" alt="Change a ceramic lamp base from coral to cobalt blue in afternoon light">
+
+by [Vasu Deo Sankrityayan](https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-2-edit-one-object-while-preserving-the-scene) on Analytics Vidhya · 📎 Needs an input image
+
+```text
+Change only the ceramic lamp base from coral to cobalt blue. Preserve the lamp shade, fern, picture, furniture, composition, lighting and shadows. Keep the image anonymous, without names, organizations, contact details or signatures.
+```
+
+<a id="nb3-0165"></a>
+
+### Restyle a living room with light oak and linen while keeping the camera angle
+
+<img src="images/nb3-0165-1.webp" width="420" alt="Restyle a living room with light oak and linen while keeping the camera angle">
+
+by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-101) on PromptsLove · 📎 Needs an input image
+
+```text
+Redesign this living room in a warm Japandi style: light oak furniture, a beige linen sofa, a round paper lantern floor lamp, a low oak coffee table, a wool rug, and a few indoor plants. Keep the room layout, windows, curtains, walls, and camera angle exactly the same.
 ```
 
 ## Transparent PNG & Cutouts
