@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-165-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-166-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **165 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
+共 **166 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (24)
+- [海报与字体排版](#海报与字体排版) (25)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
@@ -860,6 +860,18 @@ Redesign only the vinyl record sleeve in this photograph. Replace the existing b
 
 ```text
 右下の文字を「令和九年 元旦」に変えて。ほかはそのまま
+```
+
+<a id="nb3-0168"></a>
+
+### 把灯箱上的 COFFEE 换成 BANANA，保留原字形与暖光
+
+<img src="images/nb3-0168-1.webp" width="420" alt="把灯箱上的 COFFEE 换成 BANANA，保留原字形与暖光">
+
+作者 [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-107) 来自 PromptsLove · 📎 需要上传参考图
+
+```text
+Change the illuminated sign text from "COFFEE" to "BANANA". Keep the same letter style, warm glow, sign box, lighting, and dark background exactly the same.
 ```
 
 ## 摄影与人像

@@ -4804,6 +4804,34 @@
         "stickers",
         "transparency"
       ]
+    },
+    {
+      "id": "nb3-0168",
+      "title": "Replace COFFEE with BANANA on a glowing sign without changing the lettering style",
+      "title_zh": "把灯箱上的 COFFEE 换成 BANANA，保留原字形与暖光",
+      "category": "Posters & Typography",
+      "prompt": "Change the illuminated sign text from \"COFFEE\" to \"BANANA\". Keep the same letter style, warm glow, sign box, lighting, and dark background exactly the same.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0168-1.webp"
+      ],
+      "source": {
+        "platform": "PromptsLove",
+        "author": {
+          "name": "Ramanpal Singh",
+          "handle": "ramanpal-singh",
+          "profile_url": "https://promptslove.com/blog/author/ramanpal-singh/"
+        },
+        "url": "https://promptslove.com/blog/nano-banana-3-review/#block-107"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-28",
+      "tags": [
+        "sign",
+        "typography",
+        "text-edit"
+      ]
     }
   ]
 }

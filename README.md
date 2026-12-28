@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-165-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-166-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**165 prompts** · 8 categories · last update **2026-12-28**
+**166 prompts** · 8 categories · last update **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (24)
+- [Posters & Typography](#posters--typography) (25)
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
@@ -860,6 +860,18 @@ by [あい｜AI見習い](https://note.com/minarai_ai/n/nbc1b480df148#14f53bfa-1
 
 ```text
 右下の文字を「令和九年 元旦」に変えて。ほかはそのまま
+```
+
+<a id="nb3-0168"></a>
+
+### Replace COFFEE with BANANA on a glowing sign without changing the lettering style
+
+<img src="images/nb3-0168-1.webp" width="420" alt="Replace COFFEE with BANANA on a glowing sign without changing the lettering style">
+
+by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-107) on PromptsLove · 📎 Needs an input image
+
+```text
+Change the illuminated sign text from "COFFEE" to "BANANA". Keep the same letter style, warm glow, sign box, lighting, and dark background exactly the same.
 ```
 
 ## Photography & Portraits
