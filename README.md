@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-166-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-167-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**166 prompts** · 8 categories · last update **2026-12-28**
+**167 prompts** · 8 categories · last update **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (31)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
-- [Infographics & Knowledge](#infographics--knowledge) (15)
+- [Infographics & Knowledge](#infographics--knowledge) (16)
 - [Characters & Consistency](#characters--consistency) (12)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -4177,6 +4177,18 @@ STEP4：SNS・noteへの投稿
 ・文字の大きさや余白にメリハリをつける
 ・不要な装飾や飾り線は入れない
 ・スマートフォンでも読みやすい構成
+```
+
+<a id="nb3-0169"></a>
+
+### A four-stage data pipeline from raw files to a dashboard
+
+<img src="images/nb3-0169-1.webp" width="420" alt="A four-stage data pipeline from raw files to a dashboard">
+
+by [Vasu Deo Sankrityayan](https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-1-explain-a-data-pipeline) on Analytics Vidhya
+
+```text
+Create an anonymous, unsigned landscape teaching illustration showing a four-stage data pipeline: raw files, validation, transformation, and dashboard. Use exactly those four labels and arrows in that order, with clear visual metaphors for each stage. Do not include personal information, names, organizations, contact details, signatures or watermarks.
 ```
 
 ## Characters & Consistency

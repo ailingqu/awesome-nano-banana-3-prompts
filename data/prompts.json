@@ -4832,6 +4832,34 @@
         "typography",
         "text-edit"
       ]
+    },
+    {
+      "id": "nb3-0169",
+      "title": "A four-stage data pipeline from raw files to a dashboard",
+      "title_zh": "从原始文件到仪表盘的四步数据处理图",
+      "category": "Infographics & Knowledge",
+      "prompt": "Create an anonymous, unsigned landscape teaching illustration showing a four-stage data pipeline: raw files, validation, transformation, and dashboard. Use exactly those four labels and arrows in that order, with clear visual metaphors for each stage. Do not include personal information, names, organizations, contact details, signatures or watermarks.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0169-1.webp"
+      ],
+      "source": {
+        "platform": "Analytics Vidhya",
+        "author": {
+          "name": "Vasu Deo Sankrityayan",
+          "handle": "vasudeo321",
+          "profile_url": "https://www.analyticsvidhya.com/blog/author/vasudeo321/"
+        },
+        "url": "https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-1-explain-a-data-pipeline"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-28",
+      "tags": [
+        "data-pipeline",
+        "diagram",
+        "education"
+      ]
     }
   ]
 }

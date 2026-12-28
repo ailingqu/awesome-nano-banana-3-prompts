@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-166-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-167-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **166 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
+共 **167 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (31)
 - [透明 PNG 与抠图](#透明-png-与抠图) (12)
-- [信息图与知识类](#信息图与知识类) (15)
+- [信息图与知识类](#信息图与知识类) (16)
 - [角色与一致性](#角色与一致性) (12)
 - [怎么用](#怎么用)
 
@@ -4177,6 +4177,18 @@ STEP4：SNS・noteへの投稿
 ・文字の大きさや余白にメリハリをつける
 ・不要な装飾や飾り線は入れない
 ・スマートフォンでも読みやすい構成
+```
+
+<a id="nb3-0169"></a>
+
+### 从原始文件到仪表盘的四步数据处理图
+
+<img src="images/nb3-0169-1.webp" width="420" alt="从原始文件到仪表盘的四步数据处理图">
+
+作者 [Vasu Deo Sankrityayan](https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/#h-1-explain-a-data-pipeline) 来自 Analytics Vidhya
+
+```text
+Create an anonymous, unsigned landscape teaching illustration showing a four-stage data pipeline: raw files, validation, transformation, and dashboard. Use exactly those four labels and arrows in that order, with clear visual metaphors for each stage. Do not include personal information, names, organizations, contact details, signatures or watermarks.
 ```
 
 ## 角色与一致性
