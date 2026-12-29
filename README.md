@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-175-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-176-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**175 prompts** · 8 categories · last update **2026-12-29**
+**176 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (34)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
-- [Infographics & Knowledge](#infographics--knowledge) (16)
+- [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (13)
 - [How to use these prompts](#how-to-use-these-prompts)
 
@@ -4274,6 +4274,26 @@ by [Vasu Deo Sankrityayan](https://www.analyticsvidhya.com/blog/2026/12/nano-ban
 ```text
 Create an anonymous, unsigned landscape teaching illustration showing a four-stage data pipeline: raw files, validation, transformation, and dashboard. Use exactly those four labels and arrows in that order, with clear visual metaphors for each stage. Do not include personal information, names, organizations, contact details, signatures or watermarks.
 ```
+
+<a id="nb3-0178"></a>
+
+### How an espresso machine works, from water tank to cup
+
+<img src="images/nb3-0178-1.webp" width="420" alt="How an espresso machine works, from water tank to cup">
+
+by [Nikita Pyrkh](https://nexfield.academy/en/knowledge/nano-banana-3/#anchor10) on Nexfield Academy
+
+<details><summary>Prompt</summary>
+
+```text
+Create a 16:9 isometric 3D infographic titled "HOW AN ESPRESSO MACHINE WORKS". Render a pump-driven home espresso machine with a water tank and a single boiler as a clean 3D cutaway. Use an elevated front-right orthographic view with parallel edges. Cut away the right side of the casing so the internal parts and tubing are visible, with the portafilter and cup clearly visible at the front. Use brushed metal, matte surfaces, soft studio lighting, and a warm off-white background.
+
+Show one continuous flow with arrowheads in this exact order: "WATER TANK", "PUMP", "BOILER", "GROUP HEAD", "GROUND COFFEE", "CUP". Use blue for cold water from the tank through the pump to the boiler. Use orange for hot water from the boiler through the group head and into the ground coffee inside the portafilter basket. Use dark brown for espresso flowing from the spout into the cup after passing through the coffee.
+
+Place the six English labels around the cutaway in large, horizontal sans-serif type. Connect each label to its part with a thin leader line, visually distinct from the colored flow arrows. Copy the title and labels exactly. Show only the brewing circuit, with no extra text, logos, or steam circuit.
+```
+
+</details>
 
 ## Characters & Consistency
 

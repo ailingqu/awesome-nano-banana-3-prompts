@@ -5091,6 +5091,34 @@
         "orthographic",
         "transparent"
       ]
+    },
+    {
+      "id": "nb3-0178",
+      "title": "How an espresso machine works, from water tank to cup",
+      "title_zh": "用六个英文标注和双色水路图解意式咖啡机",
+      "category": "Infographics & Knowledge",
+      "prompt": "Create a 16:9 isometric 3D infographic titled \"HOW AN ESPRESSO MACHINE WORKS\". Render a pump-driven home espresso machine with a water tank and a single boiler as a clean 3D cutaway. Use an elevated front-right orthographic view with parallel edges. Cut away the right side of the casing so the internal parts and tubing are visible, with the portafilter and cup clearly visible at the front. Use brushed metal, matte surfaces, soft studio lighting, and a warm off-white background.\n\nShow one continuous flow with arrowheads in this exact order: \"WATER TANK\", \"PUMP\", \"BOILER\", \"GROUP HEAD\", \"GROUND COFFEE\", \"CUP\". Use blue for cold water from the tank through the pump to the boiler. Use orange for hot water from the boiler through the group head and into the ground coffee inside the portafilter basket. Use dark brown for espresso flowing from the spout into the cup after passing through the coffee.\n\nPlace the six English labels around the cutaway in large, horizontal sans-serif type. Connect each label to its part with a thin leader line, visually distinct from the colored flow arrows. Copy the title and labels exactly. Show only the brewing circuit, with no extra text, logos, or steam circuit.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0178-1.webp"
+      ],
+      "source": {
+        "platform": "Nexfield Academy",
+        "author": {
+          "name": "Nikita Pyrkh",
+          "handle": "nikita-pyrkh",
+          "profile_url": "https://nexfield.academy/en/authors/nikita-pyrkh/"
+        },
+        "url": "https://nexfield.academy/en/knowledge/nano-banana-3/#anchor10"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-29",
+      "tags": [
+        "espresso",
+        "diagram",
+        "cutaway"
+      ]
     }
   ]
 }

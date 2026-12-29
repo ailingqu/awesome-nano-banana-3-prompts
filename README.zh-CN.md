@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-175-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-176-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **175 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
+共 **176 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -26,7 +26,7 @@
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
 - [透明 PNG 与抠图](#透明-png-与抠图) (12)
-- [信息图与知识类](#信息图与知识类) (16)
+- [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (13)
 - [怎么用](#怎么用)
 
@@ -4274,6 +4274,26 @@ STEP4：SNS・noteへの投稿
 ```text
 Create an anonymous, unsigned landscape teaching illustration showing a four-stage data pipeline: raw files, validation, transformation, and dashboard. Use exactly those four labels and arrows in that order, with clear visual metaphors for each stage. Do not include personal information, names, organizations, contact details, signatures or watermarks.
 ```
+
+<a id="nb3-0178"></a>
+
+### 用六个英文标注和双色水路图解意式咖啡机
+
+<img src="images/nb3-0178-1.webp" width="420" alt="用六个英文标注和双色水路图解意式咖啡机">
+
+作者 [Nikita Pyrkh](https://nexfield.academy/en/knowledge/nano-banana-3/#anchor10) 来自 Nexfield Academy
+
+<details><summary>提示词</summary>
+
+```text
+Create a 16:9 isometric 3D infographic titled "HOW AN ESPRESSO MACHINE WORKS". Render a pump-driven home espresso machine with a water tank and a single boiler as a clean 3D cutaway. Use an elevated front-right orthographic view with parallel edges. Cut away the right side of the casing so the internal parts and tubing are visible, with the portafilter and cup clearly visible at the front. Use brushed metal, matte surfaces, soft studio lighting, and a warm off-white background.
+
+Show one continuous flow with arrowheads in this exact order: "WATER TANK", "PUMP", "BOILER", "GROUP HEAD", "GROUND COFFEE", "CUP". Use blue for cold water from the tank through the pump to the boiler. Use orange for hot water from the boiler through the group head and into the ground coffee inside the portafilter basket. Use dark brown for espresso flowing from the spout into the cup after passing through the coffee.
+
+Place the six English labels around the cutaway in large, horizontal sans-serif type. Connect each label to its part with a thin leader line, visually distinct from the colored flow arrows. Copy the title and labels exactly. Show only the brewing circuit, with no extra text, logos, or steam circuit.
+```
+
+</details>
 
 ## 角色与一致性
 
