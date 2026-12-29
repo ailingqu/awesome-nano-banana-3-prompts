@@ -4860,6 +4860,92 @@
         "diagram",
         "education"
       ]
+    },
+    {
+      "id": "nb3-0170",
+      "title": "Night sky and reversed lettering for an illustrated travel cover",
+      "title_zh": "将旅行插画背景换成星月夜空，调整文字颜色",
+      "category": "Layers & Object Editing",
+      "prompt": "背景だけを夜の時間帯に変更し、文字色を調整する",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0170-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "むみま｜道具道",
+          "handle": "mumima",
+          "profile_url": "https://note.com/mumima"
+        },
+        "url": "https://note.com/mumima/n/n0ab283251eff#2c7ba361-2b6f-40ee-bf51-74f8350770d6",
+        "article_likes": 33
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-29",
+      "tags": [
+        "night",
+        "lettering",
+        "illustration"
+      ]
+    },
+    {
+      "id": "nb3-0171",
+      "title": "Replace a masked camp chair with a sage green cooler by the lake",
+      "title_zh": "用蒙版将湖畔帐篷旁的折叠椅换成灰绿色保冷箱",
+      "category": "Layers & Object Editing",
+      "prompt": "Replace the masked area with a hard-sided sage green cooler box with a white lid and two side handles, standing on the grass at the same scale as the chair it replaces. Keep the tent and the lakeside background unchanged, with matching morning light.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0171-1.webp"
+      ],
+      "source": {
+        "platform": "fal",
+        "author": {
+          "name": "John Ozuysal",
+          "handle": "",
+          "profile_url": "https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1"
+        },
+        "url": "https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1"
+      },
+      "likes": null,
+      "posted": "2026-12-14",
+      "added": "2026-12-29",
+      "tags": [
+        "mask",
+        "object-replacement",
+        "camping"
+      ]
+    },
+    {
+      "id": "nb3-0172",
+      "title": "A Cairo rooftop café after dark with glowing string lights and candles",
+      "title_zh": "将开罗屋顶咖啡馆改为夜景，点亮灯串与桌上烛火",
+      "category": "Layers & Object Editing",
+      "prompt": "Turn this into the same exact scene at night: deep blue night sky, string lights on with a warm glow, candles on the tables, minarets lit up in the distance. Keep every table, chair, plant and the camera angle exactly the same.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0172-1.webp",
+        "images/nb3-0172-2.webp"
+      ],
+      "source": {
+        "platform": "Esso AI Show",
+        "author": {
+          "name": "Essam Nooreldin",
+          "handle": "admin",
+          "profile_url": "https://essoaishow.com/author/admin/"
+        },
+        "url": "https://essoaishow.com/nano-banana-3-review-google-flow-image-editing/"
+      },
+      "likes": null,
+      "posted": "2026-12-15",
+      "added": "2026-12-29",
+      "tags": [
+        "relighting",
+        "night",
+        "architecture"
+      ]
     }
   ]
 }

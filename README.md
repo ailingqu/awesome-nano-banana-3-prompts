@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-167-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-170-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**167 prompts** · 8 categories · last update **2026-12-28**
+**170 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (31)
+- [Layers & Object Editing](#layers--object-editing) (34)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
 - [Infographics & Knowledge](#infographics--knowledge) (16)
 - [Characters & Consistency](#characters--consistency) (12)
@@ -3671,6 +3671,42 @@ by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-101
 
 ```text
 Redesign this living room in a warm Japandi style: light oak furniture, a beige linen sofa, a round paper lantern floor lamp, a low oak coffee table, a wool rug, and a few indoor plants. Keep the room layout, windows, curtains, walls, and camera angle exactly the same.
+```
+
+<a id="nb3-0170"></a>
+
+### Night sky and reversed lettering for an illustrated travel cover
+
+<img src="images/nb3-0170-1.webp" width="420" alt="Night sky and reversed lettering for an illustrated travel cover">
+
+by [むみま｜道具道](https://note.com/mumima/n/n0ab283251eff#2c7ba361-2b6f-40ee-bf51-74f8350770d6) on note · 📎 Needs an input image
+
+```text
+背景だけを夜の時間帯に変更し、文字色を調整する
+```
+
+<a id="nb3-0171"></a>
+
+### Replace a masked camp chair with a sage green cooler by the lake
+
+<img src="images/nb3-0171-1.webp" width="420" alt="Replace a masked camp chair with a sage green cooler by the lake">
+
+by [John Ozuysal](https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1) on fal · 📎 Needs an input image
+
+```text
+Replace the masked area with a hard-sided sage green cooler box with a white lid and two side handles, standing on the grass at the same scale as the chair it replaces. Keep the tent and the lakeside background unchanged, with matching morning light.
+```
+
+<a id="nb3-0172"></a>
+
+### A Cairo rooftop café after dark with glowing string lights and candles
+
+<img src="images/nb3-0172-1.webp" width="300" alt="A Cairo rooftop café after dark with glowing string lights and candles"> <img src="images/nb3-0172-2.webp" width="300" alt="A Cairo rooftop café after dark with glowing string lights and candles">
+
+by [Essam Nooreldin](https://essoaishow.com/nano-banana-3-review-google-flow-image-editing/) on Esso AI Show · 📎 Needs an input image
+
+```text
+Turn this into the same exact scene at night: deep blue night sky, string lights on with a warm glow, candles on the tables, minarets lit up in the distance. Keep every table, chair, plant and the camera angle exactly the same.
 ```
 
 ## Transparent PNG & Cutouts

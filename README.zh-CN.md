@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--28-blue) ![Prompts](https://img.shields.io/badge/prompts-167-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-170-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **167 条提示词** · 8 个分类 · 最近更新 **2026-12-28**
+共 **170 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (31)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
 - [透明 PNG 与抠图](#透明-png-与抠图) (12)
 - [信息图与知识类](#信息图与知识类) (16)
 - [角色与一致性](#角色与一致性) (12)
@@ -3671,6 +3671,42 @@ Change only the ceramic lamp base from coral to cobalt blue. Preserve the lamp s
 
 ```text
 Redesign this living room in a warm Japandi style: light oak furniture, a beige linen sofa, a round paper lantern floor lamp, a low oak coffee table, a wool rug, and a few indoor plants. Keep the room layout, windows, curtains, walls, and camera angle exactly the same.
+```
+
+<a id="nb3-0170"></a>
+
+### 将旅行插画背景换成星月夜空，调整文字颜色
+
+<img src="images/nb3-0170-1.webp" width="420" alt="将旅行插画背景换成星月夜空，调整文字颜色">
+
+作者 [むみま｜道具道](https://note.com/mumima/n/n0ab283251eff#2c7ba361-2b6f-40ee-bf51-74f8350770d6) 来自 note · 📎 需要上传参考图
+
+```text
+背景だけを夜の時間帯に変更し、文字色を調整する
+```
+
+<a id="nb3-0171"></a>
+
+### 用蒙版将湖畔帐篷旁的折叠椅换成灰绿色保冷箱
+
+<img src="images/nb3-0171-1.webp" width="420" alt="用蒙版将湖畔帐篷旁的折叠椅换成灰绿色保冷箱">
+
+作者 [John Ozuysal](https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1) 来自 fal · 📎 需要上传参考图
+
+```text
+Replace the masked area with a hard-sided sage green cooler box with a white lid and two side handles, standing on the grass at the same scale as the chair it replaces. Keep the tent and the lakeside background unchanged, with matching morning light.
+```
+
+<a id="nb3-0172"></a>
+
+### 将开罗屋顶咖啡馆改为夜景，点亮灯串与桌上烛火
+
+<img src="images/nb3-0172-1.webp" width="300" alt="将开罗屋顶咖啡馆改为夜景，点亮灯串与桌上烛火"> <img src="images/nb3-0172-2.webp" width="300" alt="将开罗屋顶咖啡馆改为夜景，点亮灯串与桌上烛火">
+
+作者 [Essam Nooreldin](https://essoaishow.com/nano-banana-3-review-google-flow-image-editing/) 来自 Esso AI Show · 📎 需要上传参考图
+
+```text
+Turn this into the same exact scene at night: deep blue night sky, string lights on with a warm glow, candles on the tables, minarets lit up in the distance. Keep every table, chair, plant and the camera angle exactly the same.
 ```
 
 ## 透明 PNG 与抠图
