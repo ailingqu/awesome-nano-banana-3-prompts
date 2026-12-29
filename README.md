@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-170-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-173-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**170 prompts** · 8 categories · last update **2026-12-29**
+**173 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (25)
+- [Posters & Typography](#posters--typography) (28)
 - [Photography & Portraits](#photography--portraits) (28)
 - [Illustration & 3D](#illustration--3d) (32)
 - [Products & Brand](#products--brand) (11)
@@ -872,6 +872,42 @@ by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-107
 
 ```text
 Change the illuminated sign text from "COFFEE" to "BANANA". Keep the same letter style, warm glow, sign box, lighting, and dark background exactly the same.
+```
+
+<a id="nb3-0173"></a>
+
+### A Japanese picture scroll unfurls across an article header
+
+<img src="images/nb3-0173-1.webp" width="420" alt="A Japanese picture scroll unfurls across an article header">
+
+by [chakkun1121 @AI絵巻物プロジェクト](https://note.com/chakkun1121/n/naac07f7a5412#526693fb-3d55-4d8e-a777-2568a6e42139) on note
+
+```text
+NanoBanana3で絵巻物作成(@chakkun1121)という記事のヘッダー画像
+```
+
+<a id="nb3-0174"></a>
+
+### Restyle a Russian New Year greeting in PT Sans Bold
+
+<img src="images/nb3-0174-1.webp" width="420" alt="Restyle a Russian New Year greeting in PT Sans Bold">
+
+by [Elyras AI](https://www.elyras.ai/blog/nano-banana-3-obzor#шрифт-по-названию) on Elyras AI · 📎 Needs an input image
+
+```text
+Измени шрифт надписи «С Новым 2027 годом!» на PT Sans Bold, цвет и расположение надписи и всё остальное не меняй
+```
+
+<a id="nb3-0175"></a>
+
+### Translate a café sign into Russian while preserving its lettering style
+
+<img src="images/nb3-0175-1.webp" width="420" alt="Translate a café sign into Russian while preserving its lettering style">
+
+by [Elyras AI](https://www.elyras.ai/blog/nano-banana-3-obzor#перевод-надписи-на-русский) on Elyras AI · 📎 Needs an input image
+
+```text
+Замени все английские надписи на вывеске их переводом на русский язык, шрифт, цвет и расположение надписей и всё остальное не меняй
 ```
 
 ## Photography & Portraits

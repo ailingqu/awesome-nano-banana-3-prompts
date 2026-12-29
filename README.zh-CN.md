@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-170-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-173-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **170 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
+共 **173 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (25)
+- [海报与字体排版](#海报与字体排版) (28)
 - [摄影与人像](#摄影与人像) (28)
 - [插画与 3D](#插画与-3d) (32)
 - [产品与品牌](#产品与品牌) (11)
@@ -872,6 +872,42 @@ Redesign only the vinyl record sleeve in this photograph. Replace the existing b
 
 ```text
 Change the illuminated sign text from "COFFEE" to "BANANA". Keep the same letter style, warm glow, sign box, lighting, and dark background exactly the same.
+```
+
+<a id="nb3-0173"></a>
+
+### 将日式绘卷铺展成带作者署名的文章横幅
+
+<img src="images/nb3-0173-1.webp" width="420" alt="将日式绘卷铺展成带作者署名的文章横幅">
+
+作者 [chakkun1121 @AI絵巻物プロジェクト](https://note.com/chakkun1121/n/naac07f7a5412#526693fb-3d55-4d8e-a777-2568a6e42139) 来自 note
+
+```text
+NanoBanana3で絵巻物作成(@chakkun1121)という記事のヘッダー画像
+```
+
+<a id="nb3-0174"></a>
+
+### 将俄文新年贺卡的手写祝词改成 PT Sans Bold
+
+<img src="images/nb3-0174-1.webp" width="420" alt="将俄文新年贺卡的手写祝词改成 PT Sans Bold">
+
+作者 [Elyras AI](https://www.elyras.ai/blog/nano-banana-3-obzor#шрифт-по-названию) 来自 Elyras AI · 📎 需要上传参考图
+
+```text
+Измени шрифт надписи «С Новым 2027 годом!» на PT Sans Bold, цвет и расположение надписи и всё остальное не меняй
+```
+
+<a id="nb3-0175"></a>
+
+### 将咖啡馆招牌上的英文译成俄文，保留原字形风格与布局
+
+<img src="images/nb3-0175-1.webp" width="420" alt="将咖啡馆招牌上的英文译成俄文，保留原字形风格与布局">
+
+作者 [Elyras AI](https://www.elyras.ai/blog/nano-banana-3-obzor#перевод-надписи-на-русский) 来自 Elyras AI · 📎 需要上传参考图
+
+```text
+Замени все английские надписи на вывеске их переводом на русский язык, шрифт, цвет и расположение надписей и всё остальное не меняй
 ```
 
 ## 摄影与人像
