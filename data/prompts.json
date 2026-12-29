@@ -5031,6 +5031,36 @@
         "signage",
         "russian"
       ]
+    },
+    {
+      "id": "nb3-0176",
+      "title": "A girl with a clear umbrella on a rainy street lined with hydrangeas",
+      "title_zh": "雨中撑透明伞的女孩与街边绣球花",
+      "category": "Illustration & 3D",
+      "prompt": "雨と傘をさす少女。高品質なアニメイラスト。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0176-1.webp",
+        "images/nb3-0176-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "reni",
+          "handle": "alive_mango4490",
+          "profile_url": "https://note.com/alive_mango4490"
+        },
+        "url": "https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d9c-d2a211de78fe",
+        "article_likes": 4
+      },
+      "likes": null,
+      "posted": "2026-12-18",
+      "added": "2026-12-29",
+      "tags": [
+        "rain",
+        "umbrella",
+        "anime"
+      ]
     }
   ]
 }

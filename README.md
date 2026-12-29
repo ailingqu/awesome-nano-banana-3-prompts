@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-173-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-174-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**173 prompts** · 8 categories · last update **2026-12-29**
+**174 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (28)
 - [Photography & Portraits](#photography--portraits) (28)
-- [Illustration & 3D](#illustration--3d) (32)
+- [Illustration & 3D](#illustration--3d) (33)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (34)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
@@ -2439,6 +2439,18 @@ by [don / digiCats](https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-
 
 ```text
 夕暮れの港町の石畳の坂道、猫が一匹座っている、水彩画風
+```
+
+<a id="nb3-0176"></a>
+
+### A girl with a clear umbrella on a rainy street lined with hydrangeas
+
+<img src="images/nb3-0176-1.webp" width="300" alt="A girl with a clear umbrella on a rainy street lined with hydrangeas"> <img src="images/nb3-0176-2.webp" width="300" alt="A girl with a clear umbrella on a rainy street lined with hydrangeas">
+
+by [reni](https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d9c-d2a211de78fe) on note
+
+```text
+雨と傘をさす少女。高品質なアニメイラスト。
 ```
 
 ## Products & Brand

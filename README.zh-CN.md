@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-173-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-174-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **173 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
+共 **174 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (28)
 - [摄影与人像](#摄影与人像) (28)
-- [插画与 3D](#插画与-3d) (32)
+- [插画与 3D](#插画与-3d) (33)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
 - [透明 PNG 与抠图](#透明-png-与抠图) (12)
@@ -2439,6 +2439,18 @@ Sharp anime-style shading
 
 ```text
 夕暮れの港町の石畳の坂道、猫が一匹座っている、水彩画風
+```
+
+<a id="nb3-0176"></a>
+
+### 雨中撑透明伞的女孩与街边绣球花
+
+<img src="images/nb3-0176-1.webp" width="300" alt="雨中撑透明伞的女孩与街边绣球花"> <img src="images/nb3-0176-2.webp" width="300" alt="雨中撑透明伞的女孩与街边绣球花">
+
+作者 [reni](https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d9c-d2a211de78fe) 来自 note
+
+```text
+雨と傘をさす少女。高品質なアニメイラスト。
 ```
 
 ## 产品与品牌
