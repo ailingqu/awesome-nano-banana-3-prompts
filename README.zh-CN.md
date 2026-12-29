@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-176-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-177-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **176 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
+共 **177 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (28)
-- [摄影与人像](#摄影与人像) (28)
+- [摄影与人像](#摄影与人像) (29)
 - [插画与 3D](#插画与-3d) (33)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
@@ -1774,6 +1774,26 @@ Outfit: She wears an exquisite pale blush-ivory romantic gown featuring delicate
 Pose and Composition: Captured in an elegant right-facing side profile, she leans gently forward against the white railing, both palms resting naturally upon its surface. Her shoulders remain relaxed, with her chin slightly raised and cascading hair flowing down her back.
 
 Environment and Photography: A secluded garden featuring lush emerald lawns, dense woodland foliage, and warm sunlight filtering through distant trees. Radiant golden-hour backlighting creates a luminous halo around her blonde hair, soft champagne highlights, dreamy atmospheric haze, and delicate cinematic shadows. Shot on Kodak Portra 400 with an 85mm portrait lens at f/1.8. Romantic fairytale couture aesthetic, subtle film grain, realistic lace textures, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.
+```
+
+</details>
+
+<a id="nb3-0179"></a>
+
+### 金色麦田间的浅蓝小车与山脊上的橡树，4:1 胶片全景
+
+<img src="images/nb3-0179-1.webp" width="420" alt="金色麦田间的浅蓝小车与山脊上的橡树，4:1 胶片全景">
+
+作者 [NOLGIA](https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title) 来自 NOLGIA
+
+<details><summary>提示词</summary>
+
+```text
+A panoramic color photograph, 4:1, of rolling golden wheat fields in the late afternoon, on medium format film (a 6x17 panoramic camera, 90 mm lens at f/16, Kodak Portra 160), deep focus. Framing: the horizon a little above the middle, the land filling the lower half.
+
+A two-lane country road winds from the lower left through the fields and over a low rise toward the right, one small pale blue car on it in the middle distance. Long wind-combed rows of ripe wheat in the foreground; a lone oak tree on a ridge on the far right; low dark hills along the horizon; a wide pale sky with long thin clouds.
+
+Low sun from the right: warm light skimming the wheat, long shadows from the tree and the rise, the far hills soft in haze. Mostly wheat gold, sky pale blue second, the small blue car as the accent. Natural, true-to-life color, fine organic grain. No camera equipment visible; no film border; no text, signs or logos anywhere.
 ```
 
 </details>

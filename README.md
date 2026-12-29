@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-176-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-177-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**176 prompts** · 8 categories · last update **2026-12-29**
+**177 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (28)
-- [Photography & Portraits](#photography--portraits) (28)
+- [Photography & Portraits](#photography--portraits) (29)
 - [Illustration & 3D](#illustration--3d) (33)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (34)
@@ -1774,6 +1774,26 @@ Outfit: She wears an exquisite pale blush-ivory romantic gown featuring delicate
 Pose and Composition: Captured in an elegant right-facing side profile, she leans gently forward against the white railing, both palms resting naturally upon its surface. Her shoulders remain relaxed, with her chin slightly raised and cascading hair flowing down her back.
 
 Environment and Photography: A secluded garden featuring lush emerald lawns, dense woodland foliage, and warm sunlight filtering through distant trees. Radiant golden-hour backlighting creates a luminous halo around her blonde hair, soft champagne highlights, dreamy atmospheric haze, and delicate cinematic shadows. Shot on Kodak Portra 400 with an 85mm portrait lens at f/1.8. Romantic fairytale couture aesthetic, subtle film grain, realistic lace textures, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.
+```
+
+</details>
+
+<a id="nb3-0179"></a>
+
+### A 4:1 wheat field panorama with a pale blue car and a lone oak
+
+<img src="images/nb3-0179-1.webp" width="420" alt="A 4:1 wheat field panorama with a pale blue car and a lone oak">
+
+by [NOLGIA](https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title) on NOLGIA
+
+<details><summary>Prompt</summary>
+
+```text
+A panoramic color photograph, 4:1, of rolling golden wheat fields in the late afternoon, on medium format film (a 6x17 panoramic camera, 90 mm lens at f/16, Kodak Portra 160), deep focus. Framing: the horizon a little above the middle, the land filling the lower half.
+
+A two-lane country road winds from the lower left through the fields and over a low rise toward the right, one small pale blue car on it in the middle distance. Long wind-combed rows of ripe wheat in the foreground; a lone oak tree on a ridge on the far right; low dark hills along the horizon; a wide pale sky with long thin clouds.
+
+Low sun from the right: warm light skimming the wheat, long shadows from the tree and the rise, the far hills soft in haze. Mostly wheat gold, sky pale blue second, the small blue car as the accent. Natural, true-to-life color, fine organic grain. No camera equipment visible; no film border; no text, signs or logos anywhere.
 ```
 
 </details>

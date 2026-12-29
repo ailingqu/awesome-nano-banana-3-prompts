@@ -5119,6 +5119,35 @@
         "diagram",
         "cutaway"
       ]
+    },
+    {
+      "id": "nb3-0179",
+      "title": "A 4:1 wheat field panorama with a pale blue car and a lone oak",
+      "title_zh": "金色麦田间的浅蓝小车与山脊上的橡树，4:1 胶片全景",
+      "category": "Photography & Portraits",
+      "prompt": "A panoramic color photograph, 4:1, of rolling golden wheat fields in the late afternoon, on medium format film (a 6x17 panoramic camera, 90 mm lens at f/16, Kodak Portra 160), deep focus. Framing: the horizon a little above the middle, the land filling the lower half.\n\nA two-lane country road winds from the lower left through the fields and over a low rise toward the right, one small pale blue car on it in the middle distance. Long wind-combed rows of ripe wheat in the foreground; a lone oak tree on a ridge on the far right; low dark hills along the horizon; a wide pale sky with long thin clouds.\n\nLow sun from the right: warm light skimming the wheat, long shadows from the tree and the rise, the far hills soft in haze. Mostly wheat gold, sky pale blue second, the small blue car as the accent. Natural, true-to-life color, fine organic grain. No camera equipment visible; no film border; no text, signs or logos anywhere.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0179-1.webp"
+      ],
+      "source": {
+        "platform": "NOLGIA",
+        "author": {
+          "name": "NOLGIA",
+          "handle": "",
+          "profile_url": "https://nolgia.ai"
+        },
+        "url": "https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-29",
+      "tags": [
+        "panorama",
+        "wheat",
+        "landscape",
+        "film"
+      ]
     }
   ]
 }
