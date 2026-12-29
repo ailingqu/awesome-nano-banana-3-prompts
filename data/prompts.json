@@ -5061,6 +5061,36 @@
         "umbrella",
         "anime"
       ]
+    },
+    {
+      "id": "nb3-0177",
+      "title": "Turn a hand-drawn robot into four orthographic views of a clay figure",
+      "title_zh": "将手绘机器人转成透明背景的黏土模型四视图",
+      "category": "Characters & Consistency",
+      "prompt": "A 3D character four-view orthographic reference turnaround sheet (四面図) based on the 2D character drawing in [INPUT_IMAGE], faithfully converted into a physical handmade modeling clay (plasticine/polymer clay) figurine, arranged in a neat 2x2 grid (two rows, two columns) on a completely transparent background.\n\nCRITICAL MATERIAL & STYLE:\nAuthentic handmade modeling clay / plasticine / polymer clay figurine craft style, stop-motion animation aesthetic, handcrafted physical miniature model. Tactile surface details with subtle natural finger-smoothing marks, sculpted layered clay elements, rolled clay strands/coils for hair/textures, pressed clay appliqué shapes, thin rolled clay limbs, small sculpted clay shoes, tiny bead-like clay eyes, and soft natural matte clay sheen. Realistic physical depth, micro-creases, and miniature studio lighting with soft ambient occlusion. Retain exact colors, facial features, clothing, and charming handmade character details from [INPUT_IMAGE].\n\n2X2 GRID LAYOUT (Strict Orthographic Alignment):\nFour full-body views of the exact same character at identical scale, height, and proportions, perfectly vertically and horizontally aligned across a 2-row by 2-column grid:\n- UPPER ROW (Top-Left): Direct straight-on Front View (正面). Standing upright, facing directly forward. Arms held slightly outward in a relaxed, natural A-pose, body completely straight, feet parallel facing forward. Fully reveals all facial features, chest details, and front costume elements.\n- UPPER ROW (Top-Right): Direct Right Profile View (右向き). Figure turned exactly 90 degrees, facing directly to the right. Profile of the face, head, hair, side view of torso and outfit, near arm relaxed, right leg and foot in profile, left leg aligned behind.\n- LOWER ROW (Bottom-Left): Direct straight-on Back View (背面). Viewed from directly behind. Back of hair/head, back of the outfit (plain, showing rear clay texture, no front details), both arms in natural A-pose, rear view of legs and shoes. No facial features or chest markings visible.\n- LOWER ROW (Bottom-Right): Direct Left Profile View (左向き). Figure turned exactly 90 degrees, facing directly to the left. Profile of the face, head, hair, side view of torso and outfit, near arm relaxed, left leg and foot in profile, right leg aligned behind.\n\nSTRICT CONSTRAINTS & FORMAT:\n- POSTURE: Completely upright and straight vertical standing posture. Centered and balanced. No leaning, no tilt.\n- NO PEDESTAL, NO BASE: The figure stands freestanding directly on its own small feet. No circular base, no pedestal, no ground plane, no support wires.\n- NO ACCESSORIES / NO BACKGROUND PROPS: No stars, no floating shapes, no extraneous items. Only the character itself.\n- NO TEXT / NO CAPTIONS: Absolutely zero text, no labels, no words, no annotations, no numbers anywhere on the image.\n- NO LINES / NO GUIDELINES: Absolutely no dashed lines, no dotted lines, no reference lines, no grid lines, no dividing borders, no measurement marks.\n- BACKGROUND: Completely transparent background (alpha transparency cutout), zero floor shadows, no tabletop, completely isolated 4 figures.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0177-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "E.C.",
+          "handle": "eigenbeats",
+          "profile_url": "https://note.com/eigenbeats"
+        },
+        "url": "https://note.com/eigenbeats/n/n2bd6203de2f3#cc4ae3e9-8a85-443f-a928-d95ec5d3dee1",
+        "article_likes": 2
+      },
+      "likes": null,
+      "posted": "2026-12-15",
+      "added": "2026-12-29",
+      "tags": [
+        "clay",
+        "turnaround",
+        "orthographic",
+        "transparent"
+      ]
     }
   ]
 }

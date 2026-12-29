@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-174-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-175-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**174 prompts** · 8 categories · last update **2026-12-29**
+**175 prompts** · 8 categories · last update **2026-12-29**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (34)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
 - [Infographics & Knowledge](#infographics--knowledge) (16)
-- [Characters & Consistency](#characters--consistency) (12)
+- [Characters & Consistency](#characters--consistency) (13)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4543,6 +4543,40 @@ by [npaka](https://note.com/npaka/n/n01371ef3df28#b3f3fd92-5e68-49b0-b039-d177a7
 ```text
 この画像の2体のキャラクター（ピンクのツインテールで黄色い触角が付いた宇宙服の女の子と、額に茶色の3本縞があり目を閉じたベージュの丸い猫キャラクター）の顔立ち・髪型・特徴・画風を完全に一貫させたまま、衣装を『クラシックな探偵スタイル』に着せ替えて別シーンに展開してください。女の子はベージュのトレンチコートと鹿撃ち帽（黄色い触角が帽子の上から出る仕様）を着て虫眼鏡を持ち、猫キャラクターは小さな探偵帽と赤いチェックのマフラーを巻いています。舞台は霧がかかった夜のロンドンの石畳の通り（温かいガス灯と赤い電話ボックスがある）にしてください。
 ```
+
+<a id="nb3-0177"></a>
+
+### Turn a hand-drawn robot into four orthographic views of a clay figure
+
+<img src="images/nb3-0177-1.webp" width="420" alt="Turn a hand-drawn robot into four orthographic views of a clay figure">
+
+by [E.C.](https://note.com/eigenbeats/n/n2bd6203de2f3#cc4ae3e9-8a85-443f-a928-d95ec5d3dee1) on note · 📎 Needs an input image
+
+<details><summary>Prompt</summary>
+
+```text
+A 3D character four-view orthographic reference turnaround sheet (四面図) based on the 2D character drawing in [INPUT_IMAGE], faithfully converted into a physical handmade modeling clay (plasticine/polymer clay) figurine, arranged in a neat 2x2 grid (two rows, two columns) on a completely transparent background.
+
+CRITICAL MATERIAL & STYLE:
+Authentic handmade modeling clay / plasticine / polymer clay figurine craft style, stop-motion animation aesthetic, handcrafted physical miniature model. Tactile surface details with subtle natural finger-smoothing marks, sculpted layered clay elements, rolled clay strands/coils for hair/textures, pressed clay appliqué shapes, thin rolled clay limbs, small sculpted clay shoes, tiny bead-like clay eyes, and soft natural matte clay sheen. Realistic physical depth, micro-creases, and miniature studio lighting with soft ambient occlusion. Retain exact colors, facial features, clothing, and charming handmade character details from [INPUT_IMAGE].
+
+2X2 GRID LAYOUT (Strict Orthographic Alignment):
+Four full-body views of the exact same character at identical scale, height, and proportions, perfectly vertically and horizontally aligned across a 2-row by 2-column grid:
+- UPPER ROW (Top-Left): Direct straight-on Front View (正面). Standing upright, facing directly forward. Arms held slightly outward in a relaxed, natural A-pose, body completely straight, feet parallel facing forward. Fully reveals all facial features, chest details, and front costume elements.
+- UPPER ROW (Top-Right): Direct Right Profile View (右向き). Figure turned exactly 90 degrees, facing directly to the right. Profile of the face, head, hair, side view of torso and outfit, near arm relaxed, right leg and foot in profile, left leg aligned behind.
+- LOWER ROW (Bottom-Left): Direct straight-on Back View (背面). Viewed from directly behind. Back of hair/head, back of the outfit (plain, showing rear clay texture, no front details), both arms in natural A-pose, rear view of legs and shoes. No facial features or chest markings visible.
+- LOWER ROW (Bottom-Right): Direct Left Profile View (左向き). Figure turned exactly 90 degrees, facing directly to the left. Profile of the face, head, hair, side view of torso and outfit, near arm relaxed, left leg and foot in profile, right leg aligned behind.
+
+STRICT CONSTRAINTS & FORMAT:
+- POSTURE: Completely upright and straight vertical standing posture. Centered and balanced. No leaning, no tilt.
+- NO PEDESTAL, NO BASE: The figure stands freestanding directly on its own small feet. No circular base, no pedestal, no ground plane, no support wires.
+- NO ACCESSORIES / NO BACKGROUND PROPS: No stars, no floating shapes, no extraneous items. Only the character itself.
+- NO TEXT / NO CAPTIONS: Absolutely zero text, no labels, no words, no annotations, no numbers anywhere on the image.
+- NO LINES / NO GUIDELINES: Absolutely no dashed lines, no dotted lines, no reference lines, no grid lines, no dividing borders, no measurement marks.
+- BACKGROUND: Completely transparent background (alpha transparency cutout), zero floor shadows, no tabletop, completely isolated 4 figures.
+```
+
+</details>
 
 ## How to use these prompts
 
