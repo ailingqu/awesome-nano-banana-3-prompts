@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-181-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-183-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **181 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **183 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (29)
 - [插画与 3D](#插画与-3d) (33)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (36)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (13)
@@ -3799,6 +3799,30 @@ Replace the masked area with a hard-sided sage green cooler box with a white lid
 
 ```text
 Turn this into the same exact scene at night: deep blue night sky, string lights on with a warm glow, candles on the tables, minarets lit up in the distance. Keep every table, chair, plant and the camera angle exactly the same.
+```
+
+<a id="nb3-0184"></a>
+
+### 按红色箭头把窗边盆栽移到茶几上，再擦掉标记
+
+<img src="images/nb3-0184-1.webp" width="300" alt="按红色箭头把窗边盆栽移到茶几上，再擦掉标记"> <img src="images/nb3-0184-2.webp" width="300" alt="按红色箭头把窗边盆栽移到茶几上，再擦掉标记">
+
+作者 [ハル | AI活用沼](https://note.com/haru_ai_numa/n/n6070993a6c00#b7551972-fa33-4b00-9aae-e9d3e7267162) 来自 note · 📎 需要上传参考图
+
+```text
+窓辺の赤丸で囲んだ小さな観葉植物を、赤い矢印の先の赤丸で囲んだローテーブルの位置に移動してください。元の場所には植物を残さず、ほかの植物や家具、小物は変えないでください。最後に描かれた赤丸と矢印をすべて削除してください。
+```
+
+<a id="nb3-0185"></a>
+
+### 把羊角面包换成覆盆子挞，同步更新咖啡壶上的倒影
+
+<img src="images/nb3-0185-1.webp" width="300" alt="把羊角面包换成覆盆子挞，同步更新咖啡壶上的倒影"> <img src="images/nb3-0185-2.webp" width="300" alt="把羊角面包换成覆盆子挞，同步更新咖啡壶上的倒影">
+
+作者 [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Keep%20the%20exact%20same%20dark%20green%20marble%20table) 来自 vc.ru · 📎 需要上传参考图
+
+```text
+Keep the exact same dark green marble table, mirror-polished chrome espresso pot, saucer, and window lighting untouched, but replace the croissant on the saucer with a vibrant red raspberry tart topped with fresh raspberries and powdered sugar, updating the reflection on the curved chrome espresso pot to reflect the red raspberry tart instead.
 ```
 
 ## 透明 PNG 与抠图

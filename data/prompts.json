@@ -5266,6 +5266,67 @@
         "mascot",
         "transparency"
       ]
+    },
+    {
+      "id": "nb3-0184",
+      "title": "Move a plant from the window to the coffee table and erase the red guides",
+      "title_zh": "按红色箭头把窗边盆栽移到茶几上，再擦掉标记",
+      "category": "Layers & Object Editing",
+      "prompt": "窓辺の赤丸で囲んだ小さな観葉植物を、赤い矢印の先の赤丸で囲んだローテーブルの位置に移動してください。元の場所には植物を残さず、ほかの植物や家具、小物は変えないでください。最後に描かれた赤丸と矢印をすべて削除してください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0184-1.webp",
+        "images/nb3-0184-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "ハル | AI活用沼",
+          "handle": "haru_ai_numa",
+          "profile_url": "https://note.com/haru_ai_numa"
+        },
+        "url": "https://note.com/haru_ai_numa/n/n6070993a6c00#b7551972-fa33-4b00-9aae-e9d3e7267162",
+        "article_likes": 3
+      },
+      "likes": null,
+      "posted": "2026-12-27",
+      "added": "2026-12-30",
+      "tags": [
+        "annotation",
+        "object-move",
+        "watercolor",
+        "interior"
+      ]
+    },
+    {
+      "id": "nb3-0185",
+      "title": "Swap a croissant for a raspberry tart and update its reflection in a chrome pot",
+      "title_zh": "把羊角面包换成覆盆子挞，同步更新咖啡壶上的倒影",
+      "category": "Layers & Object Editing",
+      "prompt": "Keep the exact same dark green marble table, mirror-polished chrome espresso pot, saucer, and window lighting untouched, but replace the croissant on the saucer with a vibrant red raspberry tart topped with fresh raspberries and powdered sugar, updating the reflection on the curved chrome espresso pot to reflect the red raspberry tart instead.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0185-1.webp",
+        "images/nb3-0185-2.webp"
+      ],
+      "source": {
+        "platform": "vc.ru",
+        "author": {
+          "name": "Андрей Калашников / Нейроскуф",
+          "handle": "neyroskuf",
+          "profile_url": "https://vc.ru/neyroskuf"
+        },
+        "url": "https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Keep%20the%20exact%20same%20dark%20green%20marble%20table"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-30",
+      "tags": [
+        "reflection",
+        "food",
+        "object-replacement",
+        "chrome"
+      ]
     }
   ]
 }

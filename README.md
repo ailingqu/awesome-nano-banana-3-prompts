@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-181-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-183-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**181 prompts** · 8 categories · last update **2026-12-30**
+**183 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (29)
 - [Illustration & 3D](#illustration--3d) (33)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (34)
+- [Layers & Object Editing](#layers--object-editing) (36)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (13)
@@ -3799,6 +3799,30 @@ by [Essam Nooreldin](https://essoaishow.com/nano-banana-3-review-google-flow-ima
 
 ```text
 Turn this into the same exact scene at night: deep blue night sky, string lights on with a warm glow, candles on the tables, minarets lit up in the distance. Keep every table, chair, plant and the camera angle exactly the same.
+```
+
+<a id="nb3-0184"></a>
+
+### Move a plant from the window to the coffee table and erase the red guides
+
+<img src="images/nb3-0184-1.webp" width="300" alt="Move a plant from the window to the coffee table and erase the red guides"> <img src="images/nb3-0184-2.webp" width="300" alt="Move a plant from the window to the coffee table and erase the red guides">
+
+by [ハル | AI活用沼](https://note.com/haru_ai_numa/n/n6070993a6c00#b7551972-fa33-4b00-9aae-e9d3e7267162) on note · 📎 Needs an input image
+
+```text
+窓辺の赤丸で囲んだ小さな観葉植物を、赤い矢印の先の赤丸で囲んだローテーブルの位置に移動してください。元の場所には植物を残さず、ほかの植物や家具、小物は変えないでください。最後に描かれた赤丸と矢印をすべて削除してください。
+```
+
+<a id="nb3-0185"></a>
+
+### Swap a croissant for a raspberry tart and update its reflection in a chrome pot
+
+<img src="images/nb3-0185-1.webp" width="300" alt="Swap a croissant for a raspberry tart and update its reflection in a chrome pot"> <img src="images/nb3-0185-2.webp" width="300" alt="Swap a croissant for a raspberry tart and update its reflection in a chrome pot">
+
+by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Keep%20the%20exact%20same%20dark%20green%20marble%20table) on vc.ru · 📎 Needs an input image
+
+```text
+Keep the exact same dark green marble table, mirror-polished chrome espresso pot, saucer, and window lighting untouched, but replace the croissant on the saucer with a vibrant red raspberry tart topped with fresh raspberries and powdered sugar, updating the reflection on the curved chrome espresso pot to reflect the red raspberry tart instead.
 ```
 
 ## Transparent PNG & Cutouts
