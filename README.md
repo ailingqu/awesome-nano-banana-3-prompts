@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-185-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-186-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**185 prompts** · 8 categories · last update **2026-12-30**
+**186 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (30)
-- [Photography & Portraits](#photography--portraits) (29)
+- [Photography & Portraits](#photography--portraits) (30)
 - [Illustration & 3D](#illustration--3d) (35)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (36)
@@ -1821,6 +1821,18 @@ Low sun from the right: warm light skimming the wheat, long shadows from the tre
 ```
 
 </details>
+
+<a id="nb3-0188"></a>
+
+### Five studio objects with precise materials, order and relative sizes
+
+<img src="images/nb3-0188-1.webp" width="420" alt="Five studio objects with precise materials, order and relative sizes">
+
+by [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#4-complex-instructions-both-handled-the-main-constraints) on Toono AI
+
+```text
+Premium studio still life on a warm gray seamless background. Exactly five objects arranged left to right: a red ceramic cube, a blue glass sphere, a yellow metal cone, a green wooden cylinder, a purple ceramic pyramid. The blue sphere is smaller than the red cube. The yellow cone is the tallest object. All five rest on one surface, fully visible, separated by gaps, soft shadows to the right. No text or other objects.
+```
 
 ## Illustration & 3D
 

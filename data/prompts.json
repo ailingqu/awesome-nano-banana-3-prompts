@@ -5385,6 +5385,35 @@
         "cyrillic",
         "transparency"
       ]
+    },
+    {
+      "id": "nb3-0188",
+      "title": "Five studio objects with precise materials, order and relative sizes",
+      "title_zh": "五件几何静物棚拍，指定材质、顺序和相对高度",
+      "category": "Photography & Portraits",
+      "prompt": "Premium studio still life on a warm gray seamless background. Exactly five objects arranged left to right: a red ceramic cube, a blue glass sphere, a yellow metal cone, a green wooden cylinder, a purple ceramic pyramid. The blue sphere is smaller than the red cube. The yellow cone is the tallest object. All five rest on one surface, fully visible, separated by gaps, soft shadows to the right. No text or other objects.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0188-1.webp"
+      ],
+      "source": {
+        "platform": "Toono AI",
+        "author": {
+          "name": "Toono AI",
+          "handle": "",
+          "profile_url": "https://toono.ai"
+        },
+        "url": "https://toono.ai/blog/nano-banana-3-vs-2#4-complex-instructions-both-handled-the-main-constraints"
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-30",
+      "tags": [
+        "still-life",
+        "geometry",
+        "spatial-order",
+        "materials"
+      ]
     }
   ]
 }

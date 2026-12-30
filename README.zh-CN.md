@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-185-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-186-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **185 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **186 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (30)
-- [摄影与人像](#摄影与人像) (29)
+- [摄影与人像](#摄影与人像) (30)
 - [插画与 3D](#插画与-3d) (35)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (36)
@@ -1821,6 +1821,18 @@ Low sun from the right: warm light skimming the wheat, long shadows from the tre
 ```
 
 </details>
+
+<a id="nb3-0188"></a>
+
+### 五件几何静物棚拍，指定材质、顺序和相对高度
+
+<img src="images/nb3-0188-1.webp" width="420" alt="五件几何静物棚拍，指定材质、顺序和相对高度">
+
+作者 [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#4-complex-instructions-both-handled-the-main-constraints) 来自 Toono AI
+
+```text
+Premium studio still life on a warm gray seamless background. Exactly five objects arranged left to right: a red ceramic cube, a blue glass sphere, a yellow metal cone, a green wooden cylinder, a purple ceramic pyramid. The blue sphere is smaller than the red cube. The yellow cone is the tallest object. All five rest on one surface, fully visible, separated by gaps, soft shadows to the right. No text or other objects.
+```
 
 ## 插画与 3D
 
