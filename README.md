@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-179-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-181-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**179 prompts** · 8 categories · last update **2026-12-30**
+**181 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (33)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (34)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (12)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (13)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -3991,6 +3991,30 @@ by [Ramanpal Singh](https://promptslove.com/blog/nano-banana-3-review/#block-153
 
 ```text
 Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a dumbbell, a water bottle, a running shoe, and a heart with a pulse line. Flat vector style with soft gradients and a thick white sticker outline. Fully transparent background, PNG with alpha channel.
+```
+
+<a id="nb3-0182"></a>
+
+### A watercolor slice of strawberry shortcake on a transparent background
+
+<img src="images/nb3-0182-1.webp" width="420" alt="A watercolor slice of strawberry shortcake on a transparent background">
+
+by [コンマリ｜AIエディター×デザイナー](https://note.com/konmari/n/na53f3e46eee7#4ab7a7a2-0752-4314-bbd8-b48d56453db4) on note
+
+```text
+背景を透明にした、水彩画風のいちごのショートケーキを一切れ作ってください。文字やお皿は入れないでください。
+```
+
+<a id="nb3-0183"></a>
+
+### A clay fox holding a teal coffee mug in both paws
+
+<img src="images/nb3-0183-1.webp" width="420" alt="A clay fox holding a teal coffee mug in both paws">
+
+by [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#1-transparent-backgrounds-a-real-measurable-difference) on Toono AI
+
+```text
+Create a single polished 3D clay-style orange fox mascot sitting and holding a small teal coffee mug with both paws. Full body, centered, clear ears and tail, clean edges. Isolated on a genuinely transparent background with alpha, not a checkerboard illustration, no floor, no background, no text. Square composition.
 ```
 
 ## Infographics & Knowledge

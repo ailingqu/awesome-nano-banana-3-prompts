@@ -5207,6 +5207,65 @@
         "cyrillic",
         "typography"
       ]
+    },
+    {
+      "id": "nb3-0182",
+      "title": "A watercolor slice of strawberry shortcake on a transparent background",
+      "title_zh": "透明底水彩草莓奶油蛋糕切片",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "背景を透明にした、水彩画風のいちごのショートケーキを一切れ作ってください。文字やお皿は入れないでください。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0182-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "コンマリ｜AIエディター×デザイナー",
+          "handle": "konmari",
+          "profile_url": "https://note.com/konmari"
+        },
+        "url": "https://note.com/konmari/n/na53f3e46eee7#4ab7a7a2-0752-4314-bbd8-b48d56453db4",
+        "article_likes": 7
+      },
+      "likes": null,
+      "posted": "2026-12-23",
+      "added": "2026-12-30",
+      "tags": [
+        "watercolor",
+        "strawberry",
+        "cake",
+        "transparency"
+      ]
+    },
+    {
+      "id": "nb3-0183",
+      "title": "A clay fox holding a teal coffee mug in both paws",
+      "title_zh": "双爪捧着蓝绿色咖啡杯的黏土小狐狸",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Create a single polished 3D clay-style orange fox mascot sitting and holding a small teal coffee mug with both paws. Full body, centered, clear ears and tail, clean edges. Isolated on a genuinely transparent background with alpha, not a checkerboard illustration, no floor, no background, no text. Square composition.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0183-1.webp"
+      ],
+      "source": {
+        "platform": "Toono AI",
+        "author": {
+          "name": "Toono AI",
+          "handle": "",
+          "profile_url": "https://toono.ai"
+        },
+        "url": "https://toono.ai/blog/nano-banana-3-vs-2#1-transparent-backgrounds-a-real-measurable-difference"
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2026-12-30",
+      "tags": [
+        "fox",
+        "clay",
+        "mascot",
+        "transparency"
+      ]
     }
   ]
 }

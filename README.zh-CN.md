@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-179-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-181-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **179 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **181 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (33)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (34)
-- [透明 PNG 与抠图](#透明-png-与抠图) (12)
+- [透明 PNG 与抠图](#透明-png-与抠图) (14)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (13)
 - [怎么用](#怎么用)
@@ -3991,6 +3991,30 @@ A die-cut sticker of a rocket launching
 
 ```text
 Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a dumbbell, a water bottle, a running shoe, and a heart with a pulse line. Flat vector style with soft gradients and a thick white sticker outline. Fully transparent background, PNG with alpha channel.
+```
+
+<a id="nb3-0182"></a>
+
+### 透明底水彩草莓奶油蛋糕切片
+
+<img src="images/nb3-0182-1.webp" width="420" alt="透明底水彩草莓奶油蛋糕切片">
+
+作者 [コンマリ｜AIエディター×デザイナー](https://note.com/konmari/n/na53f3e46eee7#4ab7a7a2-0752-4314-bbd8-b48d56453db4) 来自 note
+
+```text
+背景を透明にした、水彩画風のいちごのショートケーキを一切れ作ってください。文字やお皿は入れないでください。
+```
+
+<a id="nb3-0183"></a>
+
+### 双爪捧着蓝绿色咖啡杯的黏土小狐狸
+
+<img src="images/nb3-0183-1.webp" width="420" alt="双爪捧着蓝绿色咖啡杯的黏土小狐狸">
+
+作者 [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#1-transparent-backgrounds-a-real-measurable-difference) 来自 Toono AI
+
+```text
+Create a single polished 3D clay-style orange fox mascot sitting and holding a small teal coffee mug with both paws. Full body, centered, clear ears and tail, clean edges. Isolated on a genuinely transparent background with alpha, not a checkerboard illustration, no floor, no background, no text. Square composition.
 ```
 
 ## 信息图与知识类
