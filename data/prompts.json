@@ -5327,6 +5327,64 @@
         "object-replacement",
         "chrome"
       ]
+    },
+    {
+      "id": "nb3-0186",
+      "title": "Redraw slippers in gouache by the fire while keeping the red heel tabs",
+      "title_zh": "用两张参考图画出壁炉前的水粉拖鞋，保留红色提环",
+      "category": "Illustration & 3D",
+      "prompt": "Redraw the slippers from the first image as a gouache illustration in the style of the second image, with the same brush texture and warm amber palette, resting on a rug for a holiday gift guide. The slippers keep their exact shape and their red heel tabs, so a shopper can still recognize the product.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0186-1.webp"
+      ],
+      "source": {
+        "platform": "fal",
+        "author": {
+          "name": "John Ozuysal",
+          "handle": "",
+          "profile_url": "https://fal.ai/learn/devs/nano-banana-3-vs-gpt-image-2-6"
+        },
+        "url": "https://fal.ai/learn/devs/nano-banana-3-vs-gpt-image-2-6"
+      },
+      "likes": null,
+      "posted": "2026-12-16",
+      "added": "2026-12-30",
+      "tags": [
+        "gouache",
+        "style-transfer",
+        "multi-reference",
+        "slippers"
+      ]
+    },
+    {
+      "id": "nb3-0187",
+      "title": "Three isometric icons with Cyrillic labels on a keycap and a metal tag",
+      "title_zh": "立体图标组，俄文键帽、橙色耳机与金属吊牌",
+      "category": "Illustration & 3D",
+      "prompt": "Three isolated glossy 3D isometric UI icons arranged horizontally on a transparent RGBA background with zero floor shadows - left a tactile mechanical keyboard keycap with crisp Cyrillic label 'ПУСК', center sleek matte-orange wireless headphones, right a glossy 3D metallic price tag badge reading 'ХИТ' in bold Cyrillic.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0187-1.webp"
+      ],
+      "source": {
+        "platform": "vc.ru",
+        "author": {
+          "name": "Андрей Калашников / Нейроскуф",
+          "handle": "neyroskuf",
+          "profile_url": "https://vc.ru/neyroskuf"
+        },
+        "url": "https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Three%20isolated%20glossy%203D%20isometric%20UI%20icons"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-30",
+      "tags": [
+        "isometric",
+        "icons",
+        "cyrillic",
+        "transparency"
+      ]
     }
   ]
 }

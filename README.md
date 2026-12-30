@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-183-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-185-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**183 prompts** · 8 categories · last update **2026-12-30**
+**185 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (30)
 - [Photography & Portraits](#photography--portraits) (29)
-- [Illustration & 3D](#illustration--3d) (33)
+- [Illustration & 3D](#illustration--3d) (35)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (36)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
@@ -2495,6 +2495,30 @@ by [reni](https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d
 
 ```text
 雨と傘をさす少女。高品質なアニメイラスト。
+```
+
+<a id="nb3-0186"></a>
+
+### Redraw slippers in gouache by the fire while keeping the red heel tabs
+
+<img src="images/nb3-0186-1.webp" width="420" alt="Redraw slippers in gouache by the fire while keeping the red heel tabs">
+
+by [John Ozuysal](https://fal.ai/learn/devs/nano-banana-3-vs-gpt-image-2-6) on fal · 📎 Needs an input image
+
+```text
+Redraw the slippers from the first image as a gouache illustration in the style of the second image, with the same brush texture and warm amber palette, resting on a rug for a holiday gift guide. The slippers keep their exact shape and their red heel tabs, so a shopper can still recognize the product.
+```
+
+<a id="nb3-0187"></a>
+
+### Three isometric icons with Cyrillic labels on a keycap and a metal tag
+
+<img src="images/nb3-0187-1.webp" width="420" alt="Three isometric icons with Cyrillic labels on a keycap and a metal tag">
+
+by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Three%20isolated%20glossy%203D%20isometric%20UI%20icons) on vc.ru
+
+```text
+Three isolated glossy 3D isometric UI icons arranged horizontally on a transparent RGBA background with zero floor shadows - left a tactile mechanical keyboard keycap with crisp Cyrillic label 'ПУСК', center sleek matte-orange wireless headphones, right a glossy 3D metallic price tag badge reading 'ХИТ' in bold Cyrillic.
 ```
 
 ## Products & Brand

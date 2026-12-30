@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-183-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-185-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **183 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **185 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (30)
 - [摄影与人像](#摄影与人像) (29)
-- [插画与 3D](#插画与-3d) (33)
+- [插画与 3D](#插画与-3d) (35)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (36)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
@@ -2495,6 +2495,30 @@ Sharp anime-style shading
 
 ```text
 雨と傘をさす少女。高品質なアニメイラスト。
+```
+
+<a id="nb3-0186"></a>
+
+### 用两张参考图画出壁炉前的水粉拖鞋，保留红色提环
+
+<img src="images/nb3-0186-1.webp" width="420" alt="用两张参考图画出壁炉前的水粉拖鞋，保留红色提环">
+
+作者 [John Ozuysal](https://fal.ai/learn/devs/nano-banana-3-vs-gpt-image-2-6) 来自 fal · 📎 需要上传参考图
+
+```text
+Redraw the slippers from the first image as a gouache illustration in the style of the second image, with the same brush texture and warm amber palette, resting on a rug for a holiday gift guide. The slippers keep their exact shape and their red heel tabs, so a shopper can still recognize the product.
+```
+
+<a id="nb3-0187"></a>
+
+### 立体图标组，俄文键帽、橙色耳机与金属吊牌
+
+<img src="images/nb3-0187-1.webp" width="420" alt="立体图标组，俄文键帽、橙色耳机与金属吊牌">
+
+作者 [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Three%20isolated%20glossy%203D%20isometric%20UI%20icons) 来自 vc.ru
+
+```text
+Three isolated glossy 3D isometric UI icons arranged horizontally on a transparent RGBA background with zero floor shadows - left a tactile mechanical keyboard keycap with crisp Cyrillic label 'ПУСК', center sleek matte-orange wireless headphones, right a glossy 3D metallic price tag badge reading 'ХИТ' in bold Cyrillic.
 ```
 
 ## 产品与品牌
