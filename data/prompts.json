@@ -5148,6 +5148,65 @@
         "landscape",
         "film"
       ]
+    },
+    {
+      "id": "nb3-0180",
+      "title": "A birthday invitation with Japanese lettering woven in pink and white lace",
+      "title_zh": "用粉白蕾丝织出日文生日会请柬",
+      "category": "Posters & Typography",
+      "prompt": "@lace の 招待状 を 架空の誕生日会の案内。淡いピンクと白。文字は「おたんじょうび会」「3月21日 午後2時」だけ を使用して作成して",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0180-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "AI画像プロンプト研究室",
+          "handle": "pure_dietes9141",
+          "profile_url": "https://note.com/pure_dietes9141"
+        },
+        "url": "https://note.com/pure_dietes9141/n/n4ac6b5516315#43c15a5c-a62c-4c34-ab91-661f6d5e98b1",
+        "article_likes": 1
+      },
+      "likes": null,
+      "posted": "2026-12-29",
+      "added": "2026-12-30",
+      "tags": [
+        "lace",
+        "invitation",
+        "typography",
+        "japanese"
+      ]
+    },
+    {
+      "id": "nb3-0181",
+      "title": "A Russian recipe cover with four whole syrniki and one split in half",
+      "title_zh": "蜂蜜奶酪煎饼食谱封面，四块完整、一块掰开",
+      "category": "Posters & Typography",
+      "prompt": "Сделай вертикальную обложку для домашнего рецепта, формат 3:4. На светлой керамической тарелке ровно пять румяных сырников. Один разломлен пополам, и обе половинки лежат рядом — видно творог внутри. Остальные четыре целые. Рядом с тарелкой маленькая пиала с мёдом. Сними чуть сверху при мягком свете из окна. Пусть у сырников будут немного разные края и живая, неодинаковая корочка. В верхней трети размести крупный заголовок «Сырники с мёдом». Это единственная надпись. Оставь вокруг неё воздух, чтобы обложка читалась на телефоне.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0181-1.webp"
+      ],
+      "source": {
+        "platform": "Habr",
+        "author": {
+          "name": "StudyAI",
+          "handle": "StudyAI",
+          "profile_url": "https://habr.com/ru/users/StudyAI/"
+        },
+        "url": "https://habr.com/ru/companies/study_ai/articles/1118270/"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-30",
+      "tags": [
+        "recipe",
+        "food",
+        "cyrillic",
+        "typography"
+      ]
     }
   ]
 }

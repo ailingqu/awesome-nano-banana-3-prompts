@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-177-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-179-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **177 条提示词** · 8 个分类 · 最近更新 **2026-12-29**
+共 **179 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (28)
+- [海报与字体排版](#海报与字体排版) (30)
 - [摄影与人像](#摄影与人像) (29)
 - [插画与 3D](#插画与-3d) (33)
 - [产品与品牌](#产品与品牌) (11)
@@ -908,6 +908,30 @@ NanoBanana3で絵巻物作成(@chakkun1121)という記事のヘッダー画像
 
 ```text
 Замени все английские надписи на вывеске их переводом на русский язык, шрифт, цвет и расположение надписей и всё остальное не меняй
+```
+
+<a id="nb3-0180"></a>
+
+### 用粉白蕾丝织出日文生日会请柬
+
+<img src="images/nb3-0180-1.webp" width="420" alt="用粉白蕾丝织出日文生日会请柬">
+
+作者 [AI画像プロンプト研究室](https://note.com/pure_dietes9141/n/n4ac6b5516315#43c15a5c-a62c-4c34-ab91-661f6d5e98b1) 来自 note
+
+```text
+@lace の 招待状 を 架空の誕生日会の案内。淡いピンクと白。文字は「おたんじょうび会」「3月21日 午後2時」だけ を使用して作成して
+```
+
+<a id="nb3-0181"></a>
+
+### 蜂蜜奶酪煎饼食谱封面，四块完整、一块掰开
+
+<img src="images/nb3-0181-1.webp" width="420" alt="蜂蜜奶酪煎饼食谱封面，四块完整、一块掰开">
+
+作者 [StudyAI](https://habr.com/ru/companies/study_ai/articles/1118270/) 来自 Habr
+
+```text
+Сделай вертикальную обложку для домашнего рецепта, формат 3:4. На светлой керамической тарелке ровно пять румяных сырников. Один разломлен пополам, и обе половинки лежат рядом — видно творог внутри. Остальные четыре целые. Рядом с тарелкой маленькая пиала с мёдом. Сними чуть сверху при мягком свете из окна. Пусть у сырников будут немного разные края и живая, неодинаковая корочка. В верхней трети размести крупный заголовок «Сырники с мёдом». Это единственная надпись. Оставь вокруг неё воздух, чтобы обложка читалась на телефоне.
 ```
 
 ## 摄影与人像

@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--29-blue) ![Prompts](https://img.shields.io/badge/prompts-177-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-179-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**177 prompts** · 8 categories · last update **2026-12-29**
+**179 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (28)
+- [Posters & Typography](#posters--typography) (30)
 - [Photography & Portraits](#photography--portraits) (29)
 - [Illustration & 3D](#illustration--3d) (33)
 - [Products & Brand](#products--brand) (11)
@@ -908,6 +908,30 @@ by [Elyras AI](https://www.elyras.ai/blog/nano-banana-3-obzor#перевод-н�
 
 ```text
 Замени все английские надписи на вывеске их переводом на русский язык, шрифт, цвет и расположение надписей и всё остальное не меняй
+```
+
+<a id="nb3-0180"></a>
+
+### A birthday invitation with Japanese lettering woven in pink and white lace
+
+<img src="images/nb3-0180-1.webp" width="420" alt="A birthday invitation with Japanese lettering woven in pink and white lace">
+
+by [AI画像プロンプト研究室](https://note.com/pure_dietes9141/n/n4ac6b5516315#43c15a5c-a62c-4c34-ab91-661f6d5e98b1) on note
+
+```text
+@lace の 招待状 を 架空の誕生日会の案内。淡いピンクと白。文字は「おたんじょうび会」「3月21日 午後2時」だけ を使用して作成して
+```
+
+<a id="nb3-0181"></a>
+
+### A Russian recipe cover with four whole syrniki and one split in half
+
+<img src="images/nb3-0181-1.webp" width="420" alt="A Russian recipe cover with four whole syrniki and one split in half">
+
+by [StudyAI](https://habr.com/ru/companies/study_ai/articles/1118270/) on Habr
+
+```text
+Сделай вертикальную обложку для домашнего рецепта, формат 3:4. На светлой керамической тарелке ровно пять румяных сырников. Один разломлен пополам, и обе половинки лежат рядом — видно творог внутри. Остальные четыре целые. Рядом с тарелкой маленькая пиала с мёдом. Сними чуть сверху при мягком свете из окна. Пусть у сырников будут немного разные края и живая, неодинаковая корочка. В верхней трети размести крупный заголовок «Сырники с мёдом». Это единственная надпись. Оставь вокруг неё воздух, чтобы обложка читалась на телефоне.
 ```
 
 ## Photography & Portraits
