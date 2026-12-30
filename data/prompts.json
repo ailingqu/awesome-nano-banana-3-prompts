@@ -5414,6 +5414,35 @@
         "spatial-order",
         "materials"
       ]
+    },
+    {
+      "id": "nb3-0189",
+      "title": "A four-frame pixel walk cycle for a courier in a yellow raincoat",
+      "title_zh": "黄雨衣快递员手捧发光包裹的四帧像素走姿",
+      "category": "Characters & Consistency",
+      "prompt": "Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk courier character in a bright yellow raincoat carrying a glowing cyan parcel. Strict pixel grid alignment, crisp pixel edges without blurry gradients, consistent character proportions across all 4 frames, arranged evenly in one horizontal row on a transparent RGBA background.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0189-1.webp"
+      ],
+      "source": {
+        "platform": "vc.ru",
+        "author": {
+          "name": "Андрей Калашников / Нейроскуф",
+          "handle": "neyroskuf",
+          "profile_url": "https://vc.ru/neyroskuf"
+        },
+        "url": "https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Clean%2016-bit%20pixel%20art%20horizontal%204-frame%20walk-cycle"
+      },
+      "likes": null,
+      "posted": "2026-12-08",
+      "added": "2026-12-30",
+      "tags": [
+        "pixel-art",
+        "walk-cycle",
+        "sprite-sheet",
+        "transparency"
+      ]
     }
   ]
 }

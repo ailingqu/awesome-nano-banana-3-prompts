@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-186-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-187-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **186 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **187 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (36)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
 - [信息图与知识类](#信息图与知识类) (17)
-- [角色与一致性](#角色与一致性) (13)
+- [角色与一致性](#角色与一致性) (14)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -4725,6 +4725,18 @@ STRICT CONSTRAINTS & FORMAT:
 ```
 
 </details>
+
+<a id="nb3-0189"></a>
+
+### 黄雨衣快递员手捧发光包裹的四帧像素走姿
+
+<img src="images/nb3-0189-1.webp" width="420" alt="黄雨衣快递员手捧发光包裹的四帧像素走姿">
+
+作者 [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Clean%2016-bit%20pixel%20art%20horizontal%204-frame%20walk-cycle) 来自 vc.ru
+
+```text
+Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk courier character in a bright yellow raincoat carrying a glowing cyan parcel. Strict pixel grid alignment, crisp pixel edges without blurry gradients, consistent character proportions across all 4 frames, arranged evenly in one horizontal row on a transparent RGBA background.
+```
 
 ## 怎么用
 

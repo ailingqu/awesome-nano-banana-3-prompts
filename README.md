@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-186-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-187-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**186 prompts** · 8 categories · last update **2026-12-30**
+**187 prompts** · 8 categories · last update **2026-12-30**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (36)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
-- [Characters & Consistency](#characters--consistency) (13)
+- [Characters & Consistency](#characters--consistency) (14)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4725,6 +4725,18 @@ STRICT CONSTRAINTS & FORMAT:
 ```
 
 </details>
+
+<a id="nb3-0189"></a>
+
+### A four-frame pixel walk cycle for a courier in a yellow raincoat
+
+<img src="images/nb3-0189-1.webp" width="420" alt="A four-frame pixel walk cycle for a courier in a yellow raincoat">
+
+by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/3307927-obzor-nevrosseti-nano-banana-3#:~:text=Clean%2016-bit%20pixel%20art%20horizontal%204-frame%20walk-cycle) on vc.ru
+
+```text
+Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk courier character in a bright yellow raincoat carrying a glowing cyan parcel. Strict pixel grid alignment, crisp pixel edges without blurry gradients, consistent character proportions across all 4 frames, arranged evenly in one horizontal row on a transparent RGBA background.
+```
 
 ## How to use these prompts
 
