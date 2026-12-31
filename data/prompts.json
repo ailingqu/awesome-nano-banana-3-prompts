@@ -5534,6 +5534,66 @@
         "dropper",
         "lighting"
       ]
+    },
+    {
+      "id": "nb3-0193",
+      "title": "Keep the calico cat in place and switch the header to dark green Mincho type on cream",
+      "title_zh": "保留三花猫和版式，把日文标题换成明朝体并反转明暗配色",
+      "category": "Posters & Typography",
+      "prompt": "さきほどの見出し画像の三毛猫と配置はそのまま保ち、背景色を #FAF6EE、文字色を #2E5A44 に変え、左側の「色と世界観をそろえる」を上品な明朝体へ変更してください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0193-1.webp",
+        "images/nb3-0193-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "井ノ部｜AI動画・画像と1人仕事の実験室",
+          "handle": "inobe_raku",
+          "profile_url": "https://note.com/inobe_raku"
+        },
+        "url": "https://note.com/inobe_raku/n/n0720c4b11119#96673fc4-f1f4-4cbb-b107-17d07a3c08c6",
+        "article_likes": 283
+      },
+      "likes": null,
+      "posted": "2026-12-16",
+      "added": "2026-12-31",
+      "tags": [
+        "mincho",
+        "japanese",
+        "typography",
+        "hex-colors"
+      ]
+    },
+    {
+      "id": "nb3-0194",
+      "title": "A bilingual winter café menu with three illustrated items and prices",
+      "title_zh": "冬季咖啡馆菜单，三款手绘餐点配中英双语和价格",
+      "category": "Posters & Typography",
+      "prompt": "A winter seasonal menu poster for a fictional neighborhood cafe called \"Maple & Pine Coffee\". Large headline at the top: \"Winter Specials\" with the Chinese subtitle \"冬季新品\" below it. Three menu lines with prices, each with a small illustration: \"Gingerbread Latte 姜饼拿铁 $5.50\", \"Hot Cocoa with Marshmallows 棉花糖热可可 $4.80\", \"Cinnamon Roll 肉桂卷 $3.90\". Footer line: \"Available until February 28\". Warm cream background, deep green and red accents, hand-drawn illustration style, tidy layout with clear margins, all text spelled exactly as written",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0194-1.webp"
+      ],
+      "source": {
+        "platform": "CVY.AI",
+        "author": {
+          "name": "CVY.AI",
+          "handle": "",
+          "profile_url": "https://cvy.ai"
+        },
+        "url": "https://cvy.ai/blog/nano-banana-3-prompts#section-test-2-a-cafe-menu-in-english-and-chinese"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-31",
+      "tags": [
+        "menu",
+        "bilingual",
+        "typography",
+        "illustration"
+      ]
     }
   ]
 }

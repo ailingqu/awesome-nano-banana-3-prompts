@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-190-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-192-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**190 prompts** · 8 categories · last update **2026-12-31**
+**192 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (30)
+- [Posters & Typography](#posters--typography) (32)
 - [Photography & Portraits](#photography--portraits) (30)
 - [Illustration & 3D](#illustration--3d) (35)
 - [Products & Brand](#products--brand) (11)
@@ -932,6 +932,30 @@ by [StudyAI](https://habr.com/ru/companies/study_ai/articles/1118270/) on Habr
 
 ```text
 Сделай вертикальную обложку для домашнего рецепта, формат 3:4. На светлой керамической тарелке ровно пять румяных сырников. Один разломлен пополам, и обе половинки лежат рядом — видно творог внутри. Остальные четыре целые. Рядом с тарелкой маленькая пиала с мёдом. Сними чуть сверху при мягком свете из окна. Пусть у сырников будут немного разные края и живая, неодинаковая корочка. В верхней трети размести крупный заголовок «Сырники с мёдом». Это единственная надпись. Оставь вокруг неё воздух, чтобы обложка читалась на телефоне.
+```
+
+<a id="nb3-0193"></a>
+
+### Keep the calico cat in place and switch the header to dark green Mincho type on cream
+
+<img src="images/nb3-0193-1.webp" width="300" alt="Keep the calico cat in place and switch the header to dark green Mincho type on cream"> <img src="images/nb3-0193-2.webp" width="300" alt="Keep the calico cat in place and switch the header to dark green Mincho type on cream">
+
+by [井ノ部｜AI動画・画像と1人仕事の実験室](https://note.com/inobe_raku/n/n0720c4b11119#96673fc4-f1f4-4cbb-b107-17d07a3c08c6) on note · 📎 Needs an input image
+
+```text
+さきほどの見出し画像の三毛猫と配置はそのまま保ち、背景色を #FAF6EE、文字色を #2E5A44 に変え、左側の「色と世界観をそろえる」を上品な明朝体へ変更してください。
+```
+
+<a id="nb3-0194"></a>
+
+### A bilingual winter café menu with three illustrated items and prices
+
+<img src="images/nb3-0194-1.webp" width="420" alt="A bilingual winter café menu with three illustrated items and prices">
+
+by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-2-a-cafe-menu-in-english-and-chinese) on CVY.AI
+
+```text
+A winter seasonal menu poster for a fictional neighborhood cafe called "Maple & Pine Coffee". Large headline at the top: "Winter Specials" with the Chinese subtitle "冬季新品" below it. Three menu lines with prices, each with a small illustration: "Gingerbread Latte 姜饼拿铁 $5.50", "Hot Cocoa with Marshmallows 棉花糖热可可 $4.80", "Cinnamon Roll 肉桂卷 $3.90". Footer line: "Available until February 28". Warm cream background, deep green and red accents, hand-drawn illustration style, tidy layout with clear margins, all text spelled exactly as written
 ```
 
 ## Photography & Portraits

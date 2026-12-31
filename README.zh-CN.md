@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-190-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-192-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **190 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **192 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - [🔥 最热门](#-最热门)
-- [海报与字体排版](#海报与字体排版) (30)
+- [海报与字体排版](#海报与字体排版) (32)
 - [摄影与人像](#摄影与人像) (30)
 - [插画与 3D](#插画与-3d) (35)
 - [产品与品牌](#产品与品牌) (11)
@@ -932,6 +932,30 @@ NanoBanana3で絵巻物作成(@chakkun1121)という記事のヘッダー画像
 
 ```text
 Сделай вертикальную обложку для домашнего рецепта, формат 3:4. На светлой керамической тарелке ровно пять румяных сырников. Один разломлен пополам, и обе половинки лежат рядом — видно творог внутри. Остальные четыре целые. Рядом с тарелкой маленькая пиала с мёдом. Сними чуть сверху при мягком свете из окна. Пусть у сырников будут немного разные края и живая, неодинаковая корочка. В верхней трети размести крупный заголовок «Сырники с мёдом». Это единственная надпись. Оставь вокруг неё воздух, чтобы обложка читалась на телефоне.
+```
+
+<a id="nb3-0193"></a>
+
+### 保留三花猫和版式，把日文标题换成明朝体并反转明暗配色
+
+<img src="images/nb3-0193-1.webp" width="300" alt="保留三花猫和版式，把日文标题换成明朝体并反转明暗配色"> <img src="images/nb3-0193-2.webp" width="300" alt="保留三花猫和版式，把日文标题换成明朝体并反转明暗配色">
+
+作者 [井ノ部｜AI動画・画像と1人仕事の実験室](https://note.com/inobe_raku/n/n0720c4b11119#96673fc4-f1f4-4cbb-b107-17d07a3c08c6) 来自 note · 📎 需要上传参考图
+
+```text
+さきほどの見出し画像の三毛猫と配置はそのまま保ち、背景色を #FAF6EE、文字色を #2E5A44 に変え、左側の「色と世界観をそろえる」を上品な明朝体へ変更してください。
+```
+
+<a id="nb3-0194"></a>
+
+### 冬季咖啡馆菜单，三款手绘餐点配中英双语和价格
+
+<img src="images/nb3-0194-1.webp" width="420" alt="冬季咖啡馆菜单，三款手绘餐点配中英双语和价格">
+
+作者 [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-2-a-cafe-menu-in-english-and-chinese) 来自 CVY.AI
+
+```text
+A winter seasonal menu poster for a fictional neighborhood cafe called "Maple & Pine Coffee". Large headline at the top: "Winter Specials" with the Chinese subtitle "冬季新品" below it. Three menu lines with prices, each with a small illustration: "Gingerbread Latte 姜饼拿铁 $5.50", "Hot Cocoa with Marshmallows 棉花糖热可可 $4.80", "Cinnamon Roll 肉桂卷 $3.90". Footer line: "Available until February 28". Warm cream background, deep green and red accents, hand-drawn illustration style, tidy layout with clear margins, all text spelled exactly as written
 ```
 
 ## 摄影与人像
