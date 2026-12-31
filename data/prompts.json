@@ -5443,6 +5443,97 @@
         "sprite-sheet",
         "transparency"
       ]
+    },
+    {
+      "id": "nb3-0190",
+      "title": "Fill in the character base after removing the bangs, eyes and mouth (top center)",
+      "title_zh": "移除刘海、眼睛和嘴，补全角色底图（上排中间）",
+      "category": "Layers & Object Editing",
+      "prompt": "添付の絵から「前髪」「目」「口」を消して、隠れていた肌や髪を自然に描き足してください。\nそれ以外は、位置・大きさ・形・色を、添付の絵とまったく同じにします。画像の縦横比と余白も、添付の絵と同じにします。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0190-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "異世界の音楽家｜ai motion musics",
+          "handle": "instkoni",
+          "profile_url": "https://note.com/instkoni"
+        },
+        "url": "https://note.com/instkoni/n/n352fd2be1829#8ef36006-e8d3-4439-b718-7c84dc2d8900",
+        "article_likes": 291
+      },
+      "likes": null,
+      "posted": "2026-12-26",
+      "added": "2026-12-31",
+      "tags": [
+        "layers",
+        "inpainting",
+        "illustration",
+        "character"
+      ]
+    },
+    {
+      "id": "nb3-0191",
+      "title": "Turn just the center dianthus white and leave the overlapping bloom purple",
+      "title_zh": "只把中间这朵石竹的花瓣改成白色，保留左侧花朵的紫色",
+      "category": "Layers & Object Editing",
+      "prompt": "写真の中央に大きく咲いている、なでしこ一輪だけの花びらを、白に変更してください。左隣で重なっているなでしこは、元の色のまま残してください。花びらのギザギザ、中心の濃い模様、しべ、花の形、大きさ、位置と、ほかの花、葉、背景は変更しないでください。画像は元の写真と同じ縦横の比率にしてください。",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0191-1.webp",
+        "images/nb3-0191-2.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "スキルテラス",
+          "handle": "skill_terrace",
+          "profile_url": "https://note.com/skill_terrace"
+        },
+        "url": "https://note.com/skill_terrace/n/n373b30d305e5#77f54866-26b4-4b4a-931b-c4716068e64c",
+        "article_likes": 4
+      },
+      "likes": null,
+      "posted": "2026-12-31",
+      "added": "2026-12-31",
+      "tags": [
+        "recolor",
+        "petals",
+        "selective-edit",
+        "dianthus"
+      ]
+    },
+    {
+      "id": "nb3-0192",
+      "title": "Keep the amber dropper bottle in place and swap in a sunlit marble counter",
+      "title_zh": "把琥珀色滴管瓶的深色背景换成晨光下的大理石台面",
+      "category": "Layers & Object Editing",
+      "prompt": "Change only the background to a sunlit marble bathroom counter with soft morning light. Keep the bottle, dropper, glass color, liquid level and framing exactly as they are.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0192-1.webp",
+        "images/nb3-0192-2.webp"
+      ],
+      "source": {
+        "platform": "Viroo.ai",
+        "author": {
+          "name": "Viroo.ai Team",
+          "handle": "",
+          "profile_url": "https://viroo.ai"
+        },
+        "url": "https://viroo.ai/blog/nano-banana-3-review#5-test-2-image-editing-two-rounds"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-31",
+      "tags": [
+        "background-replacement",
+        "glass",
+        "dropper",
+        "lighting"
+      ]
     }
   ]
 }

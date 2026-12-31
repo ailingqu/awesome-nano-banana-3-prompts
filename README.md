@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-187-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-190-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**187 prompts** · 8 categories · last update **2026-12-30**
+**190 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (30)
 - [Illustration & 3D](#illustration--3d) (35)
 - [Products & Brand](#products--brand) (11)
-- [Layers & Object Editing](#layers--object-editing) (36)
+- [Layers & Object Editing](#layers--object-editing) (39)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (14)
@@ -3859,6 +3859,43 @@ by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/330
 
 ```text
 Keep the exact same dark green marble table, mirror-polished chrome espresso pot, saucer, and window lighting untouched, but replace the croissant on the saucer with a vibrant red raspberry tart topped with fresh raspberries and powdered sugar, updating the reflection on the curved chrome espresso pot to reflect the red raspberry tart instead.
+```
+
+<a id="nb3-0190"></a>
+
+### Fill in the character base after removing the bangs, eyes and mouth (top center)
+
+<img src="images/nb3-0190-1.webp" width="420" alt="Fill in the character base after removing the bangs, eyes and mouth (top center)">
+
+by [異世界の音楽家｜ai motion musics](https://note.com/instkoni/n/n352fd2be1829#8ef36006-e8d3-4439-b718-7c84dc2d8900) on note · 📎 Needs an input image
+
+```text
+添付の絵から「前髪」「目」「口」を消して、隠れていた肌や髪を自然に描き足してください。
+それ以外は、位置・大きさ・形・色を、添付の絵とまったく同じにします。画像の縦横比と余白も、添付の絵と同じにします。
+```
+
+<a id="nb3-0191"></a>
+
+### Turn just the center dianthus white and leave the overlapping bloom purple
+
+<img src="images/nb3-0191-1.webp" width="300" alt="Turn just the center dianthus white and leave the overlapping bloom purple"> <img src="images/nb3-0191-2.webp" width="300" alt="Turn just the center dianthus white and leave the overlapping bloom purple">
+
+by [スキルテラス](https://note.com/skill_terrace/n/n373b30d305e5#77f54866-26b4-4b4a-931b-c4716068e64c) on note · 📎 Needs an input image
+
+```text
+写真の中央に大きく咲いている、なでしこ一輪だけの花びらを、白に変更してください。左隣で重なっているなでしこは、元の色のまま残してください。花びらのギザギザ、中心の濃い模様、しべ、花の形、大きさ、位置と、ほかの花、葉、背景は変更しないでください。画像は元の写真と同じ縦横の比率にしてください。
+```
+
+<a id="nb3-0192"></a>
+
+### Keep the amber dropper bottle in place and swap in a sunlit marble counter
+
+<img src="images/nb3-0192-1.webp" width="300" alt="Keep the amber dropper bottle in place and swap in a sunlit marble counter"> <img src="images/nb3-0192-2.webp" width="300" alt="Keep the amber dropper bottle in place and swap in a sunlit marble counter">
+
+by [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#5-test-2-image-editing-two-rounds) on Viroo.ai · 📎 Needs an input image
+
+```text
+Change only the background to a sunlit marble bathroom counter with soft morning light. Keep the bottle, dropper, glass color, liquid level and framing exactly as they are.
 ```
 
 ## Transparent PNG & Cutouts

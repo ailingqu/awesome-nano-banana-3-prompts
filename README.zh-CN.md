@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--30-blue) ![Prompts](https://img.shields.io/badge/prompts-187-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-190-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **187 条提示词** · 8 个分类 · 最近更新 **2026-12-30**
+共 **190 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (30)
 - [插画与 3D](#插画与-3d) (35)
 - [产品与品牌](#产品与品牌) (11)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (36)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (14)
@@ -3859,6 +3859,43 @@ Turn this into the same exact scene at night: deep blue night sky, string lights
 
 ```text
 Keep the exact same dark green marble table, mirror-polished chrome espresso pot, saucer, and window lighting untouched, but replace the croissant on the saucer with a vibrant red raspberry tart topped with fresh raspberries and powdered sugar, updating the reflection on the curved chrome espresso pot to reflect the red raspberry tart instead.
+```
+
+<a id="nb3-0190"></a>
+
+### 移除刘海、眼睛和嘴，补全角色底图（上排中间）
+
+<img src="images/nb3-0190-1.webp" width="420" alt="移除刘海、眼睛和嘴，补全角色底图（上排中间）">
+
+作者 [異世界の音楽家｜ai motion musics](https://note.com/instkoni/n/n352fd2be1829#8ef36006-e8d3-4439-b718-7c84dc2d8900) 来自 note · 📎 需要上传参考图
+
+```text
+添付の絵から「前髪」「目」「口」を消して、隠れていた肌や髪を自然に描き足してください。
+それ以外は、位置・大きさ・形・色を、添付の絵とまったく同じにします。画像の縦横比と余白も、添付の絵と同じにします。
+```
+
+<a id="nb3-0191"></a>
+
+### 只把中间这朵石竹的花瓣改成白色，保留左侧花朵的紫色
+
+<img src="images/nb3-0191-1.webp" width="300" alt="只把中间这朵石竹的花瓣改成白色，保留左侧花朵的紫色"> <img src="images/nb3-0191-2.webp" width="300" alt="只把中间这朵石竹的花瓣改成白色，保留左侧花朵的紫色">
+
+作者 [スキルテラス](https://note.com/skill_terrace/n/n373b30d305e5#77f54866-26b4-4b4a-931b-c4716068e64c) 来自 note · 📎 需要上传参考图
+
+```text
+写真の中央に大きく咲いている、なでしこ一輪だけの花びらを、白に変更してください。左隣で重なっているなでしこは、元の色のまま残してください。花びらのギザギザ、中心の濃い模様、しべ、花の形、大きさ、位置と、ほかの花、葉、背景は変更しないでください。画像は元の写真と同じ縦横の比率にしてください。
+```
+
+<a id="nb3-0192"></a>
+
+### 把琥珀色滴管瓶的深色背景换成晨光下的大理石台面
+
+<img src="images/nb3-0192-1.webp" width="300" alt="把琥珀色滴管瓶的深色背景换成晨光下的大理石台面"> <img src="images/nb3-0192-2.webp" width="300" alt="把琥珀色滴管瓶的深色背景换成晨光下的大理石台面">
+
+作者 [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#5-test-2-image-editing-two-rounds) 来自 Viroo.ai · 📎 需要上传参考图
+
+```text
+Change only the background to a sunlit marble bathroom counter with soft morning light. Keep the bottle, dropper, glass color, liquid level and framing exactly as they are.
 ```
 
 ## 透明 PNG 与抠图
