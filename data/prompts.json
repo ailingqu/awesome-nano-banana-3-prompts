@@ -5594,6 +5594,36 @@
         "typography",
         "illustration"
       ]
+    },
+    {
+      "id": "nb3-0195",
+      "title": "A calico cat in a dark green apron seen from the front, both sides and back",
+      "title_zh": "深绿围裙三花猫的正面、左右侧面和背面设定图",
+      "category": "Characters & Consistency",
+      "prompt": "丸い目のかわいい三毛猫が、深い緑色（#2E5A44）のエプロンを着て立っているキャラクター設定シートを16:9で作ってください。\n白い無地背景の上に「正面・左向き・右向き・背面」の4方向立ち姿を横一列に並べ、輪郭線をはっきり描き、文字ラベルは入れないでください。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0195-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "井ノ部｜AI動画・画像と1人仕事の実験室",
+          "handle": "inobe_raku",
+          "profile_url": "https://note.com/inobe_raku"
+        },
+        "url": "https://note.com/inobe_raku/n/n0720c4b11119#76fade68-a203-4e98-8e28-2975114946d8",
+        "article_likes": 283
+      },
+      "likes": null,
+      "posted": "2026-12-16",
+      "added": "2026-12-31",
+      "tags": [
+        "turnaround",
+        "calico",
+        "reference-sheet",
+        "hex-colors"
+      ]
     }
   ]
 }

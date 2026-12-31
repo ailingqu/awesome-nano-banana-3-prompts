@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-192-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-193-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **192 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **193 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
 - [信息图与知识类](#信息图与知识类) (17)
-- [角色与一致性](#角色与一致性) (14)
+- [角色与一致性](#角色与一致性) (15)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -4797,6 +4797,19 @@ STRICT CONSTRAINTS & FORMAT:
 
 ```text
 Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk courier character in a bright yellow raincoat carrying a glowing cyan parcel. Strict pixel grid alignment, crisp pixel edges without blurry gradients, consistent character proportions across all 4 frames, arranged evenly in one horizontal row on a transparent RGBA background.
+```
+
+<a id="nb3-0195"></a>
+
+### 深绿围裙三花猫的正面、左右侧面和背面设定图
+
+<img src="images/nb3-0195-1.webp" width="420" alt="深绿围裙三花猫的正面、左右侧面和背面设定图">
+
+作者 [井ノ部｜AI動画・画像と1人仕事の実験室](https://note.com/inobe_raku/n/n0720c4b11119#76fade68-a203-4e98-8e28-2975114946d8) 来自 note
+
+```text
+丸い目のかわいい三毛猫が、深い緑色（#2E5A44）のエプロンを着て立っているキャラクター設定シートを16:9で作ってください。
+白い無地背景の上に「正面・左向き・右向き・背面」の4方向立ち姿を横一列に並べ、輪郭線をはっきり描き、文字ラベルは入れないでください。
 ```
 
 ## 怎么用

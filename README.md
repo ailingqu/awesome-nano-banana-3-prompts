@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-192-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-193-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**192 prompts** · 8 categories · last update **2026-12-31**
+**193 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (39)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
-- [Characters & Consistency](#characters--consistency) (14)
+- [Characters & Consistency](#characters--consistency) (15)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4797,6 +4797,19 @@ by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/330
 
 ```text
 Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk courier character in a bright yellow raincoat carrying a glowing cyan parcel. Strict pixel grid alignment, crisp pixel edges without blurry gradients, consistent character proportions across all 4 frames, arranged evenly in one horizontal row on a transparent RGBA background.
+```
+
+<a id="nb3-0195"></a>
+
+### A calico cat in a dark green apron seen from the front, both sides and back
+
+<img src="images/nb3-0195-1.webp" width="420" alt="A calico cat in a dark green apron seen from the front, both sides and back">
+
+by [井ノ部｜AI動画・画像と1人仕事の実験室](https://note.com/inobe_raku/n/n0720c4b11119#76fade68-a203-4e98-8e28-2975114946d8) on note
+
+```text
+丸い目のかわいい三毛猫が、深い緑色（#2E5A44）のエプロンを着て立っているキャラクター設定シートを16:9で作ってください。
+白い無地背景の上に「正面・左向き・右向き・背面」の4方向立ち姿を横一列に並べ、輪郭線をはっきり描き、文字ラベルは入れないでください。
 ```
 
 ## How to use these prompts
