@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-195-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-196-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **195 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **196 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (37)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
-- [透明 PNG 与抠图](#透明-png-与抠图) (14)
+- [透明 PNG 与抠图](#透明-png-与抠图) (15)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (15)
 - [怎么用](#怎么用)
@@ -4160,6 +4160,18 @@ Create a set of 4 cute sticker icons for a fitness app arranged in a 2x2 grid: a
 
 ```text
 Create a single polished 3D clay-style orange fox mascot sitting and holding a small teal coffee mug with both paws. Full body, centered, clear ears and tail, clean edges. Isolated on a genuinely transparent background with alpha, not a checkerboard illustration, no floor, no background, no text. Square composition.
+```
+
+<a id="nb3-0198"></a>
+
+### 透明底棕色短靴，展现蜡棉鞋带、皮纹与层叠木跟
+
+<img src="images/nb3-0198-1.webp" width="420" alt="透明底棕色短靴，展现蜡棉鞋带、皮纹与层叠木跟">
+
+作者 [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-4-transparent-cutouts) 来自 CVY.AI
+
+```text
+Product cutout of a pair of handmade brown leather ankle boots with visible stitching, waxed cotton laces and a stacked wooden heel, three-quarter view, studio lighting with soft highlights on the leather grain, very fine material detail, isolated on a fully transparent background with no shadow and no floor
 ```
 
 ## 信息图与知识类

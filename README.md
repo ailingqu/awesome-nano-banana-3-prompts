@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-195-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-196-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**195 prompts** · 8 categories · last update **2026-12-31**
+**196 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (37)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (39)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (15)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -4160,6 +4160,18 @@ by [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#1-transparent-backgrounds
 
 ```text
 Create a single polished 3D clay-style orange fox mascot sitting and holding a small teal coffee mug with both paws. Full body, centered, clear ears and tail, clean edges. Isolated on a genuinely transparent background with alpha, not a checkerboard illustration, no floor, no background, no text. Square composition.
+```
+
+<a id="nb3-0198"></a>
+
+### Brown leather ankle boots with waxed laces and stacked heels on a transparent background
+
+<img src="images/nb3-0198-1.webp" width="420" alt="Brown leather ankle boots with waxed laces and stacked heels on a transparent background">
+
+by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-4-transparent-cutouts) on CVY.AI
+
+```text
+Product cutout of a pair of handmade brown leather ankle boots with visible stitching, waxed cotton laces and a stacked wooden heel, three-quarter view, studio lighting with soft highlights on the leather grain, very fine material detail, isolated on a fully transparent background with no shadow and no floor
 ```
 
 ## Infographics & Knowledge

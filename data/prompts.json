@@ -5682,6 +5682,35 @@
         "library",
         "perspective"
       ]
+    },
+    {
+      "id": "nb3-0198",
+      "title": "Brown leather ankle boots with waxed laces and stacked heels on a transparent background",
+      "title_zh": "透明底棕色短靴，展现蜡棉鞋带、皮纹与层叠木跟",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "Product cutout of a pair of handmade brown leather ankle boots with visible stitching, waxed cotton laces and a stacked wooden heel, three-quarter view, studio lighting with soft highlights on the leather grain, very fine material detail, isolated on a fully transparent background with no shadow and no floor",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0198-1.webp"
+      ],
+      "source": {
+        "platform": "CVY.AI",
+        "author": {
+          "name": "CVY.AI",
+          "handle": "",
+          "profile_url": "https://cvy.ai"
+        },
+        "url": "https://cvy.ai/blog/nano-banana-3-prompts#section-test-4-transparent-cutouts"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-31",
+      "tags": [
+        "boots",
+        "leather",
+        "transparency",
+        "cutout"
+      ]
     }
   ]
 }
