@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-196-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-197-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **196 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **197 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (32)
-- [摄影与人像](#摄影与人像) (30)
+- [摄影与人像](#摄影与人像) (31)
 - [插画与 3D](#插画与-3d) (37)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
@@ -1856,6 +1856,18 @@ Low sun from the right: warm light skimming the wheat, long shadows from the tre
 
 ```text
 Premium studio still life on a warm gray seamless background. Exactly five objects arranged left to right: a red ceramic cube, a blue glass sphere, a yellow metal cone, a green wooden cylinder, a purple ceramic pyramid. The blue sphere is smaller than the red cube. The yellow cone is the tallest object. All five rest on one surface, fully visible, separated by gaps, soft shadows to the right. No text or other objects.
+```
+
+<a id="nb3-0199"></a>
+
+### 高山湖畔的日出，霜冻码头旁系着红色独木舟
+
+<img src="images/nb3-0199-1.webp" width="420" alt="高山湖畔的日出，霜冻码头旁系着红色独木舟">
+
+作者 [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-1-an-8k-landscape) 来自 CVY.AI
+
+```text
+A wide panoramic landscape at first light: a small wooden cabin with a glowing window on the shore of a perfectly still alpine lake, snow-covered peaks catching pink and gold sunrise light, mist drifting over the water, frost on the pine trees and on the wooden dock in the foreground, a red canoe tied to the dock, crisp reflections, extremely fine detail in the bark, snow crystals and distant ridgelines, natural colors, realistic landscape photography
 ```
 
 ## 插画与 3D

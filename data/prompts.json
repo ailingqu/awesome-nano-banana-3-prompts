@@ -5711,6 +5711,35 @@
         "transparency",
         "cutout"
       ]
+    },
+    {
+      "id": "nb3-0199",
+      "title": "Sunrise on an alpine lake with a red canoe tied to a frosty dock",
+      "title_zh": "高山湖畔的日出，霜冻码头旁系着红色独木舟",
+      "category": "Photography & Portraits",
+      "prompt": "A wide panoramic landscape at first light: a small wooden cabin with a glowing window on the shore of a perfectly still alpine lake, snow-covered peaks catching pink and gold sunrise light, mist drifting over the water, frost on the pine trees and on the wooden dock in the foreground, a red canoe tied to the dock, crisp reflections, extremely fine detail in the bark, snow crystals and distant ridgelines, natural colors, realistic landscape photography",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0199-1.webp"
+      ],
+      "source": {
+        "platform": "CVY.AI",
+        "author": {
+          "name": "CVY.AI",
+          "handle": "",
+          "profile_url": "https://cvy.ai"
+        },
+        "url": "https://cvy.ai/blog/nano-banana-3-prompts#section-test-1-an-8k-landscape"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2026-12-31",
+      "tags": [
+        "landscape",
+        "sunrise",
+        "lake",
+        "canoe"
+      ]
     }
   ]
 }

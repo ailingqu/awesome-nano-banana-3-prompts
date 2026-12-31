@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-196-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-197-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**196 prompts** · 8 categories · last update **2026-12-31**
+**197 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (32)
-- [Photography & Portraits](#photography--portraits) (30)
+- [Photography & Portraits](#photography--portraits) (31)
 - [Illustration & 3D](#illustration--3d) (37)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (39)
@@ -1856,6 +1856,18 @@ by [Toono AI](https://toono.ai/blog/nano-banana-3-vs-2#4-complex-instructions-bo
 
 ```text
 Premium studio still life on a warm gray seamless background. Exactly five objects arranged left to right: a red ceramic cube, a blue glass sphere, a yellow metal cone, a green wooden cylinder, a purple ceramic pyramid. The blue sphere is smaller than the red cube. The yellow cone is the tallest object. All five rest on one surface, fully visible, separated by gaps, soft shadows to the right. No text or other objects.
+```
+
+<a id="nb3-0199"></a>
+
+### Sunrise on an alpine lake with a red canoe tied to a frosty dock
+
+<img src="images/nb3-0199-1.webp" width="420" alt="Sunrise on an alpine lake with a red canoe tied to a frosty dock">
+
+by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-1-an-8k-landscape) on CVY.AI
+
+```text
+A wide panoramic landscape at first light: a small wooden cabin with a glowing window on the shore of a perfectly still alpine lake, snow-covered peaks catching pink and gold sunrise light, mist drifting over the water, frost on the pine trees and on the wooden dock in the foreground, a red canoe tied to the dock, crisp reflections, extremely fine detail in the bark, snow crystals and distant ridgelines, natural colors, realistic landscape photography
 ```
 
 ## Illustration & 3D
