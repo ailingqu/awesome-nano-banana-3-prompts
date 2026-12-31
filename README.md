@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-193-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-195-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**193 prompts** · 8 categories · last update **2026-12-31**
+**195 prompts** · 8 categories · last update **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (32)
 - [Photography & Portraits](#photography--portraits) (30)
-- [Illustration & 3D](#illustration--3d) (35)
+- [Illustration & 3D](#illustration--3d) (37)
 - [Products & Brand](#products--brand) (11)
 - [Layers & Object Editing](#layers--object-editing) (39)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (14)
@@ -2555,6 +2555,30 @@ by [Андрей Калашников / Нейроскуф](https://vc.ru/ai/330
 
 ```text
 Three isolated glossy 3D isometric UI icons arranged horizontally on a transparent RGBA background with zero floor shadows - left a tactile mechanical keyboard keycap with crisp Cyrillic label 'ПУСК', center sleek matte-orange wireless headphones, right a glossy 3D metallic price tag badge reading 'ХИТ' in bold Cyrillic.
+```
+
+<a id="nb3-0196"></a>
+
+### The Rainy Day Friends, a fox and a hedgehog sharing an umbrella under a giant mushroom
+
+<img src="images/nb3-0196-1.webp" width="420" alt="The Rainy Day Friends, a fox and a hedgehog sharing an umbrella under a giant mushroom">
+
+by [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#7-test-4-cartoon-illustration) on Viroo.ai
+
+```text
+A cozy picture-book illustration: a small round fox wearing a yellow raincoat and red boots shares an umbrella with a hedgehog under a giant mushroom during a rain shower. Soft watercolor texture, warm pastel palette, gentle ink outlines, fireflies glowing in the background. Title text on the top: "The Rainy Day Friends".
+```
+
+<a id="nb3-0197"></a>
+
+### A three-story hillside library in cutaway perspective at golden hour
+
+<img src="images/nb3-0197-1.webp" width="420" alt="A three-story hillside library in cutaway perspective at golden hour">
+
+by [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#9-test-6-complex-architecture) on Viroo.ai
+
+```text
+An architectural visualization of a three-story modern timber-and-glass library on a hillside at golden hour, shown as a cutaway section: the right half of the facade is removed to reveal the interior. Ground floor: reading room with long oak tables. Second floor: spiral staircase and bookshelves. Third floor: rooftop terrace with plants. Accurate two-point perspective, realistic materials (CLT timber, concrete, low-iron glass), people for scale, landscape with trees.
 ```
 
 ## Products & Brand

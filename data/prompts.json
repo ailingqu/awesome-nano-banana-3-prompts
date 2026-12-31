@@ -5624,6 +5624,64 @@
         "reference-sheet",
         "hex-colors"
       ]
+    },
+    {
+      "id": "nb3-0196",
+      "title": "The Rainy Day Friends, a fox and a hedgehog sharing an umbrella under a giant mushroom",
+      "title_zh": "雨天绘本封面，狐狸与刺猬在大蘑菇下共撑一把伞",
+      "category": "Illustration & 3D",
+      "prompt": "A cozy picture-book illustration: a small round fox wearing a yellow raincoat and red boots shares an umbrella with a hedgehog under a giant mushroom during a rain shower. Soft watercolor texture, warm pastel palette, gentle ink outlines, fireflies glowing in the background. Title text on the top: \"The Rainy Day Friends\".",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0196-1.webp"
+      ],
+      "source": {
+        "platform": "Viroo.ai",
+        "author": {
+          "name": "Viroo.ai Team",
+          "handle": "",
+          "profile_url": "https://viroo.ai"
+        },
+        "url": "https://viroo.ai/blog/nano-banana-3-review#7-test-4-cartoon-illustration"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-31",
+      "tags": [
+        "watercolor",
+        "picture-book",
+        "fox",
+        "hedgehog"
+      ]
+    },
+    {
+      "id": "nb3-0197",
+      "title": "A three-story hillside library in cutaway perspective at golden hour",
+      "title_zh": "金色夕阳下山坡图书馆的三层剖透视图",
+      "category": "Illustration & 3D",
+      "prompt": "An architectural visualization of a three-story modern timber-and-glass library on a hillside at golden hour, shown as a cutaway section: the right half of the facade is removed to reveal the interior. Ground floor: reading room with long oak tables. Second floor: spiral staircase and bookshelves. Third floor: rooftop terrace with plants. Accurate two-point perspective, realistic materials (CLT timber, concrete, low-iron glass), people for scale, landscape with trees.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0197-1.webp"
+      ],
+      "source": {
+        "platform": "Viroo.ai",
+        "author": {
+          "name": "Viroo.ai Team",
+          "handle": "",
+          "profile_url": "https://viroo.ai"
+        },
+        "url": "https://viroo.ai/blog/nano-banana-3-review#9-test-6-complex-architecture"
+      },
+      "likes": null,
+      "posted": "2026-12-10",
+      "added": "2026-12-31",
+      "tags": [
+        "architecture",
+        "cutaway",
+        "library",
+        "perspective"
+      ]
     }
   ]
 }

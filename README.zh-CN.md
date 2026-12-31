@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-193-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-195-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **193 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **195 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (32)
 - [摄影与人像](#摄影与人像) (30)
-- [插画与 3D](#插画与-3d) (35)
+- [插画与 3D](#插画与-3d) (37)
 - [产品与品牌](#产品与品牌) (11)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
 - [透明 PNG 与抠图](#透明-png-与抠图) (14)
@@ -2555,6 +2555,30 @@ Redraw the slippers from the first image as a gouache illustration in the style 
 
 ```text
 Three isolated glossy 3D isometric UI icons arranged horizontally on a transparent RGBA background with zero floor shadows - left a tactile mechanical keyboard keycap with crisp Cyrillic label 'ПУСК', center sleek matte-orange wireless headphones, right a glossy 3D metallic price tag badge reading 'ХИТ' in bold Cyrillic.
+```
+
+<a id="nb3-0196"></a>
+
+### 雨天绘本封面，狐狸与刺猬在大蘑菇下共撑一把伞
+
+<img src="images/nb3-0196-1.webp" width="420" alt="雨天绘本封面，狐狸与刺猬在大蘑菇下共撑一把伞">
+
+作者 [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#7-test-4-cartoon-illustration) 来自 Viroo.ai
+
+```text
+A cozy picture-book illustration: a small round fox wearing a yellow raincoat and red boots shares an umbrella with a hedgehog under a giant mushroom during a rain shower. Soft watercolor texture, warm pastel palette, gentle ink outlines, fireflies glowing in the background. Title text on the top: "The Rainy Day Friends".
+```
+
+<a id="nb3-0197"></a>
+
+### 金色夕阳下山坡图书馆的三层剖透视图
+
+<img src="images/nb3-0197-1.webp" width="420" alt="金色夕阳下山坡图书馆的三层剖透视图">
+
+作者 [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#9-test-6-complex-architecture) 来自 Viroo.ai
+
+```text
+An architectural visualization of a three-story modern timber-and-glass library on a hillside at golden hour, shown as a cutaway section: the right half of the facade is removed to reveal the interior. Ground floor: reading room with long oak tables. Second floor: spiral staircase and bookshelves. Third floor: rooftop terrace with plants. Accurate two-point perspective, realistic materials (CLT timber, concrete, low-iron glass), people for scale, landscape with trees.
 ```
 
 ## 产品与品牌
