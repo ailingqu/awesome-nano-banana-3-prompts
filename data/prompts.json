@@ -5857,6 +5857,65 @@
         "illustration",
         "forest"
       ]
+    },
+    {
+      "id": "nb3-0204",
+      "title": "A sketched Christmas fair poster remade in clay, pudding and icing",
+      "title_zh": "把集市手绘草图变成圣诞布丁与糖霜字的黏土海报",
+      "category": "Posters & Typography",
+      "prompt": "Poster based on the attached sketch. Rough claymation style. The background is made of Christmas pudding, the foreground is icing.",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0204-1.webp"
+      ],
+      "source": {
+        "platform": "Substack",
+        "author": {
+          "name": "Dan Taylor-Watt",
+          "handle": "dantaylorwatt",
+          "profile_url": "https://substack.com/@dantaylorwatt"
+        },
+        "url": "https://dantaylorwatt.substack.com/p/you-only-get-what-you-give",
+        "article_likes": 5
+      },
+      "likes": null,
+      "posted": "2026-12-21",
+      "added": "2027-01-01",
+      "tags": [
+        "claymation",
+        "poster",
+        "sketch",
+        "typography"
+      ]
+    },
+    {
+      "id": "nb3-0205",
+      "title": "A constructivist jazz poster with Cyrillic type and a saxophone",
+      "title_zh": "红黑米色构成主义爵士乐海报，萨克斯与三层西里尔文字",
+      "category": "Posters & Typography",
+      "prompt": "Афиша джазового концерта в стиле советского конструктивизма, вертикальный формат. Крупный заголовок без ошибок: «НОЧЬ СИНКОП». Подзаголовок средним шрифтом: «14 декабря, 19:30, Дом культуры железнодорожников». В самом низу мелким чётким шрифтом: «Вход по пригласительным билетам. Количество мест ограничено». Геометрическая графика, саксофон, красный, чёрный и кремовый цвета, без лишнего текста.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0205-1.webp"
+      ],
+      "source": {
+        "platform": "GPTunneL",
+        "author": {
+          "name": "Viner Shakirov",
+          "handle": "",
+          "profile_url": "https://www.gptunnel.ru/ru/team/viner"
+        },
+        "url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-2-текст-на-картинках-длинная-кириллица-и-плакатная-вёрстка"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "poster",
+        "jazz",
+        "cyrillic",
+        "typography"
+      ]
     }
   ]
 }

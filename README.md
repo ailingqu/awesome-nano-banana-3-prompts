@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-201-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-203-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**201 prompts** · 8 categories · last update **2027-01-01**
+**203 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -20,7 +20,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 ## Contents
 
 - [🔥 Most popular](#-most-popular)
-- [Posters & Typography](#posters--typography) (32)
+- [Posters & Typography](#posters--typography) (34)
 - [Photography & Portraits](#photography--portraits) (31)
 - [Illustration & 3D](#illustration--3d) (39)
 - [Products & Brand](#products--brand) (12)
@@ -956,6 +956,30 @@ by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-2-a-cafe-menu
 
 ```text
 A winter seasonal menu poster for a fictional neighborhood cafe called "Maple & Pine Coffee". Large headline at the top: "Winter Specials" with the Chinese subtitle "冬季新品" below it. Three menu lines with prices, each with a small illustration: "Gingerbread Latte 姜饼拿铁 $5.50", "Hot Cocoa with Marshmallows 棉花糖热可可 $4.80", "Cinnamon Roll 肉桂卷 $3.90". Footer line: "Available until February 28". Warm cream background, deep green and red accents, hand-drawn illustration style, tidy layout with clear margins, all text spelled exactly as written
+```
+
+<a id="nb3-0204"></a>
+
+### A sketched Christmas fair poster remade in clay, pudding and icing
+
+<img src="images/nb3-0204-1.webp" width="420" alt="A sketched Christmas fair poster remade in clay, pudding and icing">
+
+by [Dan Taylor-Watt](https://dantaylorwatt.substack.com/p/you-only-get-what-you-give) on Substack · 📎 Needs an input image
+
+```text
+Poster based on the attached sketch. Rough claymation style. The background is made of Christmas pudding, the foreground is icing.
+```
+
+<a id="nb3-0205"></a>
+
+### A constructivist jazz poster with Cyrillic type and a saxophone
+
+<img src="images/nb3-0205-1.webp" width="420" alt="A constructivist jazz poster with Cyrillic type and a saxophone">
+
+by [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-2-текст-на-картинках-длинная-кириллица-и-плакатная-вёрстка) on GPTunneL
+
+```text
+Афиша джазового концерта в стиле советского конструктивизма, вертикальный формат. Крупный заголовок без ошибок: «НОЧЬ СИНКОП». Подзаголовок средним шрифтом: «14 декабря, 19:30, Дом культуры железнодорожников». В самом низу мелким чётким шрифтом: «Вход по пригласительным билетам. Количество мест ограничено». Геометрическая графика, саксофон, красный, чёрный и кремовый цвета, без лишнего текста.
 ```
 
 ## Photography & Portraits
