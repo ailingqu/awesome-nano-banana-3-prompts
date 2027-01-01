@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-206-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-207-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**206 prompts** · 8 categories · last update **2027-01-01**
+**207 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Illustration & 3D](#illustration--3d) (39)
 - [Products & Brand](#products--brand) (12)
 - [Layers & Object Editing](#layers--object-editing) (40)
-- [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
+- [Transparent PNG & Cutouts](#transparent-png--cutouts) (16)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (17)
 - [How to use these prompts](#how-to-use-these-prompts)
@@ -4268,6 +4268,22 @@ by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-4-transparent
 
 ```text
 Product cutout of a pair of handmade brown leather ankle boots with visible stitching, waxed cotton laces and a stacked wooden heel, three-quarter view, studio lighting with soft highlights on the leather grain, very fine material detail, isolated on a fully transparent background with no shadow and no floor
+```
+
+<a id="nb3-0209"></a>
+
+### Transparent white ceramic mug icon with a small #2B54A4 emblem
+
+<img src="images/nb3-0209-1.webp" width="420" alt="Transparent white ceramic mug icon with a small #2B54A4 emblem">
+
+by [WEEL（ウィール）メディア編集部](https://weel.co.jp/media/tech/nano-banana-3/) on WEEL
+
+```text
+白い陶器のマグカップの商品アイコンを、背景が透明なPNGで作ってください。
+・正面からやや見下ろした角度
+・側面に#2B54A4の小さなロゴマーク
+・やわらかいスタジオ照明、輪郭はくっきり
+・影や枠線は付けない
 ```
 
 ## Infographics & Knowledge

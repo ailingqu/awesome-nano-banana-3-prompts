@@ -6004,6 +6004,35 @@
         "hands",
         "duet"
       ]
+    },
+    {
+      "id": "nb3-0209",
+      "title": "Transparent white ceramic mug icon with a small #2B54A4 emblem",
+      "title_zh": "透明底白瓷马克杯图标，杯身带有 #2B54A4 蓝色小图案",
+      "category": "Transparent PNG & Cutouts",
+      "prompt": "白い陶器のマグカップの商品アイコンを、背景が透明なPNGで作ってください。\n・正面からやや見下ろした角度\n・側面に#2B54A4の小さなロゴマーク\n・やわらかいスタジオ照明、輪郭はくっきり\n・影や枠線は付けない",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0209-1.webp"
+      ],
+      "source": {
+        "platform": "WEEL",
+        "author": {
+          "name": "WEEL（ウィール）メディア編集部",
+          "handle": "",
+          "profile_url": "https://weel.co.jp/media/"
+        },
+        "url": "https://weel.co.jp/media/tech/nano-banana-3/"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "transparency",
+        "ceramic",
+        "icon",
+        "hex-color"
+      ]
     }
   ]
 }

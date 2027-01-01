@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-206-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-207-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **206 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
+共 **207 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -25,7 +25,7 @@
 - [插画与 3D](#插画与-3d) (39)
 - [产品与品牌](#产品与品牌) (12)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (40)
-- [透明 PNG 与抠图](#透明-png-与抠图) (15)
+- [透明 PNG 与抠图](#透明-png-与抠图) (16)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (17)
 - [怎么用](#怎么用)
@@ -4268,6 +4268,22 @@ Create a single polished 3D clay-style orange fox mascot sitting and holding a s
 
 ```text
 Product cutout of a pair of handmade brown leather ankle boots with visible stitching, waxed cotton laces and a stacked wooden heel, three-quarter view, studio lighting with soft highlights on the leather grain, very fine material detail, isolated on a fully transparent background with no shadow and no floor
+```
+
+<a id="nb3-0209"></a>
+
+### 透明底白瓷马克杯图标，杯身带有 #2B54A4 蓝色小图案
+
+<img src="images/nb3-0209-1.webp" width="420" alt="透明底白瓷马克杯图标，杯身带有 #2B54A4 蓝色小图案">
+
+作者 [WEEL（ウィール）メディア編集部](https://weel.co.jp/media/tech/nano-banana-3/) 来自 WEEL
+
+```text
+白い陶器のマグカップの商品アイコンを、背景が透明なPNGで作ってください。
+・正面からやや見下ろした角度
+・側面に#2B54A4の小さなロゴマーク
+・やわらかいスタジオ照明、輪郭はくっきり
+・影や枠線は付けない
 ```
 
 ## 信息图与知识类
