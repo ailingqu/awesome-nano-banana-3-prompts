@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-197-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-198-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **197 条提示词** · 8 个分类 · 最近更新 **2026-12-31**
+共 **198 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -23,7 +23,7 @@
 - [海报与字体排版](#海报与字体排版) (32)
 - [摄影与人像](#摄影与人像) (31)
 - [插画与 3D](#插画与-3d) (37)
-- [产品与品牌](#产品与品牌) (11)
+- [产品与品牌](#产品与品牌) (12)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
 - [透明 PNG 与抠图](#透明-png-与抠图) (15)
 - [信息图与知识类](#信息图与知识类) (17)
@@ -3440,6 +3440,18 @@ Change the red nylon fabric of this backpack to muted olive green #556B2F. Repla
 ```text
 このネックレスの写真を、
 @accessory の雰囲気の商品写真にして。
+```
+
+<a id="nb3-0200"></a>
+
+### 石墨黑城市电动自行车侧视图，橙色电池灯带与后轮电机光环
+
+<img src="images/nb3-0200-1.webp" width="420" alt="石墨黑城市电动自行车侧视图，橙色电池灯带与后轮电机光环">
+
+作者 [Charlie Hills](https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry) 来自 Substack
+
+```text
+Premium studio product photograph of a modern electric city bike, exact side view facing right, the whole bike in frame with generous space all around it. Matte graphite black carbon frame with a thick down tube that holds a slim removable battery with one thin glowing orange line (#FF5A1F) along it. Round hub motor in the rear wheel with a thin orange ring. Black saddle, black handlebars, black tyres, belt drive. Crisp soft studio light, fine realistic detail in the carbon, rubber and metal. Plain seamless off-white background, exactly #EEEBE5 edge to edge, no floor line, no shadow on the ground, no text, no logos.
 ```
 
 ## 图层拆分与局部编辑

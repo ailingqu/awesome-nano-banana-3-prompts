@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--31-blue) ![Prompts](https://img.shields.io/badge/prompts-197-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-198-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**197 prompts** · 8 categories · last update **2026-12-31**
+**198 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -23,7 +23,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Posters & Typography](#posters--typography) (32)
 - [Photography & Portraits](#photography--portraits) (31)
 - [Illustration & 3D](#illustration--3d) (37)
-- [Products & Brand](#products--brand) (11)
+- [Products & Brand](#products--brand) (12)
 - [Layers & Object Editing](#layers--object-editing) (39)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
@@ -3440,6 +3440,18 @@ by [Gemini - Google の AI](https://note.com/google_gemini/n/nc1568ff857f6#f6f13
 ```text
 このネックレスの写真を、
 @accessory の雰囲気の商品写真にして。
+```
+
+<a id="nb3-0200"></a>
+
+### Graphite city e-bike with an orange battery strip and rear hub ring
+
+<img src="images/nb3-0200-1.webp" width="420" alt="Graphite city e-bike with an orange battery strip and rear hub ring">
+
+by [Charlie Hills](https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry) on Substack
+
+```text
+Premium studio product photograph of a modern electric city bike, exact side view facing right, the whole bike in frame with generous space all around it. Matte graphite black carbon frame with a thick down tube that holds a slim removable battery with one thin glowing orange line (#FF5A1F) along it. Round hub motor in the rear wheel with a thin orange ring. Black saddle, black handlebars, black tyres, belt drive. Crisp soft studio light, fine realistic detail in the carbon, rubber and metal. Plain seamless off-white background, exactly #EEEBE5 edge to edge, no floor line, no shadow on the ground, no text, no logos.
 ```
 
 ## Layers & Object Editing

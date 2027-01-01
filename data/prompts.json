@@ -5740,6 +5740,36 @@
         "lake",
         "canoe"
       ]
+    },
+    {
+      "id": "nb3-0200",
+      "title": "Graphite city e-bike with an orange battery strip and rear hub ring",
+      "title_zh": "石墨黑城市电动自行车侧视图，橙色电池灯带与后轮电机光环",
+      "category": "Products & Brand",
+      "prompt": "Premium studio product photograph of a modern electric city bike, exact side view facing right, the whole bike in frame with generous space all around it. Matte graphite black carbon frame with a thick down tube that holds a slim removable battery with one thin glowing orange line (#FF5A1F) along it. Round hub motor in the rear wheel with a thin orange ring. Black saddle, black handlebars, black tyres, belt drive. Crisp soft studio light, fine realistic detail in the carbon, rubber and metal. Plain seamless off-white background, exactly #EEEBE5 edge to edge, no floor line, no shadow on the ground, no text, no logos.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0200-1.webp"
+      ],
+      "source": {
+        "platform": "Substack",
+        "author": {
+          "name": "Charlie Hills",
+          "handle": "charliehills",
+          "profile_url": "https://substack.com/@charliehills"
+        },
+        "url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+        "article_likes": 54
+      },
+      "likes": null,
+      "posted": "2026-12-13",
+      "added": "2027-01-01",
+      "tags": [
+        "studio",
+        "e-bike",
+        "hex-color",
+        "side-view"
+      ]
     }
   ]
 }
