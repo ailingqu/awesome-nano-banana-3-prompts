@@ -5975,6 +5975,35 @@
         "character-consistency",
         "dialogue"
       ]
+    },
+    {
+      "id": "nb3-0208",
+      "title": "A piano duet from above with all twenty fingers on the keys",
+      "title_zh": "从正上方拍摄钢琴四手联弹，二十根手指清晰可见",
+      "category": "Photography & Portraits",
+      "prompt": "Две пианистки играют в четыре руки, вид сверху, чётко видны все двадцать пальцев на клавишах.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0208-1.webp"
+      ],
+      "source": {
+        "platform": "GPTunneL",
+        "author": {
+          "name": "Viner Shakirov",
+          "handle": "",
+          "profile_url": "https://www.gptunnel.ru/ru/team/viner"
+        },
+        "url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-6-анатомия-рук-и-пальцев-20-пальцев-на-клавишах"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "overhead",
+        "piano",
+        "hands",
+        "duet"
+      ]
     }
   ]
 }

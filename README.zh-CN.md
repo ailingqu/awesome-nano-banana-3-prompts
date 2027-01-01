@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-205-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-206-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **205 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
+共 **206 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@
 
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (34)
-- [摄影与人像](#摄影与人像) (31)
+- [摄影与人像](#摄影与人像) (32)
 - [插画与 3D](#插画与-3d) (39)
 - [产品与品牌](#产品与品牌) (12)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (40)
@@ -1892,6 +1892,18 @@ Premium studio still life on a warm gray seamless background. Exactly five objec
 
 ```text
 A wide panoramic landscape at first light: a small wooden cabin with a glowing window on the shore of a perfectly still alpine lake, snow-covered peaks catching pink and gold sunrise light, mist drifting over the water, frost on the pine trees and on the wooden dock in the foreground, a red canoe tied to the dock, crisp reflections, extremely fine detail in the bark, snow crystals and distant ridgelines, natural colors, realistic landscape photography
+```
+
+<a id="nb3-0208"></a>
+
+### 从正上方拍摄钢琴四手联弹，二十根手指清晰可见
+
+<img src="images/nb3-0208-1.webp" width="420" alt="从正上方拍摄钢琴四手联弹，二十根手指清晰可见">
+
+作者 [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-6-анатомия-рук-и-пальцев-20-пальцев-на-клавишах) 来自 GPTunneL
+
+```text
+Две пианистки играют в четыре руки, вид сверху, чётко видны все двадцать пальцев на клавишах.
 ```
 
 ## 插画与 3D

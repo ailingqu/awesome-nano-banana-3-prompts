@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-205-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-206-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**205 prompts** · 8 categories · last update **2027-01-01**
+**206 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -21,7 +21,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (34)
-- [Photography & Portraits](#photography--portraits) (31)
+- [Photography & Portraits](#photography--portraits) (32)
 - [Illustration & 3D](#illustration--3d) (39)
 - [Products & Brand](#products--brand) (12)
 - [Layers & Object Editing](#layers--object-editing) (40)
@@ -1892,6 +1892,18 @@ by [CVY.AI](https://cvy.ai/blog/nano-banana-3-prompts#section-test-1-an-8k-lands
 
 ```text
 A wide panoramic landscape at first light: a small wooden cabin with a glowing window on the shore of a perfectly still alpine lake, snow-covered peaks catching pink and gold sunrise light, mist drifting over the water, frost on the pine trees and on the wooden dock in the foreground, a red canoe tied to the dock, crisp reflections, extremely fine detail in the bark, snow crystals and distant ridgelines, natural colors, realistic landscape photography
+```
+
+<a id="nb3-0208"></a>
+
+### A piano duet from above with all twenty fingers on the keys
+
+<img src="images/nb3-0208-1.webp" width="420" alt="A piano duet from above with all twenty fingers on the keys">
+
+by [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-6-анатомия-рук-и-пальцев-20-пальцев-на-клавишах) on GPTunneL
+
+```text
+Две пианистки играют в четыре руки, вид сверху, чётко видны все двадцать пальцев на клавишах.
 ```
 
 ## Illustration & 3D
