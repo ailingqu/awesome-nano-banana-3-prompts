@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-203-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-205-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **203 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
+共 **205 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (40)
 - [透明 PNG 与抠图](#透明-png-与抠图) (15)
 - [信息图与知识类](#信息图与知识类) (17)
-- [角色与一致性](#角色与一致性) (15)
+- [角色与一致性](#角色与一致性) (17)
 - [怎么用](#怎么用)
 
 ## 🔥 最热门
@@ -4930,6 +4930,30 @@ Clean 16-bit pixel art horizontal 4-frame walk-cycle sprite sheet of a cyberpunk
 ```text
 丸い目のかわいい三毛猫が、深い緑色（#2E5A44）のエプロンを着て立っているキャラクター設定シートを16:9で作ってください。
 白い無地背景の上に「正面・左向き・右向き・背面」の4方向立ち姿を横一列に並べ、輪郭線をはっきり描き、文字ラベルは入れないでください。
+```
+
+<a id="nb3-0206"></a>
+
+### 暖桌旁的王冠猫，分步生成漫画封面、正篇与后记
+
+<img src="images/nb3-0206-1.webp" width="300" alt="暖桌旁的王冠猫，分步生成漫画封面、正篇与后记"> <img src="images/nb3-0206-2.webp" width="300" alt="暖桌旁的王冠猫，分步生成漫画封面、正篇与后记">
+
+作者 [ヨチオ](https://note.com/kitayochi/n/necdd455572f3) 来自 note
+
+```text
+表紙、本編、あとがきの3ページ漫画を描く。1ページ毎に次の画像を描くか確認する。内容はおまかせ。
+```
+
+<a id="nb3-0207"></a>
+
+### 雨中骑行的红发快递员，四格连续叙事与俄语对白
+
+<img src="images/nb3-0207-1.webp" width="420" alt="雨中骑行的红发快递员，四格连续叙事与俄语对白">
+
+作者 [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-4-постоянство-персонажа-и-сюжет-комикс-из-4-панелей) 来自 GPTunneL
+
+```text
+Комикс из 4 равных квадратных панелей в едином стиле современной графической новеллы. Главная героиня - рыжая девушка-курьер с заметным шрамом на левой брови и в большом зелёном рюкзаке. Панель 1: она получает картонную коробку в кофейне, реплика в облачке: «Успею к шести!». Панель 2: едет на велосипеде под сильным дождём, реплика: «Только бы не промокнуть». Панель 3: сидит на корточках у обочины и чинит слетевшую цепь, реплика: «Ну вот, опять...». Панель 4: улыбаясь вручает коробку у двери, реплика: «Ваш заказ!».
 ```
 
 ## 怎么用

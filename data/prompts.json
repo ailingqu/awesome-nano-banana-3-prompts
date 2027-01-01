@@ -5916,6 +5916,65 @@
         "cyrillic",
         "typography"
       ]
+    },
+    {
+      "id": "nb3-0206",
+      "title": "A crowned cat at the kotatsu across a manga cover, story and afterword",
+      "title_zh": "暖桌旁的王冠猫，分步生成漫画封面、正篇与后记",
+      "category": "Characters & Consistency",
+      "prompt": "表紙、本編、あとがきの3ページ漫画を描く。1ページ毎に次の画像を描くか確認する。内容はおまかせ。",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0206-1.webp",
+        "images/nb3-0206-2.webp",
+        "images/nb3-0206-3.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "ヨチオ",
+          "handle": "kitayochi",
+          "profile_url": "https://note.com/kitayochi"
+        },
+        "url": "https://note.com/kitayochi/n/necdd455572f3",
+        "article_likes": 4
+      },
+      "likes": null,
+      "posted": "2026-12-11",
+      "added": "2027-01-01",
+      "tags": [
+        "manga",
+        "multi-page",
+        "character-consistency"
+      ]
+    },
+    {
+      "id": "nb3-0207",
+      "title": "A bicycle courier in the rain across four panels with Russian dialogue",
+      "title_zh": "雨中骑行的红发快递员，四格连续叙事与俄语对白",
+      "category": "Characters & Consistency",
+      "prompt": "Комикс из 4 равных квадратных панелей в едином стиле современной графической новеллы. Главная героиня - рыжая девушка-курьер с заметным шрамом на левой брови и в большом зелёном рюкзаке. Панель 1: она получает картонную коробку в кофейне, реплика в облачке: «Успею к шести!». Панель 2: едет на велосипеде под сильным дождём, реплика: «Только бы не промокнуть». Панель 3: сидит на корточках у обочины и чинит слетевшую цепь, реплика: «Ну вот, опять...». Панель 4: улыбаясь вручает коробку у двери, реплика: «Ваш заказ!».",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0207-1.webp"
+      ],
+      "source": {
+        "platform": "GPTunneL",
+        "author": {
+          "name": "Viner Shakirov",
+          "handle": "",
+          "profile_url": "https://www.gptunnel.ru/ru/team/viner"
+        },
+        "url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-4-постоянство-персонажа-и-сюжет-комикс-из-4-панелей"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "comics",
+        "character-consistency",
+        "dialogue"
+      ]
     }
   ]
 }

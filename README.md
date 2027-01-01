@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-203-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-205-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**203 prompts** · 8 categories · last update **2027-01-01**
+**205 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -27,7 +27,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Layers & Object Editing](#layers--object-editing) (40)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
-- [Characters & Consistency](#characters--consistency) (15)
+- [Characters & Consistency](#characters--consistency) (17)
 - [How to use these prompts](#how-to-use-these-prompts)
 
 ## 🔥 Most popular
@@ -4930,6 +4930,30 @@ by [井ノ部｜AI動画・画像と1人仕事の実験室](https://note.com/ino
 ```text
 丸い目のかわいい三毛猫が、深い緑色（#2E5A44）のエプロンを着て立っているキャラクター設定シートを16:9で作ってください。
 白い無地背景の上に「正面・左向き・右向き・背面」の4方向立ち姿を横一列に並べ、輪郭線をはっきり描き、文字ラベルは入れないでください。
+```
+
+<a id="nb3-0206"></a>
+
+### A crowned cat at the kotatsu across a manga cover, story and afterword
+
+<img src="images/nb3-0206-1.webp" width="300" alt="A crowned cat at the kotatsu across a manga cover, story and afterword"> <img src="images/nb3-0206-2.webp" width="300" alt="A crowned cat at the kotatsu across a manga cover, story and afterword">
+
+by [ヨチオ](https://note.com/kitayochi/n/necdd455572f3) on note
+
+```text
+表紙、本編、あとがきの3ページ漫画を描く。1ページ毎に次の画像を描くか確認する。内容はおまかせ。
+```
+
+<a id="nb3-0207"></a>
+
+### A bicycle courier in the rain across four panels with Russian dialogue
+
+<img src="images/nb3-0207-1.webp" width="420" alt="A bicycle courier in the rain across four panels with Russian dialogue">
+
+by [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-4-постоянство-персонажа-и-сюжет-комикс-из-4-панелей) on GPTunneL
+
+```text
+Комикс из 4 равных квадратных панелей в едином стиле современной графической новеллы. Главная героиня - рыжая девушка-курьер с заметным шрамом на левой брови и в большом зелёном рюкзаке. Панель 1: она получает картонную коробку в кофейне, реплика в облачке: «Успею к шести!». Панель 2: едет на велосипеде под сильным дождём, реплика: «Только бы не промокнуть». Панель 3: сидит на корточках у обочины и чинит слетевшую цепь, реплика: «Ну вот, опять...». Панель 4: улыбаясь вручает коробку у двери, реплика: «Ваш заказ!».
 ```
 
 ## How to use these prompts
