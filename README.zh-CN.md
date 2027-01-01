@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-200-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-201-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **200 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
+共 **201 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@
 - [摄影与人像](#摄影与人像) (31)
 - [插画与 3D](#插画与-3d) (39)
 - [产品与品牌](#产品与品牌) (12)
-- [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
+- [图层拆分与局部编辑](#图层拆分与局部编辑) (40)
 - [透明 PNG 与抠图](#透明-png-与抠图) (15)
 - [信息图与知识类](#信息图与知识类) (17)
 - [角色与一致性](#角色与一致性) (15)
@@ -3992,6 +3992,18 @@ Keep the exact same dark green marble table, mirror-polished chrome espresso pot
 
 ```text
 Change only the background to a sunlit marble bathroom counter with soft morning light. Keep the bottle, dropper, glass color, liquid level and framing exactly as they are.
+```
+
+<a id="nb3-0203"></a>
+
+### 移除室内背景和桌面道具，让角色在林间长椅上伸懒腰
+
+<img src="images/nb3-0203-1.webp" width="420" alt="移除室内背景和桌面道具，让角色在林间长椅上伸懒腰">
+
+作者 [夕凪あむり｜AIと人の協働](https://note.com/more_sunset/n/nb2ef9578f996#be720d91-35ce-44ee-a638-955146bdafd0) 来自 note · 📎 需要上传参考图
+
+```text
+背景と小物をすべて削除して、森で森林浴をしてるようなイメージにして
 ```
 
 ## 透明 PNG 与抠图

@@ -5828,6 +5828,35 @@
         "snow",
         "book-illustration"
       ]
+    },
+    {
+      "id": "nb3-0203",
+      "title": "Replace a desk and room with a sunlit forest scene",
+      "title_zh": "移除室内背景和桌面道具，让角色在林间长椅上伸懒腰",
+      "category": "Layers & Object Editing",
+      "prompt": "背景と小物をすべて削除して、森で森林浴をしてるようなイメージにして",
+      "needs_input": true,
+      "images": [
+        "images/nb3-0203-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "夕凪あむり｜AIと人の協働",
+          "handle": "more_sunset",
+          "profile_url": "https://note.com/more_sunset"
+        },
+        "url": "https://note.com/more_sunset/n/nb2ef9578f996#be720d91-35ce-44ee-a638-955146bdafd0",
+        "article_likes": 7
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "background-replacement",
+        "illustration",
+        "forest"
+      ]
     }
   ]
 }

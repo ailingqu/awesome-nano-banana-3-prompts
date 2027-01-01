@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-200-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-201-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**200 prompts** · 8 categories · last update **2027-01-01**
+**201 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -24,7 +24,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [Photography & Portraits](#photography--portraits) (31)
 - [Illustration & 3D](#illustration--3d) (39)
 - [Products & Brand](#products--brand) (12)
-- [Layers & Object Editing](#layers--object-editing) (39)
+- [Layers & Object Editing](#layers--object-editing) (40)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
 - [Infographics & Knowledge](#infographics--knowledge) (17)
 - [Characters & Consistency](#characters--consistency) (15)
@@ -3992,6 +3992,18 @@ by [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#5-test-2-image-edi
 
 ```text
 Change only the background to a sunlit marble bathroom counter with soft morning light. Keep the bottle, dropper, glass color, liquid level and framing exactly as they are.
+```
+
+<a id="nb3-0203"></a>
+
+### Replace a desk and room with a sunlit forest scene
+
+<img src="images/nb3-0203-1.webp" width="420" alt="Replace a desk and room with a sunlit forest scene">
+
+by [夕凪あむり｜AIと人の協働](https://note.com/more_sunset/n/nb2ef9578f996#be720d91-35ce-44ee-a638-955146bdafd0) on note · 📎 Needs an input image
+
+```text
+背景と小物をすべて削除して、森で森林浴をしてるようなイメージにして
 ```
 
 ## Transparent PNG & Cutouts
