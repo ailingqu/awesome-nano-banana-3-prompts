@@ -5770,6 +5770,64 @@
         "hex-color",
         "side-view"
       ]
+    },
+    {
+      "id": "nb3-0201",
+      "title": "Three friendly alien concepts in crystal, cloud and jelly forms",
+      "title_zh": "三种可爱的外星生物设定，水晶、云朵与果冻造型",
+      "category": "Illustration & 3D",
+      "prompt": "地球上の生命ではない、かわいいキャラを考えて",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0201-1.webp"
+      ],
+      "source": {
+        "platform": "note",
+        "author": {
+          "name": "とよぞう_note",
+          "handle": "bold_oxalis9933",
+          "profile_url": "https://note.com/bold_oxalis9933"
+        },
+        "url": "https://note.com/bold_oxalis9933/n/nf4ea611d9d73#fa9ad789-b223-4f8b-b3e1-8524a0b71c60",
+        "article_likes": 25
+      },
+      "likes": null,
+      "posted": "2026-12-16",
+      "added": "2027-01-01",
+      "tags": [
+        "character-design",
+        "concept-art",
+        "aliens"
+      ]
+    },
+    {
+      "id": "nb3-0202",
+      "title": "A red tram on a snowy evening street in ink and watercolor",
+      "title_zh": "雪夜老街上的红色电车，钢笔与水彩绘本插画",
+      "category": "Illustration & 3D",
+      "prompt": "Книжная иллюстрация в духе акварели и туши: старый трамвай едет по узкой заснеженной улице вечером, тёплый свет из окон, лёгкие потёки краски и живая текстура бумаги.",
+      "needs_input": false,
+      "images": [
+        "images/nb3-0202-1.webp"
+      ],
+      "source": {
+        "platform": "GPTunneL",
+        "author": {
+          "name": "Viner Shakirov",
+          "handle": "",
+          "profile_url": "https://www.gptunnel.ru/ru/team/viner"
+        },
+        "url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось"
+      },
+      "likes": null,
+      "posted": "2026-12-09",
+      "added": "2027-01-01",
+      "tags": [
+        "watercolor",
+        "tram",
+        "snow",
+        "book-illustration"
+      ]
     }
   ]
 }

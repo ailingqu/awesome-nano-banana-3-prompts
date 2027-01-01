@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-198-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-200-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, daily-updated collection of the most popular **Nano Banana 3** (Google Gemini image model, released 2026-12-08) cases from X and the wider web — every entry with its **full prompt, output image and a link to the original creator**.
 
-**198 prompts** · 8 categories · last update **2027-01-01**
+**200 prompts** · 8 categories · last update **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@ A curated, daily-updated collection of the most popular **Nano Banana 3** (Googl
 - [🔥 Most popular](#-most-popular)
 - [Posters & Typography](#posters--typography) (32)
 - [Photography & Portraits](#photography--portraits) (31)
-- [Illustration & 3D](#illustration--3d) (37)
+- [Illustration & 3D](#illustration--3d) (39)
 - [Products & Brand](#products--brand) (12)
 - [Layers & Object Editing](#layers--object-editing) (39)
 - [Transparent PNG & Cutouts](#transparent-png--cutouts) (15)
@@ -2591,6 +2591,30 @@ by [Viroo.ai Team](https://viroo.ai/blog/nano-banana-3-review#9-test-6-complex-a
 
 ```text
 An architectural visualization of a three-story modern timber-and-glass library on a hillside at golden hour, shown as a cutaway section: the right half of the facade is removed to reveal the interior. Ground floor: reading room with long oak tables. Second floor: spiral staircase and bookshelves. Third floor: rooftop terrace with plants. Accurate two-point perspective, realistic materials (CLT timber, concrete, low-iron glass), people for scale, landscape with trees.
+```
+
+<a id="nb3-0201"></a>
+
+### Three friendly alien concepts in crystal, cloud and jelly forms
+
+<img src="images/nb3-0201-1.webp" width="420" alt="Three friendly alien concepts in crystal, cloud and jelly forms">
+
+by [とよぞう_note](https://note.com/bold_oxalis9933/n/nf4ea611d9d73#fa9ad789-b223-4f8b-b3e1-8524a0b71c60) on note
+
+```text
+地球上の生命ではない、かわいいキャラを考えて
+```
+
+<a id="nb3-0202"></a>
+
+### A red tram on a snowy evening street in ink and watercolor
+
+<img src="images/nb3-0202-1.webp" width="420" alt="A red tram on a snowy evening street in ink and watercolor">
+
+by [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось) on GPTunneL
+
+```text
+Книжная иллюстрация в духе акварели и туши: старый трамвай едет по узкой заснеженной улице вечером, тёплый свет из окон, лёгкие потёки краски и живая текстура бумаги.
 ```
 
 ## Products & Brand

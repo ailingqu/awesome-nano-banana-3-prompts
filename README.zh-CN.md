@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-198-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2027--01--01-blue) ![Prompts](https://img.shields.io/badge/prompts-200-orange) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 每日更新的 **Nano Banana 3**（Google Gemini 图片模型，2026-12-08 发布）热门案例合集，来自 X 和各大社区。每条都附**完整提示词、出图效果和原作者链接**。
 
-共 **198 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
+共 **200 条提示词** · 8 个分类 · 最近更新 **2027-01-01**
 
 <p align="center"><img src="assets/cover.webp" width="900" alt="Nano Banana 3 prompts"></p>
 
@@ -22,7 +22,7 @@
 - [🔥 最热门](#-最热门)
 - [海报与字体排版](#海报与字体排版) (32)
 - [摄影与人像](#摄影与人像) (31)
-- [插画与 3D](#插画与-3d) (37)
+- [插画与 3D](#插画与-3d) (39)
 - [产品与品牌](#产品与品牌) (12)
 - [图层拆分与局部编辑](#图层拆分与局部编辑) (39)
 - [透明 PNG 与抠图](#透明-png-与抠图) (15)
@@ -2591,6 +2591,30 @@ A cozy picture-book illustration: a small round fox wearing a yellow raincoat an
 
 ```text
 An architectural visualization of a three-story modern timber-and-glass library on a hillside at golden hour, shown as a cutaway section: the right half of the facade is removed to reveal the interior. Ground floor: reading room with long oak tables. Second floor: spiral staircase and bookshelves. Third floor: rooftop terrace with plants. Accurate two-point perspective, realistic materials (CLT timber, concrete, low-iron glass), people for scale, landscape with trees.
+```
+
+<a id="nb3-0201"></a>
+
+### 三种可爱的外星生物设定，水晶、云朵与果冻造型
+
+<img src="images/nb3-0201-1.webp" width="420" alt="三种可爱的外星生物设定，水晶、云朵与果冻造型">
+
+作者 [とよぞう_note](https://note.com/bold_oxalis9933/n/nf4ea611d9d73#fa9ad789-b223-4f8b-b3e1-8524a0b71c60) 来自 note
+
+```text
+地球上の生命ではない、かわいいキャラを考えて
+```
+
+<a id="nb3-0202"></a>
+
+### 雪夜老街上的红色电车，钢笔与水彩绘本插画
+
+<img src="images/nb3-0202-1.webp" width="420" alt="雪夜老街上的红色电车，钢笔与水彩绘本插画">
+
+作者 [Viner Shakirov](https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось) 来自 GPTunneL
+
+```text
+Книжная иллюстрация в духе акварели и туши: старый трамвай едет по узкой заснеженной улице вечером, тёплый свет из окон, лёгкие потёки краски и живая текстура бумаги.
 ```
 
 ## 产品与品牌
